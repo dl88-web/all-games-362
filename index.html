@@ -1,0 +1,2771 @@
+<!DOCTYPE html>
+<html lang="zh-Hant-TW">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>362 款遊戲合集首頁｜Game Prompt Studio 360</title>
+<meta name="description" content="362 款小遊戲合集：精選範本 2 款＋18 大類各 20 款，數學、邏輯、語文、科學、動作、塔防、經營、音樂、美術、派對，點開就能玩。">
+<style>
+*{box-sizing:border-box}html,body{margin:0;padding:0}
+body{font-family:"PingFang TC","Microsoft JhengHei","Noto Sans TC",system-ui,sans-serif;background:#0b2e35;color:#12333a;min-height:100vh}
+button{font-family:inherit;cursor:pointer}
+.wrap{max-width:1180px;margin:0 auto;padding:14px}
+.hero{background:linear-gradient(135deg,#2e7d8c,#174e5c);color:#fff;border-radius:22px;padding:22px 22px 18px;box-shadow:0 10px 30px rgba(0,0,0,.35)}
+.hero .tag{display:inline-block;background:#ffe9a8;color:#5b4a00;font-weight:700;border-radius:999px;padding:3px 12px;font-size:13px;letter-spacing:1px}
+.hero h1{margin:10px 0 6px;font-size:clamp(26px,5vw,42px)}
+.hero h1 .n{background:#e23b3b;border-radius:50%;padding:2px 12px;font-size:.62em;vertical-align:middle}
+.hero p{margin:4px 0;opacity:.92;line-height:1.6}
+.badges{display:flex;gap:8px;flex-wrap:wrap;margin-top:12px}
+.badge{border-radius:999px;padding:5px 14px;font-weight:700;color:#fff;background:#2563eb}
+.badge.y{background:#f5b301;color:#4a3800}.badge.r{background:#e23b3b}
+.toolbar{display:flex;gap:10px;flex-wrap:wrap;margin:16px 0 8px}
+.toolbar input,.toolbar select{flex:1 1 200px;padding:12px 14px;border-radius:12px;border:2px solid #2e7d8c;font-size:16px;background:#fff;color:#12333a}
+.btn{background:#14586b;color:#fff;border:0;border-radius:12px;padding:12px 18px;font-size:16px;font-weight:700}
+.btn:hover{background:#1b7189}.btn.alt{background:#f5b301;color:#4a3800}.btn.red{background:#e23b3b}
+.btn:disabled{opacity:.45;cursor:not-allowed}
+.count{color:#cfe8ec;margin:6px 2px 12px;font-weight:700}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:14px}
+.card{background:#f7ead0;border-radius:18px;padding:16px;display:flex;flex-direction:column;gap:8px;box-shadow:0 4px 14px rgba(0,0,0,.25)}
+.card .top{display:flex;justify-content:space-between;align-items:center;gap:8px}
+.chip{background:#14586b;color:#fff;border-radius:999px;padding:3px 11px;font-size:13px;font-weight:700}
+.chip.hot{background:#e23b3b}
+.idtag{background:#ffe9a8;border-radius:999px;padding:3px 11px;font-weight:800;font-size:13px}
+.card h3{margin:2px 0;font-size:21px}
+.card .desc{color:#4c5a5e;line-height:1.55;font-size:14px;flex:1}
+.card .meta{font-size:13px;color:#7a5b00;font-weight:700;min-height:18px}
+.card .play{background:#14586b;color:#fff;border:0;border-radius:12px;padding:12px;font-size:16px;font-weight:800}
+.card .play:hover{background:#1b7189}
+.hidden{display:none!important}
+.screen{background:#fdf6e3;border-radius:22px;padding:18px;box-shadow:0 10px 30px rgba(0,0,0,.35)}
+.ghead{display:flex;flex-wrap:wrap;gap:10px;align-items:center;justify-content:space-between}
+.ghead h2{margin:4px 0;font-size:clamp(22px,4vw,32px)}
+.hud{display:flex;gap:8px;flex-wrap:wrap;margin:12px 0}
+.hud span{background:#14586b;color:#fff;border-radius:999px;padding:6px 14px;font-weight:800}
+.how{background:#e8f4f6;border:2px dashed #2e7d8c;border-radius:14px;padding:12px 14px;line-height:1.7;margin:10px 0}
+.stage{background:#fff;border-radius:16px;padding:16px;min-height:280px;position:relative;overflow:hidden}
+.msg{font-size:18px;font-weight:800;min-height:28px;margin:10px 0;line-height:1.6}
+.opts{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:10px;margin:12px 0}
+.opt{background:#eef7f8;border:3px solid #2e7d8c;border-radius:14px;padding:16px 10px;font-size:19px;font-weight:800;color:#12333a}
+.opt:hover{background:#d9eef2}.opt.good{background:#c9f2cf;border-color:#2e9e4f}.opt.bad{background:#ffd3d3;border-color:#e23b3b}
+.board{display:grid;gap:6px;justify-content:center;margin:12px auto}
+.cell{border:2px solid #9fc6cd;background:#f4fbfc;border-radius:10px;display:flex;align-items:center;justify-content:center;font-weight:800;user-select:none;-webkit-user-select:none;touch-action:manipulation}
+.cell button{width:100%;height:100%;border:0;background:transparent;font-size:inherit;font-weight:inherit;color:inherit;padding:0}
+.pad{display:flex;gap:8px;flex-wrap:wrap;justify-content:center;margin:12px 0}
+.pad button{background:#14586b;color:#fff;border:0;border-radius:12px;padding:12px 18px;font-size:17px;font-weight:800;min-width:56px}
+.pad button.alt{background:#f5b301;color:#4a3800}.pad button.red{background:#e23b3b}
+canvas.game{display:block;margin:0 auto;background:#bfe8f2;border-radius:14px;max-width:100%;touch-action:none}
+.result{text-align:center;padding:18px}
+.result .stars{font-size:44px;letter-spacing:6px;color:#f5b301}
+.result .big{font-size:26px;font-weight:900;margin:8px 0}
+input.num{font-size:20px;padding:10px;border-radius:10px;border:2px solid #2e7d8c;width:180px;text-align:center}
+.kbd{background:#12333a;color:#fff;border-radius:6px;padding:1px 8px;font-size:13px}
+.quick{display:flex;gap:8px;flex-wrap:wrap;margin-top:14px}.quick button{background:#fff;color:#14586b;border:0;border-radius:999px;padding:9px 16px;font-size:15px;font-weight:800}.quick button:hover{background:#ffe9a8}.quick .lab{color:#ffe9a8;font-weight:800;align-self:center}.catrow{display:flex;gap:8px;flex-wrap:wrap;margin:4px 0 10px}.catrow button{background:#14586b;color:#cfe8ec;border:2px solid #2e7d8c;border-radius:999px;padding:7px 14px;font-size:14px;font-weight:700}.catrow button:hover{background:#1b7189;color:#fff}
+.foot{color:#9fc6cd;text-align:center;padding:22px 10px;line-height:1.7;font-size:14px}
+@media(max-width:560px){.wrap{padding:8px}.stage{padding:10px}.opt{font-size:17px;padding:13px 6px}}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <section id="library">
+    <div class="hero">
+      <span class="tag">公開首頁・362 款遊戲・點開就能玩</span>
+      <h1>遊戲合集首頁 <span class="n">362</span></h1>
+      <p>這裡放了全部 362 款遊戲：精選範本 2 款＋18 大類 × 20 款——數學算術、代數與幾何、邏輯益智、語文學習、自然科學、金融素養、動作冒險、策略塔防、模擬經營、競速運動、卡牌桌遊、角色扮演、音樂節奏、美術創造、地理歷史、生活與安全、程式與AI、派對與休閒。</p>
+      <p>用搜尋找遊戲、點分類只看一類，或按「隨機抽一款」交給命運。每一款都能直接玩、有計分、有過關結算；最佳分數與已玩標記會存在這台裝置的瀏覽器裡。</p>
+      <div class="badges"><span class="badge" id="totalBadge">遊戲 362</span><span class="badge y" id="playedBadge">已玩 0</span><span class="badge r">18 大類＋精選範本</span><span class="badge">免費直接玩</span></div>
+    </div>
+      <div class="quick"><span class="lab">熱門先玩：</span><button type="button" data-open="p001">⭐ 神殿數字戰力</button><button type="button" data-open="p002">⭐ 英雄冒險・數學戰力</button><button type="button" data-open="g024">🗺️ 座標尋寶</button><button type="button" data-open="g051">2048</button><button type="button" data-open="g346">🐍 貪食蛇</button><button type="button" data-open="g341">🔨 打地鼠</button><button type="button" data-open="g049">💣 掃雷</button></div>
+    </div>
+    <div class="toolbar">
+      <input id="search" type="search" placeholder="搜尋遊戲名稱或編號（例如 g024、座標）" aria-label="搜尋遊戲">
+      <select id="catFilter" aria-label="類別篩選"></select>
+      <button class="btn alt" id="randomBtn" type="button">🎲 隨機抽一款</button>
+    </div>
+    <div class="catrow"><button type="button" data-cat="全部類別">全部類別</button><button type="button" data-cat="精選範本">精選範本</button><button type="button" data-cat="數學算術">數學算術</button><button type="button" data-cat="代數與幾何">代數與幾何</button><button type="button" data-cat="邏輯益智">邏輯益智</button><button type="button" data-cat="語文學習">語文學習</button><button type="button" data-cat="自然科學">自然科學</button><button type="button" data-cat="金融素養">金融素養</button><button type="button" data-cat="動作冒險">動作冒險</button><button type="button" data-cat="策略塔防">策略塔防</button><button type="button" data-cat="模擬經營">模擬經營</button><button type="button" data-cat="競速運動">競速運動</button><button type="button" data-cat="卡牌桌遊">卡牌桌遊</button><button type="button" data-cat="角色扮演">角色扮演</button><button type="button" data-cat="音樂節奏">音樂節奏</button><button type="button" data-cat="美術創造">美術創造</button><button type="button" data-cat="地理歷史">地理歷史</button><button type="button" data-cat="生活與安全">生活與安全</button><button type="button" data-cat="程式與AI">程式與AI</button><button type="button" data-cat="派對與休閒">派對與休閒</button></div>
+    <div class="count" id="countText"></div>
+    <div class="grid" id="grid"></div>
+  </section>
+  <section id="gameScreen" class="screen hidden">
+    <div class="ghead">
+      <div><span class="chip" id="gCat"></span> <span class="idtag" id="gId"></span><h2 id="gTitle"></h2></div>
+      <div class="pad" style="margin:0">
+        <button id="soundBtn" type="button">🔊 音效開</button>
+        <button id="restartBtn" type="button" class="alt">↻ 重新開始</button>
+        <button id="backBtn" type="button" class="red">← 回遊戲庫</button>
+      </div>
+    </div>
+    <div class="hud"><span id="hudScore">分數 0</span><span id="hudInfo"></span><span id="hudBest"></span></div>
+    <div class="how" id="gHow"></div>
+    <div class="stage" id="stage"></div>
+    <div class="msg" id="gMsg"></div>
+  </section>
+  <div class="foot">362 款遊戲合集首頁・版本 2026-12-14・公開首頁版<br>鍵盤與觸控都支援；手機上點按鈕或滑動即可。</div>
+</div>
+<script>
+"use strict";
+/* ============ 遊戲清單（id|類別|名稱） ============ */
+const RAW_GAMES = `
+p001|精選範本|神殿數字戰力
+p002|精選範本|英雄冒險・數學戰力
+g001|數學算術|加法快打
+g002|數學算術|減法救援
+g003|數學算術|乘法飛船
+g004|數學算術|除法寶藏
+g005|數學算術|四則運算
+g006|數學算術|分數披薩
+g007|數學算術|小數商店
+g008|數學算術|百分比折扣
+g009|數學算術|因數獵人
+g010|數學算術|倍數列車
+g011|數學算術|質數守衛
+g012|數學算術|最大公因數
+g013|數學算術|最小公倍數
+g014|數學算術|數線跳躍
+g015|數學算術|負數探險
+g016|數學算術|估算挑戰
+g017|數學算術|心算競速
+g018|數學算術|數字金字塔
+g019|數學算術|比例調配
+g020|數學算術|數列接龍
+g021|代數與幾何|方程式天平
+g022|代數與幾何|不等式迷宮
+g023|代數與幾何|函數配對
+g024|代數與幾何|座標尋寶
+g025|代數與幾何|斜率滑雪
+g026|代數與幾何|二次函數投籃
+g027|代數與幾何|多項式拼圖
+g028|代數與幾何|因式分解鎖
+g029|代數與幾何|聯立方程
+g030|代數與幾何|指數成長
+g031|代數與幾何|對數解碼
+g032|代數與幾何|三角函數波浪
+g033|代數與幾何|向量導航
+g034|代數與幾何|七巧板
+g035|代數與幾何|對稱畫室
+g036|代數與幾何|角度射擊
+g037|代數與幾何|面積農場
+g038|代數與幾何|體積堆疊
+g039|代數與幾何|立體展開圖
+g040|代數與幾何|圓周率實驗
+g041|邏輯益智|數獨
+g042|邏輯益智|肯肯
+g043|邏輯益智|數字華容道
+g044|邏輯益智|推箱子
+g045|邏輯益智|漢諾塔
+g046|邏輯益智|河內過河
+g047|邏輯益智|火柴棒
+g048|邏輯益智|數織填格
+g049|邏輯益智|掃雷
+g050|邏輯益智|連連看
+g051|邏輯益智|2048
+g052|邏輯益智|滑塊拼圖
+g053|邏輯益智|密碼鎖
+g054|邏輯益智|邏輯排程
+g055|邏輯益智|真假話推理
+g056|邏輯益智|路徑連線
+g057|邏輯益智|四色地圖
+g058|邏輯益智|燈泡謎題
+g059|邏輯益智|多米諾拼接
+g060|邏輯益智|記憶翻牌
+g061|語文學習|注音配對
+g062|語文學習|國字筆順
+g063|語文學習|成語接龍
+g064|語文學習|錯字偵探
+g065|語文學習|部首尋寶
+g066|語文學習|造句工坊
+g067|語文學習|閱讀闖關
+g068|語文學習|古詩拼接
+g069|語文學習|英文單字
+g070|語文學習|英文拼字
+g071|語文學習|文法修復
+g072|語文學習|時態列車
+g073|語文學習|片語配對
+g074|語文學習|聽力選擇
+g075|語文學習|同義詞挑戰
+g076|語文學習|反義詞對戰
+g077|語文學習|故事排序
+g078|語文學習|詞性分類
+g079|語文學習|對話情境
+g080|語文學習|翻譯解謎
+g081|自然科學|太陽系探索
+g082|自然科學|月相觀察
+g083|自然科學|地球公轉
+g084|自然科學|光線反射
+g085|自然科學|折射迷宮
+g086|自然科學|電路接線
+g087|自然科學|磁力探索
+g088|自然科學|聲波實驗
+g089|自然科學|重力落球
+g090|自然科學|拋物線發射
+g091|自然科學|浮力挑戰
+g092|自然科學|密度分類
+g093|自然科學|熱傳導
+g094|自然科學|水循環
+g095|自然科學|化學元素配對
+g096|自然科學|酸鹼實驗
+g097|自然科學|分子組裝
+g098|自然科學|食物鏈
+g099|自然科學|生態平衡
+g100|自然科學|人體器官
+g101|金融素養|零用錢管理
+g102|金融素養|預算分配
+g103|金融素養|儲蓄目標
+g104|金融素養|複利挑戰
+g105|金融素養|銀行存款
+g106|金融素養|利率比較
+g107|金融素養|股票模擬
+g108|金融素養|ETF配置
+g109|金融素養|資產再平衡
+g110|金融素養|期貨模擬
+g111|金融素養|風險管理
+g112|金融素養|停損挑戰
+g113|金融素養|投資組合
+g114|金融素養|通膨購物
+g115|金融素養|匯率兌換
+g116|金融素養|保險規劃
+g117|金融素養|信用卡帳單
+g118|金融素養|創業成本
+g119|金融素養|現金流管理
+g120|金融素養|財務自由
+g121|動作冒險|平台跳躍
+g122|動作冒險|森林探險
+g123|動作冒險|地牢探索
+g124|動作冒險|海底尋寶
+g125|動作冒險|太空漫遊
+g126|動作冒險|忍者跑酷
+g127|動作冒險|冰原冒險
+g128|動作冒險|火山逃生
+g129|動作冒險|古墓解謎
+g130|動作冒險|機器人救援
+g131|動作冒險|島嶼生存
+g132|動作冒險|飛行闖關
+g133|動作冒險|攀岩挑戰
+g134|動作冒險|洞穴探索
+g135|動作冒險|沙漠旅程
+g136|動作冒險|城市跑酷
+g137|動作冒險|水晶收集
+g138|動作冒險|魔法城堡
+g139|動作冒險|幽靈屋
+g140|動作冒險|時間旅行
+g141|策略塔防|經典塔防
+g142|策略塔防|元素塔防
+g143|策略塔防|數學塔防
+g144|策略塔防|機器人防線
+g145|策略塔防|城堡防守
+g146|策略塔防|太空基地
+g147|策略塔防|資源爭奪
+g148|策略塔防|回合戰棋
+g149|策略塔防|六角格戰略
+g150|策略塔防|棋盤征服
+g151|策略塔防|兵種相剋
+g152|策略塔防|路線防禦
+g153|策略塔防|陷阱佈局
+g154|策略塔防|迷宮塔防
+g155|策略塔防|海島防衛
+g156|策略塔防|魔法守護
+g157|策略塔防|能源配置
+g158|策略塔防|外交談判
+g159|策略塔防|文明發展
+g160|策略塔防|王國治理
+g161|模擬經營|咖啡店
+g162|模擬經營|餐廳
+g163|模擬經營|超市
+g164|模擬經營|農場
+g165|模擬經營|牧場
+g166|模擬經營|水族館
+g167|模擬經營|動物園
+g168|模擬經營|遊樂園
+g169|模擬經營|旅館
+g170|模擬經營|航空公司
+g171|模擬經營|鐵路公司
+g172|模擬經營|物流中心
+g173|模擬經營|工廠
+g174|模擬經營|書店
+g175|模擬經營|學校
+g176|模擬經營|醫院
+g177|模擬經營|城市建設
+g178|模擬經營|能源公司
+g179|模擬經營|電商商店
+g180|模擬經營|太空殖民地
+g181|競速運動|卡丁車
+g182|競速運動|越野賽車
+g183|競速運動|自行車
+g184|競速運動|滑雪
+g185|競速運動|滑板
+g186|競速運動|游泳競速
+g187|競速運動|短跑
+g188|競速運動|馬拉松
+g189|競速運動|障礙賽
+g190|競速運動|足球射門
+g191|競速運動|籃球投籃
+g192|競速運動|棒球打擊
+g193|競速運動|網球對打
+g194|競速運動|桌球
+g195|競速運動|羽球
+g196|競速運動|保齡球
+g197|競速運動|高爾夫
+g198|競速運動|射箭
+g199|競速運動|冰壺
+g200|競速運動|划船
+g201|卡牌桌遊|記憶卡牌
+g202|卡牌桌遊|元素卡牌
+g203|卡牌桌遊|怪獸卡牌
+g204|卡牌桌遊|牌組構築
+g205|卡牌桌遊|接龍
+g206|卡牌桌遊|二十一點練習
+g207|卡牌桌遊|橋牌叫牌練習
+g208|卡牌桌遊|撲克牌型配對
+g209|卡牌桌遊|配色出牌
+g210|卡牌桌遊|井字棋
+g211|卡牌桌遊|五子棋
+g212|卡牌桌遊|黑白棋
+g213|卡牌桌遊|跳棋
+g214|卡牌桌遊|西洋棋
+g215|卡牌桌遊|象棋
+g216|卡牌桌遊|圍棋入門
+g217|卡牌桌遊|飛行棋
+g218|卡牌桌遊|蛇梯棋
+g219|卡牌桌遊|骰子策略
+g220|卡牌桌遊|骨牌接龍
+g221|角色扮演|數學勇者
+g222|角色扮演|魔法學徒
+g223|角色扮演|騎士傳奇
+g224|角色扮演|弓箭手旅程
+g225|角色扮演|煉金術士
+g226|角色扮演|星際船長
+g227|角色扮演|怪獸培育
+g228|角色扮演|村莊守護者
+g229|角色扮演|偵探故事
+g230|角色扮演|醫療冒險
+g231|角色扮演|考古學家
+g232|角色扮演|海盜船長
+g233|角色扮演|時間守護者
+g234|角色扮演|元素法師
+g235|角色扮演|機甲駕駛
+g236|角色扮演|商旅冒險
+g237|角色扮演|吟遊詩人
+g238|角色扮演|森林德魯伊
+g239|角色扮演|地下城隊伍
+g240|角色扮演|英雄公會
+g241|音樂節奏|節拍點擊
+g242|音樂節奏|鋼琴鍵盤
+g243|音樂節奏|鼓點模仿
+g244|音樂節奏|旋律記憶
+g245|音樂節奏|音高辨識
+g246|音樂節奏|節奏跑酷
+g247|音樂節奏|音符配對
+g248|音樂節奏|和弦辨識
+g249|音樂節奏|音階爬梯
+g250|音樂節奏|打擊樂團
+g251|音樂節奏|節拍器挑戰
+g252|音樂節奏|音樂拼圖
+g253|音樂節奏|節奏射擊
+g254|音樂節奏|舞蹈箭頭
+g255|音樂節奏|音色辨識
+g256|音樂節奏|樂器分類
+g257|音樂節奏|作曲積木
+g258|音樂節奏|節奏接龍
+g259|音樂節奏|音樂迷宮
+g260|音樂節奏|聲音尋寶
+g261|美術創造|像素畫板
+g262|美術創造|對稱繪畫
+g263|美術創造|色彩混合
+g264|美術創造|調色盤挑戰
+g265|美術創造|馬賽克拼圖
+g266|美術創造|積木建築
+g267|美術創造|紙藝摺疊
+g268|美術創造|服裝搭配
+g269|美術創造|室內設計
+g270|美術創造|花園設計
+g271|美術創造|角色捏臉
+g272|美術創造|怪獸設計
+g273|美術創造|漫畫排序
+g274|美術創造|海報構圖
+g275|美術創造|圖形印章
+g276|美術創造|曼陀羅
+g277|美術創造|沙畫
+g278|美術創造|陶藝造型
+g279|美術創造|光影畫室
+g280|美術創造|創意拼貼
+g281|地理歷史|台灣縣市
+g282|地理歷史|世界國旗
+g283|地理歷史|首都配對
+g284|地理歷史|地圖定位
+g285|地理歷史|經緯度導航
+g286|地理歷史|地形辨識
+g287|地理歷史|河流探索
+g288|地理歷史|氣候分類
+g289|地理歷史|時區挑戰
+g290|地理歷史|交通路線
+g291|地理歷史|歷史年表
+g292|地理歷史|古文明探索
+g293|地理歷史|文化遺產
+g294|地理歷史|歷史人物配對
+g295|地理歷史|博物館尋寶
+g296|地理歷史|考古拼圖
+g297|地理歷史|海上航線
+g298|地理歷史|絲路商旅
+g299|地理歷史|人口分布
+g300|地理歷史|資源地圖
+g301|生活與安全|交通號誌
+g302|生活與安全|行人安全
+g303|生活與安全|自行車安全
+g304|生活與安全|地震避難
+g305|生活與安全|火災逃生
+g306|生活與安全|防颱準備
+g307|生活與安全|洪水避難
+g308|生活與安全|急救知識
+g309|生活與安全|食品保存
+g310|生活與安全|均衡飲食
+g311|生活與安全|垃圾分類
+g312|生活與安全|節水挑戰
+g313|生活與安全|節電挑戰
+g314|生活與安全|網路安全
+g315|生活與安全|密碼強度
+g316|生活與安全|反詐騙辨識
+g317|生活與安全|情緒辨識
+g318|生活與安全|時間管理
+g319|生活與安全|家務排序
+g320|生活與安全|購物清單
+g321|程式與AI|指令積木
+g322|程式與AI|迴圈迷宮
+g323|程式與AI|條件判斷
+g324|程式與AI|變數寶箱
+g325|程式與AI|陣列排序
+g326|程式與AI|函式工廠
+g327|程式與AI|遞迴樹
+g328|程式與AI|二元搜尋
+g329|程式與AI|堆疊挑戰
+g330|程式與AI|佇列排程
+g331|程式與AI|圖論導航
+g332|程式與AI|最短路徑
+g333|程式與AI|布林邏輯
+g334|程式與AI|二進位轉換
+g335|程式與AI|除錯偵探
+g336|程式與AI|資料清洗
+g337|程式與AI|分類模型
+g338|程式與AI|決策樹
+g339|程式與AI|神經網路示意
+g340|程式與AI|提示詞挑戰
+g341|派對與休閒|打地鼠
+g342|派對與休閒|接水果
+g343|派對與休閒|泡泡消除
+g344|派對與休閒|三消
+g345|派對與休閒|彈珠台
+g346|派對與休閒|貪食蛇
+g347|派對與休閒|打磚塊
+g348|派對與休閒|套圈圈
+g349|派對與休閒|抓娃娃
+g350|派對與休閒|釣魚
+g351|派對與休閒|疊塔
+g352|派對與休閒|平衡木
+g353|派對與休閒|找不同
+g354|派對與休閒|找隱藏物
+g355|派對與休閒|猜圖
+g356|派對與休閒|猜謎
+g357|派對與休閒|反應力測試
+g358|派對與休閒|顏色快選
+g359|派對與休閒|雙人對戰
+g360|派對與休閒|隨機轉盤
+`;
+const CATEGORIES = ["精選範本","數學算術","代數與幾何","邏輯益智","語文學習","自然科學","金融素養","動作冒險","策略塔防","模擬經營","競速運動","卡牌桌遊","角色扮演","音樂節奏","美術創造","地理歷史","生活與安全","程式與AI","派對與休閒"];
+const GAMES = RAW_GAMES.trim().split("\n").map(function(line){const p=line.split("|");if(p.length<3)return null;return{id:p[0].trim(),cat:p[1].trim(),title:p[2].trim()};}).filter(Boolean);
+/* ============ 共用工具 ============ */
+const $=function(id){return document.getElementById(id);};
+function el(tag,cls,text){const e=document.createElement(tag);if(cls)e.className=cls;if(text!=null)e.textContent=text;return e;}
+function btn(text,cls,fn){const b=el("button",cls||"",text);b.type="button";if(fn)b.addEventListener("click",fn);return b;}
+const R=Math.random;
+function ri(a,b){return a+Math.floor(R()*(b-a+1));}
+function pick(arr){return arr[Math.floor(R()*arr.length)];}
+function shuffle(a){a=a.slice();for(let i=a.length-1;i>0;i--){const j=Math.floor(R()*(i+1));const t=a[i];a[i]=a[j];a[j]=t;}return a;}
+function clamp(v,a,b){return Math.max(a,Math.min(b,v));}
+function seedOf(s){let h=2166136261;for(let i=0;i<s.length;i++){h^=s.charCodeAt(i);h=Math.imul(h,16777619);}return h>>>0;}
+function rng(seed){let s=seed>>>0||1;return function(){s^=s<<13;s^=s>>>17;s^=s<<5;s>>>=0;return s/4294967296;};}
+/* localStorage 安全包裝（沙盒 iframe 會丟例外） */
+const store={data:{},load:function(){try{const v=window.localStorage.getItem("gps360");if(v)this.data=JSON.parse(v)||{};}catch(e){this.data={};}},
+save:function(){try{window.localStorage.setItem("gps360",JSON.stringify(this.data));}catch(e){}},
+best:function(id){return (this.data[id]&&this.data[id].best)||0;},
+played:function(id){return !!(this.data[id]&&this.data[id].played);},
+record:function(id,score){const d=this.data[id]||{best:0,played:false};d.played=true;if(score>d.best)d.best=score;this.data[id]=d;this.save();}};
+store.load();
+/* 音效（WebAudio 合成，無音檔） */
+let soundOn=true,audioCtx=null;
+function beep(freq,dur,type){if(!soundOn)return;try{
+  if(!audioCtx){const AC=window.AudioContext||window.webkitAudioContext;if(!AC)return;audioCtx=new AC();}
+  if(audioCtx.state==="suspended")audioCtx.resume();
+  const o=audioCtx.createOscillator(),g=audioCtx.createGain();
+  o.type=type||"sine";o.frequency.value=freq||660;
+  g.gain.setValueAtTime(0.12,audioCtx.currentTime);
+  g.gain.exponentialRampToValueAtTime(0.001,audioCtx.currentTime+(dur||0.15));
+  o.connect(g);g.connect(audioCtx.destination);o.start();o.stop(audioCtx.currentTime+(dur||0.15));
+}catch(e){}}
+function sfx(kind){if(kind==="good"){beep(880,.12);setTimeout(function(){beep(1320,.16);},90);}
+  else if(kind==="bad")beep(180,.25,"sawtooth");
+  else if(kind==="win"){[523,659,784,1046].forEach(function(f,i){setTimeout(function(){beep(f,.22);},i*130);});}
+  else if(kind==="hit")beep(440,.08,"square");
+  else beep(660,.1);}
+/* ============ 遊戲外殼 ============ */
+let current=null,cleanups=[];
+function onCleanup(fn){cleanups.push(fn);}
+function runCleanups(){cleanups.forEach(function(f){try{f();}catch(e){}});cleanups=[];}
+function makeCtx(game){
+  const stage=$("stage");stage.innerHTML="";
+  const ctx={game:game,el:stage,score:0,done:false,
+    setScore:function(v){ctx.score=v;$("hudScore").textContent="分數 "+v;},
+    addScore:function(v){ctx.setScore(ctx.score+v);},
+    info:function(t){$("hudInfo").textContent=t;},
+    msg:function(t){$("gMsg").textContent=t;},
+    every:function(ms,fn){const id=setInterval(fn,ms);onCleanup(function(){clearInterval(id);});return id;},
+    after:function(ms,fn){const id=setTimeout(fn,ms);onCleanup(function(){clearTimeout(id);});return id;},
+    raf:function(fn){let id=0,stop=false;const loop=function(t){if(stop)return;fn(t);id=requestAnimationFrame(loop);};id=requestAnimationFrame(loop);
+      onCleanup(function(){stop=true;cancelAnimationFrame(id);});return function(){stop=true;cancelAnimationFrame(id);};}
+  };
+  ctx.finish=function(win,detail){
+    if(ctx.done)return;ctx.done=true;runCleanups();
+    const max=ctx.maxScore||Math.max(ctx.score,100);
+    const ratio=max>0?ctx.score/max:0;
+    const stars=win?(ratio>=0.85?3:ratio>=0.55?2:1):(ratio>=0.5?1:0);
+    store.record(game.id,ctx.score);
+    sfx(win?"win":"bad");
+    stage.innerHTML="";
+    const box=el("div","result");
+    box.appendChild(el("div","stars","★".repeat(stars)+"☆".repeat(3-stars)));
+    box.appendChild(el("div","big",win?"🎉 過關成功！":"遊戲結束"));
+    box.appendChild(el("div","",detail||""));
+    box.appendChild(el("div","big","得分 "+ctx.score+" 分"));
+    const pad=el("div","pad");
+    pad.appendChild(btn("↻ 再玩一次","alt",function(){openGame(game.id);}));
+    pad.appendChild(btn("← 回遊戲庫","red",backToLibrary));
+    const nxt=nextGame(game);
+    if(nxt)pad.appendChild(btn("下一款："+nxt.title,"",function(){openGame(nxt.id);}));
+    box.appendChild(pad);stage.appendChild(box);
+    ctx.msg(win?"太棒了！可以再玩一次挑戰更高分，或挑戰下一款。":"沒關係，再試一次一定可以！");
+    $("hudBest").textContent="最佳 "+store.best(game.id);
+  };
+  return ctx;
+}
+function nextGame(game){const i=GAMES.indexOf(game);return i>=0&&i<GAMES.length-1?GAMES[i+1]:null;}
+function openGame(id){
+  const game=GAMES.find(function(g){return g.id===id;});if(!game)return;
+  runCleanups();current=game;
+  store.record(id,store.best(id));
+  $("library").classList.add("hidden");$("gameScreen").classList.remove("hidden");
+  $("gCat").textContent=game.cat;$("gId").textContent=game.id;$("gTitle").textContent=game.title;
+  $("hudScore").textContent="分數 0";$("hudInfo").textContent="";
+  $("hudBest").textContent="最佳 "+store.best(id);$("gMsg").textContent="";
+  const eng=engineFor(game);
+  $("gHow").textContent="玩法："+eng.how(game);
+  try{window.scrollTo(0,0);}catch(e){}
+  const ctx=makeCtx(game);
+  try{eng.start(ctx);}catch(err){ctx.msg("這款遊戲載入時發生問題，請按重新開始或回遊戲庫。");}
+}
+function backToLibrary(){runCleanups();current=null;$("gameScreen").classList.add("hidden");$("library").classList.remove("hidden");renderLibrary();}
+$("backBtn").addEventListener("click",backToLibrary);
+$("restartBtn").addEventListener("click",function(){if(current)openGame(current.id);});
+$("soundBtn").addEventListener("click",function(){soundOn=!soundOn;$("soundBtn").textContent=soundOn?"🔊 音效開":"🔇 音效關";if(soundOn)sfx("hit");});
+document.addEventListener("keydown",function(e){
+  if(!current)return;
+  if(e.key==="Escape"){backToLibrary();return;}
+  if(window.__keyHandler)window.__keyHandler(e);
+});
+function setKeys(fn){window.__keyHandler=fn;onCleanup(function(){if(window.__keyHandler===fn)window.__keyHandler=null;});}
+/* ============ 遊戲庫 ============ */
+function renderLibrary(){
+  const q=($("search").value||"").trim().toLowerCase();
+  const cat=$("catFilter").value;
+  const grid=$("grid");grid.innerHTML="";
+  let shown=0,playedCount=0;
+  GAMES.forEach(function(g){
+    if(store.played(g.id))playedCount++;
+    if(cat!=="全部類別"&&g.cat!==cat)return;
+    if(q&&g.title.toLowerCase().indexOf(q)<0&&g.id.indexOf(q)<0&&g.cat.indexOf(q)<0)return;
+    shown++;
+    const card=el("div","card");
+    const top=el("div","top");
+    top.appendChild(el("span","chip"+(g.cat==="精選範本"?" hot":""),g.cat));
+    top.appendChild(el("span","idtag",g.id));
+    card.appendChild(top);
+    card.appendChild(el("h3","",g.title));
+    card.appendChild(el("div","desc",engineFor(g).desc(g)));
+    const best=store.best(g.id);
+    card.appendChild(el("div","meta",store.played(g.id)?("✓ 已玩・最佳 "+best+" 分"):"尚未玩過"));
+    card.appendChild(btn("▶ 開始玩","play",function(){openGame(g.id);}));
+    grid.appendChild(card);
+  });
+  $("countText").textContent="顯示 "+shown+" / "+GAMES.length+" 款遊戲";
+  $("totalBadge").textContent="遊戲 "+GAMES.length;
+  $("playedBadge").textContent="已玩 "+playedCount;
+  if(shown===0)grid.appendChild(el("div","card","找不到符合的遊戲，換個關鍵字試試。"));
+}
+(function initLibrary(){
+  const sel=$("catFilter");
+  ["全部類別"].concat(CATEGORIES).forEach(function(c){const o=el("option","",c);o.value=c;sel.appendChild(o);});
+  sel.value="全部類別";
+  $("search").addEventListener("input",renderLibrary);
+  sel.addEventListener("change",renderLibrary);
+  $("randomBtn").addEventListener("click",function(){openGame(pick(GAMES).id);});
+})();
+/* ============ 引擎註冊與分配 ============ */
+const ENGINES={};
+function defEngine(name,desc,how,start){ENGINES[name]={name:name,desc:desc,how:how,start:start};}
+/* 依名稱關鍵字指定引擎；找不到時依類別輪替，確保同類也有不同玩法 */
+const KEYWORD_ENGINES=[
+ /* 知識類標題先攔截，避免被動作關鍵字（跳躍/競速/拼圖/接龍）誤判 */
+ [/數線|心算|數列接龍|成語接龍|多項式|二次函數|體積堆疊|火柴棒|匯率|斜率|自行車安全/,"quiz"],
+ [/飛行棋|蛇梯棋/,"dice"],[/德魯伊/,"rpg"],
+ [/數獨|肯肯/,"sudoku"],[/掃雷|地雷/,"mines"],[/2048/,"g2048"],[/推箱子/,"sokoban"],[/漢諾/,"hanoi"],
+ [/馬賽克/,"mosaic"],[/滑塊|華容道|考古拼圖/,"sliding"],[/連連看|路徑連線|配對消除|找相同/,"connect"],
+ [/密碼鎖|密碼破譯|猜密碼/,"codelock"],[/真假話|河內過河/,"sequence"],[/數織/,"pixel"],
+ [/四色地圖|燈泡/,"mosaic"],[/邏輯排程|故事排序|家務排序|漫畫排序|陣列排序/,"sortgame"],
+ [/記憶翻牌|翻牌記憶|記憶卡|找不同|猜圖/,"memory"],[/貪食蛇/,"snake"],[/打磚塊|彈珠台/,"breakout"],
+ [/打地鼠|找隱藏物|反應力/,"whack"],[/三消|消消樂/,"match3"],[/泡泡/,"bubbles"],
+ [/井字棋|雙人對戰/,"tictactoe"],[/五子棋|黑白棋|跳棋|西洋棋|象棋|圍棋/,"gomoku"],
+ [/二十一點/,"blackjack"],[/元素卡牌|怪獸卡牌|牌組構築|橋牌/,"colorcard"],
+ [/塔防|守城|防守|防衛|防線|防禦|基地|魔法守護/,"tower"],[/戰棋|棋盤征服|外交|文明發展|王國|陷阱|能源配置|資源爭奪|六角格|兵種/,"gridwar"],
+ [/座標尋寶/,"coord"],[/注音配對/,"word"],
+ [/鋼琴|和弦|音階|作曲/,"piano"],[/節拍|鼓點|打擊樂|舞蹈箭頭|節奏/,"rhythm"],
+ [/旋律|音高|音符|音色|樂器|音樂拼圖|音樂迷宮|聲音尋寶/,"melody"],
+ [/像素|積木建築|角色捏臉/,"pixel"],[/對稱/,"symmetry"],[/調色|混色|色彩混合/,"colormix"],
+ [/曼陀羅/,"mandala"],[/蓋章|印章|服裝搭配|陶藝/,"stamp"],[/拼貼|海報/,"collage"],
+ [/沙畫|光影|花園設計|室內設計|紙藝|怪獸設計/,"draw"],
+ [/卡丁車|賽車|自行車|滑雪|滑板|游泳|短跑|馬拉松|障礙賽|划船/,"racing"],
+ [/疊塔|疊疊|平衡木|堆疊挑戰/,"stack"],
+ [/足球|籃球|棒球|網球|桌球|羽球|保齡球|高爾夫|射箭|冰壺|套圈圈|角度射擊/,"aim"],
+ [/接水果|抓娃娃|釣魚|水晶收集/,"catch"],
+ [/平台|跑酷|飛行|攀岩|森林|地牢|海底|太空漫遊|冰原|火山|古墓|機器人|島嶼|洞穴|沙漠|魔法城堡|幽靈屋|時間旅行/,"runner"],
+ [/骰子|飛行棋|蛇梯棋|隨機轉盤/,"dice"],[/骨牌|多米諾/,"domino"],[/^接龍$/,"solitaire"],
+ [/出牌|配色|撲克/,"colorcard"],[/猜謎/,"quiz"]
+];
+const CAT_ENGINES={
+ "精選範本":["temple"],
+ "數學算術":["quiz"],"代數與幾何":["quiz"],"語文學習":["quiz"],"自然科學":["quiz"],
+ "金融素養":["quiz","sim"],"地理歷史":["quiz"],"生活與安全":["quiz"],"程式與AI":["quiz"],
+ "邏輯益智":["sequence","memory","sliding","connect","sortgame","codelock"],
+ "動作冒險":["runner","catch","aim"],
+ "策略塔防":["tower","gridwar"],
+ "模擬經營":["sim"],
+ "競速運動":["racing","aim"],
+ "卡牌桌遊":["colorcard","memory","dice","domino"],
+ "角色扮演":["rpg"],
+ "音樂節奏":["rhythm","melody","piano"],
+ "美術創造":["draw","pixel","mosaic","stamp","symmetry"],
+ "派對與休閒":["whack","bubbles","match3","memory","aim","catch"]
+};
+function engineNameFor(game){
+  if(game.id==="p001"||game.id==="p002")return "temple";
+  for(let i=0;i<KEYWORD_ENGINES.length;i++){if(KEYWORD_ENGINES[i][0].test(game.title))return KEYWORD_ENGINES[i][1];}
+  const list=CAT_ENGINES[game.cat]||["quiz"];
+  const num=parseInt(game.id.slice(1),10)||0;
+  return list[num%list.length];
+}
+function engineFor(game){return ENGINES[engineNameFor(game)]||ENGINES.quiz;}
+/* ============ 知識問答引擎 ============ */
+function qObj(q,ans,wrongs,exp){const opts=shuffle([String(ans)].concat(wrongs.map(String)).filter(function(v,i,a){return a.indexOf(v)===i;}).slice(0,4));
+  while(opts.length<4)opts.push(String(Number(ans)+opts.length+2));
+  return{q:q,opts:shuffle(opts),ans:String(ans),exp:exp||""};}
+function numWrongs(ans,spread){const s=spread||Math.max(3,Math.round(Math.abs(ans)*0.3));const out=[];
+  [ans+s,ans-s,ans+2*s,ans+1,ans-1,ans+10].forEach(function(v){if(v!==ans&&out.indexOf(v)<0)out.push(v);});return out.slice(0,3);}
+function gcd(a,b){while(b){const t=a%b;a=b;b=t;}return a;}
+/* 依標題主題產生計算題；回傳 null 表示改用題庫 */
+function genMath(title,lv){
+  const t=title;let a,b,c,ans;
+  const has=function(re){return re.test(t);};
+  /* 專屬主題優先，避免被通用因數/圓周等分支誤判 */
+  if(has(/最大公因數/)){const g0=pick([4,6,8,12]);a=g0*pick([2,3,5]);b=g0*pick([3,4,7]);ans=gcd(a,b);
+    return qObj(a+" 和 "+b+" 的最大公因數是？",ans,numWrongs(ans,2),"能同時整除兩數的最大數是 "+ans+"。");}
+  if(has(/最小公倍數/)){a=pick([3,4,6,8]);b=pick([4,5,6,9]);ans=a*b/gcd(a,b);
+    return qObj(a+" 和 "+b+" 的最小公倍數是？",ans,numWrongs(ans,Math.max(2,a)),"同時是兩數倍數的最小數是 "+ans+"。");}
+  if(has(/倍數/)){a=ri(3,12);ans=a*ri(3,9);
+    return qObj("下面哪一個是 "+a+" 的倍數？",ans,[ans+1,ans+2,ans+a-1].filter(function(v){return v%a!==0;}),ans+" ÷ "+a+" ＝ "+(ans/a)+"，所以是倍數。");}
+  if(has(/數線/)){a=ri(-5,5);b=ri(2,7);ans=a+b;
+    return qObj("數線上從 "+a+" 往右移動 "+b+" 格，會到哪個數？",ans,numWrongs(ans,2),"往右是加："+a+"＋"+b+"＝"+ans+"。");}
+  if(has(/負數/)){a=ri(3,15);b=ri(1,12);ans=b-a;
+    return qObj("氣溫原本 "+b+"°C，下降 "+a+"°C 後是幾度？",ans,numWrongs(ans,3),b+" − "+a+" ＝ "+ans+"°C。");}
+  if(has(/心算/)){a=ri(12,60);b=ri(3,9);c=ri(5,40);ans=a+b*c;
+    return qObj("心算挑戰："+a+" + "+b+" × "+c+" = ?",ans,[a+b+c,(a+b)*c,ans+b],"先乘後加："+b+"×"+c+"＝"+(b*c)+"，再加 "+a+" ＝ "+ans+"。");}
+  if(has(/金字塔/)){a=ri(2,9);b=ri(2,9);c=ri(2,9);ans=(a+b)+(b+c);
+    return qObj("數字金字塔底層是 "+a+"、"+b+"、"+c+"，中層是相鄰兩數之和，塔尖（中層兩數之和）是多少？",ans,numWrongs(ans,3),"中層 "+(a+b)+" 和 "+(b+c)+"，塔尖＝"+ans+"。");}
+  if(has(/不等式/)){a=ri(2,9);ans=ri(3,12);b=a*ans;
+    return qObj("x × "+a+" < "+b+"，x 是整數，x 最大可以是多少？",ans-1,numWrongs(ans-1,2),"x < "+ans+"，最大整數是 "+(ans-1)+"。");}
+  if(has(/二次函數/)){a=ri(2,6);ans=a*a-2*a;
+    return qObj("二次函數 y = x² − 2x，當 x = "+a+" 時，y 是多少？",ans,numWrongs(ans,3),a+"² − 2×"+a+" ＝ "+(a*a)+" − "+(2*a)+" ＝ "+ans+"。");}
+  if(has(/函數/)&&!has(/三角/)){a=ri(2,9);b=ri(1,9);c=ri(2,8);ans=a*c+b;
+    return qObj("函數 f(x) = "+a+"x + "+b+"，f("+c+") 是多少？",ans,numWrongs(ans,3),a+"×"+c+"＋"+b+"＝"+ans+"。");}
+  if(has(/斜率/)){a=ri(1,6);b=a*ri(2,4);ans=b/a;
+    return qObj("一條直線往右走 "+a+" 格、往上爬 "+b+" 格，斜率是多少？",ans,numWrongs(ans,1),"斜率＝上升÷水平＝"+b+"÷"+a+"＝"+ans+"。");}
+  if(has(/多項式/)){a=ri(2,6);ans=2*a+3;
+    return qObj("多項式 2x + 3，當 x = "+a+" 時值是多少？",ans,numWrongs(ans,2),"2×"+a+"＋3＝"+ans+"。");}
+  if(has(/因式分解/)){a=ri(2,7);b=ri(2,8);
+    return qObj("x² + "+(a+b)+"x + "+(a*b)+" 因式分解是？","(x+"+a+")(x+"+b+")",["(x+"+(a+1)+")(x+"+b+")","(x+"+a+")(x+"+(b+1)+")","(x−"+a+")(x+"+b+")"],"兩數相加 "+(a+b)+"、相乘 "+(a*b)+"，是 "+a+" 和 "+b+"。");}
+  if(has(/聯立/)){ans=ri(2,9);c=ri(2,9);a=ans+c;b=ans-c;
+    return qObj("聯立方程：x + y = "+a+"，x − y = "+b+"，x 是多少？",ans,numWrongs(ans,2),"兩式相加 2x＝"+(a+b)+"，x＝"+ans+"。");}
+  if(has(/指數/)){a=pick([2,3]);b=ri(3,5);ans=Math.pow(a,b);
+    return qObj(a+" 的 "+b+" 次方（"+a+"^"+b+"）是多少？",ans,numWrongs(ans,a*2),a+" 連乘 "+b+" 次＝"+ans+"。");}
+  if(has(/對數/)){a=pick([2,3,10]);b=ri(2,4);c=Math.pow(a,b);
+    return qObj("log 以 "+a+" 為底、"+c+" 的對數是多少？（"+a+" 的幾次方是 "+c+"）",b,numWrongs(b,1),a+"^"+b+"＝"+c+"，所以對數是 "+b+"。");}
+  if(has(/三角函數/)){const tb=pick([["sin 90°","1",["0","1/2","√3/2"],"直角的正弦值是 1。"],
+    ["cos 0°","1",["0","1/2","-1"],"0 度的餘弦值是 1。"],["sin 30°","1/2",["1","√3/2","0"],"30 度正弦值是 1/2。"],
+    ["tan 45°","1",["0","1/2","√3"],"45 度正切值是 1。"]]);
+    return qObj(tb[0]+" 的值是多少？",tb[1],tb[2],tb[3]);}
+  if(has(/向量/)){a=ri(1,6);b=ri(1,6);c=ri(1,6);ans=a+c;
+    return qObj("向量 ("+a+", "+b+") 加上 ("+c+", 2)，x 分量是多少？",ans,numWrongs(ans,2),"x 分量相加："+a+"＋"+c+"＝"+ans+"。");}
+  if(has(/七巧板/)){return qObj("七巧板共有幾塊板子？",7,[5,6,8],"七巧板由 7 塊板組成（5 個三角形、1 個正方形、1 個平行四邊形）。");}
+  if(has(/展開圖/)){return qObj("正方體的展開圖由幾個正方形組成？",6,[4,5,8],"正方體有 6 個面，展開圖有 6 個正方形。");}
+  if(has(/圓周率/)){a=pick([2,5,10]);ans=Math.round(2*3.14*a*10)/10;
+    return qObj("圓周率 π≈3.14，半徑 "+a+" 公分的圓，圓周長大約是多少公分？",ans.toFixed(1),[(ans+3.14).toFixed(1),(ans-3.14).toFixed(1),(ans*2).toFixed(1)],"圓周長＝2πr＝2×3.14×"+a+"≈"+ans.toFixed(1)+" 公分。");}
+  if(has(/火柴棒/)){a=ri(2,6);ans=2*a+1;
+    return qObj("用火柴棒排相連的三角形：第 1 個用 3 根、每多 1 個多 2 根。排 "+a+" 個三角形要用幾根？",ans,numWrongs(ans,2),"3＋2×"+(a-1)+"＝"+ans+" 根。");}
+  if(has(/利率比較|利率/)){const p=pick([10000,20000]);a=pick([2,3]);b=a+pick([1,2]);ans=p*b/100;
+    return qObj("存 "+p+" 元一年，A 銀行利率 "+a+"%、B 銀行 "+b+"%，選 B 可得利息多少元？",ans,numWrongs(ans,p/100),p+"×"+b+"%＝"+ans+" 元，利率高利息多。");}
+  if(has(/通膨/)){a=pick([100,200,500]);ans=a*110/100;
+    return qObj("通膨率 10%：原本 "+a+" 元的東西，一年後大約變多少元？",ans,numWrongs(ans,a/10),a+"×110%＝"+ans+" 元。");}
+  if(has(/創業成本|成本/)){a=pick([3000,5000,8000]);b=pick([1000,2000]);c=pick([500,1000]);ans=a+b+c;
+    return qObj("開店成本：租金 "+a+" 元、材料 "+b+" 元、水電 "+c+" 元，總成本是多少？",ans,numWrongs(ans,500),"三項相加＝"+ans+" 元。");}
+  if(has(/加法|相加|加一加/)){a=ri(6,40+lv*30);b=ri(5,35+lv*25);ans=a+b;return qObj(a+" + "+b+" = ?",ans,numWrongs(ans),"把兩個數合起來："+a+"＋"+b+"＝"+ans+"。");}
+  if(has(/減法|相減|找零|剩多少/)){a=ri(30,90+lv*60);b=ri(5,a-5);ans=a-b;return qObj(a+" − "+b+" = ?",ans,numWrongs(ans),a+" 拿走 "+b+"，剩下 "+ans+"。");}
+  if(has(/乘法|九九|倍數挑戰|乘一乘/)){a=ri(3,9+lv*3);b=ri(3,9);ans=a*b;return qObj(a+" × "+b+" = ?",ans,numWrongs(ans,a),a+" 的 "+b+" 倍是 "+ans+"。");}
+  if(has(/除法|平均分|分一分/)){b=ri(2,9);ans=ri(3,12+lv*4);a=b*ans;return qObj(a+" ÷ "+b+" = ?",ans,numWrongs(ans,2),"因為 "+b+" × "+ans+" ＝ "+a+"。");}
+  if(has(/分數|披薩|蛋糕分/)){const d=pick([4,6,8,10,12]);a=ri(1,d-1);b=ri(1,d-a);ans=a+b;
+    return qObj("一個披薩切成 "+d+" 片，先吃 "+a+" 片、再吃 "+b+" 片，共吃了幾分之幾？",ans+"/"+d,[(ans+1)+"/"+d,(ans-1)+"/"+d,ans+"/"+(d+2)],"同分母相加，分子 "+a+"＋"+b+"＝"+ans+"，所以是 "+ans+"/"+d+"。");}
+  if(has(/百分比|百分率|折扣|打折|%|％/)){const price=pick([200,400,500,800,1000]);const off=pick([10,20,25,30,50]);ans=price*(100-off)/100;
+    return qObj("原價 "+price+" 元，打 "+(10-off/10)+" 折（便宜 "+off+"%）後要付多少元？",ans,numWrongs(ans,price/10),"付原價的 "+(100-off)+"%，"+price+" × "+(100-off)+"% ＝ "+ans+" 元。");}
+  if(has(/小數/)){a=ri(11,99)/10;b=ri(11,99)/10;ans=Math.round((a+b)*10)/10;
+    return qObj(a.toFixed(1)+" + "+b.toFixed(1)+" = ?",ans.toFixed(1),[(ans+0.5).toFixed(1),(ans-0.3).toFixed(1),(ans+1).toFixed(1)],"小數點對齊相加，得到 "+ans.toFixed(1)+"。");}
+  if(has(/因數|倍數|公因數|公倍數/)){a=pick([12,18,24,30,36,48]);const fac=[];for(let i=2;i<a;i++)if(a%i===0)fac.push(i);ans=pick(fac);
+    const wrongs=[ans+1,ans+2,ans+3].filter(function(v){return a%v!==0;});
+    return qObj("下面哪一個是 "+a+" 的因數？",ans,wrongs,ans+" 能整除 "+a+"（"+a+"÷"+ans+"＝"+(a/ans)+"），所以是因數。");}
+  if(has(/質數|合數/)){ans=pick([2,3,5,7,11,13,17,19,23,29]);const wrongs=shuffle([4,6,8,9,10,12,14,15,21,25]).slice(0,3);
+    return qObj("下面哪一個是質數？",ans,wrongs,ans+" 只有 1 和自己兩個因數，是質數。");}
+  if(has(/座標|位置|棋盤格/)){a=ri(1,8);b=ri(1,8);ans="("+a+", "+b+")";
+    return qObj("寶藏在橫排第 "+a+" 格、直排第 "+b+" 格，它的座標（x, y）是？",ans,["("+b+", "+a+")","("+(a+1)+", "+b+")","("+a+", "+(b+1)+")"],"座標先寫 x（橫）再寫 y（直）：("+a+", "+b+")。");}
+  if(has(/方程式|未知數|解謎數|天平/)){ans=ri(3,20);a=ri(2,15);b=a+ans;
+    return qObj("x + "+a+" = "+b+"，x 是多少？",ans,numWrongs(ans,3),"兩邊同減 "+a+"，x ＝ "+b+" − "+a+" ＝ "+ans+"。");}
+  if(has(/面積|周長|長方形|正方形/)){a=ri(3,15);b=ri(3,12);
+    if(R()<0.5){ans=a*b;return qObj("長方形長 "+a+" 公分、寬 "+b+" 公分，面積是多少平方公分？",ans,numWrongs(ans,a),"面積＝長×寬＝"+a+"×"+b+"＝"+ans+"。");}
+    ans=2*(a+b);return qObj("長方形長 "+a+" 公分、寬 "+b+" 公分，周長是多少公分？",ans,numWrongs(ans,4),"周長＝（長＋寬）×2＝"+ans+"。");}
+  if(has(/三角形|角度|內角/)){a=pick([30,40,50,60,70]);b=pick([30,45,60,80]);ans=180-a-b;
+    return qObj("三角形兩個角是 "+a+"° 和 "+b+"°，第三個角是幾度？",ans,numWrongs(ans,10),"三角形內角和 180°，180−"+a+"−"+b+"＝"+ans+"°。");}
+  if(has(/圓形|圓周|半徑|直徑/)){a=ri(2,12);ans=a*2;
+    return qObj("一個圓的半徑是 "+a+" 公分，直徑是多少公分？",ans,numWrongs(ans,2),"直徑＝半徑×2＝"+ans+" 公分。");}
+  if(has(/時間|時鐘|幾點|分鐘/)){a=ri(1,11);b=pick([0,15,30,45]);const add=pick([30,45,60,90]);let tot=a*60+b+add;const hh=Math.floor(tot/60)%12||12,mm=tot%60;
+    ans=hh+":"+String(mm).padStart(2,"0");
+    return qObj("現在 "+a+":"+String(b).padStart(2,"0")+"，過了 "+add+" 分鐘後是幾點？",ans,[(hh%12+1)+":"+String(mm).padStart(2,"0"),hh+":"+String((mm+15)%60).padStart(2,"0"),((hh+10)%12+1)+":"+String(mm).padStart(2,"0")],"把分鐘加上去，得到 "+ans+"。");}
+  if(has(/長度|公尺|公分|公里|單位換算|重量|公斤|容量|公升/)){a=ri(2,9);ans=a*100;
+    return qObj(a+" 公尺等於多少公分？",ans,[a*10,a*1000,a*100+50],"1 公尺＝100 公分，"+a+" 公尺＝"+ans+" 公分。");}
+  if(has(/機率|可能性|骰子機率/)){return qObj("擲一顆公平骰子，出現偶數的機率是？","1/2",["1/3","1/6","2/3"],"偶數有 2、4、6 共 3 種，3/6＝1/2。");}
+  if(has(/平均|平均數/)){a=ri(60,95);b=ri(60,95);c=ri(60,95);const sum=a+b+c;if(sum%3!==0)c+=3-(sum%3);ans=(a+b+c)/3;
+    return qObj("三次測驗分數 "+a+"、"+b+"、"+c+"，平均是多少？",ans,numWrongs(ans,4),"總分 "+(a+b+c)+" ÷ 3 ＝ "+ans+"。");}
+  if(has(/比和比值|比例|比率/)){a=ri(2,6);b=a*ri(2,4);ans=b/a;
+    return qObj(a+" : "+b+" 化成最簡整數比，後項是前項的幾倍？",ans,numWrongs(ans,1),b+" ÷ "+a+" ＝ "+ans+" 倍。");}
+  if(has(/二進位|二進制|binary/i)){ans=ri(5,31);const bin=ans.toString(2);
+    return qObj("二進位 "+bin+" 換成十進位是多少？",ans,numWrongs(ans,2),"各位數乘上 2 的次方相加，得到 "+ans+"。");}
+  if(has(/複利|利息|存款|儲蓄|定存/)){const p=pick([10000,20000,50000]);const rate=pick([2,5,10]);ans=p*(100+rate)/100;
+    return qObj("存入 "+p+" 元，年利率 "+rate+"%，一年後本利和是多少元？",ans,numWrongs(ans,p*rate/100),"利息＝"+p+"×"+rate+"%＝"+(p*rate/100)+"，本利和＝"+ans+" 元。");}
+  if(has(/匯率|換匯|美元|日圓|外幣/)){a=pick([5,10,20,50,100]);ans=a*32;
+    return qObj("假設 1 美元＝32 元台幣，"+a+" 美元換成多少台幣？",ans,numWrongs(ans,64),a+" × 32 ＝ "+ans+" 元。");}
+  if(has(/預算|零用錢|存錢目標/)){a=pick([500,1000,1500]);b=ri(1,8)*50;ans=a-b;
+    return qObj("零用錢 "+a+" 元，買文具花了 "+b+" 元，還剩多少元？",ans,numWrongs(ans,50),a+" − "+b+" ＝ "+ans+" 元。");}
+  if(has(/四則|運算|混合/)){a=ri(3,12);b=ri(2,9);c=ri(2,20);ans=a*b+c;
+    return qObj(a+" × "+b+" + "+c+" = ?（先乘除後加減）",ans,[a*(b+c),a*b-c,ans+b],"先算 "+a+"×"+b+"＝"+(a*b)+"，再加 "+c+" ＝ "+ans+"。");}
+  if(has(/估算|大約|概數|四捨五入/)){a=ri(120,980);ans=Math.round(a/100)*100;
+    return qObj(a+" 四捨五入到百位大約是多少？",ans,[ans+100,ans-100,ans+50],"看十位數決定進位，得到 "+ans+"。");}
+  if(has(/奇數|偶數/)){ans=pick([7,13,21,35,47,59]);const wrongs=shuffle([8,12,20,34,46,58]).slice(0,3);
+    return qObj("下面哪一個是奇數？",ans,wrongs,ans+" 不能被 2 整除，是奇數。");}
+  if(has(/數列|規律|找規律|接龍數/)){a=ri(2,9);b=ri(2,7);const seq=[a,a+b,a+2*b,a+3*b];ans=a+4*b;
+    return qObj("數列 "+seq.join(", ")+", ? 下一個數是？",ans,numWrongs(ans,b),"每次加 "+b+"，下一個是 "+ans+"。");}
+  if(has(/排序|比大小|最大|最小/)){const nums=shuffle([ri(11,99),ri(11,99),ri(11,99),ri(11,99)]);ans=Math.max.apply(null,nums);
+    return qObj("下面哪個數最大？",ans,nums.filter(function(v){return v!==ans;}).slice(0,3),"逐一比較，"+ans+" 最大。");}
+  if(has(/圖形|形狀|邊數|對稱軸/)){return qObj("正方形有幾條對稱軸？",4,[2,3,6],"正方形上下、左右、兩條對角線共 4 條對稱軸。");}
+  if(has(/體積|立方/)){a=ri(2,6);ans=a*a*a;
+    return qObj("邊長 "+a+" 公分的正方體，體積是多少立方公分？",ans,numWrongs(ans,a*a),"體積＝邊長³＝"+a+"³＝"+ans+"。");}
+  return null;
+}
+/* 策展題庫：[題目, 正解, [錯誤選項], 解析] */
+const BANKS={
+"語文學習":[
+["「守株待兔」比喻什麼？","死守經驗、不知變通",["努力工作","速度很快","守護家園"],"農夫守著樹樁等兔子，比喻不知變通。"],
+["下列哪個是「快樂」的同義詞？","愉快",["難過","生氣","疲倦"],"愉快和快樂意思相近。"],
+["「春眠不覺曉」的下一句是？","處處聞啼鳥",["夜來風雨聲","花落知多少","低頭思故鄉"],"出自孟浩然《春曉》。"],
+["哪個字和「清」同部首？","溪",["晴","請","情"],"清、溪都是水部。"],
+["「他跑得像風一樣快」用了什麼修辭？","譬喻",["誇飾","排比","倒裝"],"把跑速比作風，是譬喻。"],
+["英文「apple」是什麼意思？","蘋果",["香蕉","葡萄","橘子"],"apple 是蘋果。"],
+["「一目十行」形容什麼？","閱讀速度很快",["眼睛很大","走路很快","記性很好"],"一目十行形容看書快。"],
+["哪個詞是動詞？","奔跑",["美麗","學校","快樂"],"奔跑是動作，是動詞。"],
+["注音「ㄕㄨ」可以是哪個字？","書",["水","山","手"],"書的注音是ㄕㄨ。"],
+["「亡羊補牢」告訴我們？","出錯後及時補救還不晚",["羊很難養","要養很多羊","牢要蓋大一點"],"比喻犯錯後補救仍來得及。"],
+["英文「library」是什麼地方？","圖書館",["醫院","市場","車站"],"library 是圖書館。"],
+["哪一句是疑問句？","你吃飯了嗎？",["我去上學。","快一點！","真漂亮啊！"],"有「嗎」並在提問，是疑問句。"]],
+"自然科學":[
+["植物行光合作用需要什麼？","陽光、水和二氧化碳",["月光和沙子","風和石頭","只要土壤"],"光合作用需要光、水、CO₂，產生氧氣和養分。"],
+["水在幾度會結冰（常壓）？","0°C",["10°C","-50°C","100°C"],"水在 0°C 結冰、100°C 沸騰。"],
+["地球繞太陽一圈大約多久？","一年",["一天","一個月","一小時"],"地球公轉一圈約 365 天。"],
+["哪一種動物是哺乳類？","鯨魚",["鯊魚","企鵝","青蛙"],"鯨魚用肺呼吸、哺乳，是哺乳類。"],
+["磁鐵的哪兩極會互相吸引？","N 極和 S 極",["N 極和 N 極","S 極和 S 極","都不吸引"],"異極相吸、同極相斥。"],
+["聲音靠什麼傳播？","介質的振動",["光線","磁力","什麼都不用"],"聲音需要空氣等介質振動傳播。"],
+["月亮本身會發光嗎？","不會，反射太陽光",["會，自己發光","只在滿月發光","靠星星照亮"],"月光是反射的太陽光。"],
+["哪個是可再生能源？","太陽能",["煤炭","石油","天然氣"],"太陽能取之不盡，是再生能源。"],
+["人體最大的器官是？","皮膚",["心臟","肝臟","肺"],"皮膚覆蓋全身，是最大器官。"],
+["種子發芽最不需要哪一項？","陽光（初期）",["水","空氣","適當溫度"],"發芽初期靠種子養分，先不需要陽光。"],
+["電路要通電，開關必須？","閉合（打開通路）",["斷開","拿掉電池","換粗電線"],"開關閉合形成完整迴路才通電。"],
+["彩虹是陽光被什麼分解的？","水滴折射",["雲朵反射","風吹散","月亮照射"],"雨後水滴折射陽光形成彩虹。"]],
+"金融素養":[
+["什麼是「需要」而不是「想要」？","三餐食物",["最新款遊戲機","名牌球鞋","限量公仔"],"食物是生活必需，其他是想要。"],
+["把錢存在銀行，最主要的好處是？","安全並獲得利息",["錢會變不見","可以亂花","不用記帳"],"存款安全且有利息收入。"],
+["看到「買一送一」，應該先想什麼？","我真的需要兩個嗎？",["馬上買","買越多越好","借錢也要買"],"促銷前先確認需求，避免浪費。"],
+["什麼是「預算」？","事先規劃錢怎麼用",["把錢花光","借錢計畫","買東西清單而已"],"預算是收入與支出的事先規劃。"],
+["信用卡刷卡後要做什麼？","在期限內繳清帳款",["不用還","只還一點點就好","等銀行忘記"],"逾期會產生利息與信用問題。"],
+["投資一定會賺錢嗎？","不一定，有風險",["一定賺","存越久越賠","政府保證賺"],"投資有賺有賠，要評估風險。"],
+["緊急預備金是為了什麼？","應付突發狀況",["買玩具","請客吃飯","抽獎"],"預備金應付生病、修理等突發支出。"],
+["哪種行為是詐騙警訊？","要求提供驗證碼給陌生人",["去銀行臨櫃存款","看收據記帳","比價後購買"],"驗證碼絕不能給別人。"],
+["「複利」的意思是？","利息也會生利息",["利息變兩倍","不用付利息","只算本金"],"複利是利滾利，長期效果大。"],
+["記帳最大的幫助是？","看清錢花去哪裡",["讓錢變多","不用存錢","可以借更多錢"],"記帳能找出不必要的支出。"]],
+"地理歷史":[
+["台灣最高的山是？","玉山",["阿里山","陽明山","合歡山"],"玉山海拔 3952 公尺，是台灣最高峰。"],
+["台灣的首都是？","台北市",["台中市","高雄市","台南市"],"台北市是台灣首都。"],
+["世界最大的海洋是？","太平洋",["大西洋","印度洋","北冰洋"],"太平洋面積最大。"],
+["金字塔是哪個古文明的建築？","古埃及",["古羅馬","古希臘","馬雅"],"金字塔是古埃及法老王的陵墓。"],
+["台灣最長的河流是？","濁水溪",["淡水河","高屏溪","大甲溪"],"濁水溪全長約 187 公里最長。"],
+["哪個國家人口最多（近年）？","印度",["美國","日本","巴西"],"印度人口已超越中國居世界第一。"],
+["鄭成功來台灣是哪一年？","1661 年",["1895 年","1945 年","1624 年"],"鄭成功 1661 年登陸台灣。"],
+["赤道通過的氣候通常是？","炎熱多雨",["寒冷乾燥","四季分明","終年積雪"],"赤道附近日照強、雨量多。"],
+["萬里長城在哪個國家？","中國",["日本","韓國","越南"],"長城是中國古代防禦工事。"],
+["台灣四面環海，東邊是哪個海？","太平洋",["台灣海峽","巴士海峽","東海"],"台灣東臨太平洋。"],
+["地圖上「比例尺」有什麼用？","換算實際距離",["看天氣","找方向而已","裝飾"],"比例尺把圖上距離換算成實際距離。"],
+["哪個節日是紀念屈原？","端午節",["中秋節","元宵節","清明節"],"端午節划龍舟、吃粽子紀念屈原。"]],
+"生活與安全":[
+["過馬路時應該？","走斑馬線、看號誌",["邊滑手機邊走","直接衝過去","在車陣中穿梭"],"遵守號誌、走行人穿越道最安全。"],
+["陌生人給你糖果要你跟他走，應該？","拒絕並告訴大人",["跟他去","先吃再說","不要告訴任何人"],"不跟陌生人走，立刻求助大人。"],
+["發生火災時應該？","低姿勢往出口逃生並打 119",["搭電梯下樓","躲在衣櫃","先收拾玩具"],"火災勿搭電梯，低身避煙逃生。"],
+["騎腳踏車時要戴什麼？","安全帽",["墨鏡","耳機","手套就好"],"安全帽能保護頭部。"],
+["網路上有人要你的照片和地址，應該？","不給並告訴家長",["馬上傳給他","給一半就好","約他見面"],"個人資料不能給網路陌生人。"],
+["地震時在教室應該？","躲到桌下保護頭部",["衝到窗邊","搭電梯","站在書櫃旁"],"趴下、掩護、穩住，躲桌下。"],
+["哪種食物最均衡？","飯、菜、肉、水果都吃",["只吃炸雞","只喝飲料","只吃甜點"],"均衡飲食要多樣化。"],
+["眼睛累了應該？","休息看遠方",["繼續盯螢幕","揉眼睛用力","關燈看手機"],"每 30 分鐘休息、看遠處放鬆。"],
+["手髒了吃東西前要？","用肥皂洗手",["擦在衣服上","直接吃","用水沖一下就好"],"肥皂洗手能去除病菌。"],
+["打雷下雨時在哪裡最安全？","室內",["大樹下","空曠操場","游泳池"],"雷雨時待室內、遠離水和大樹。"]],
+"程式與AI":[
+["程式裡的「迴圈」有什麼用？","重複執行一段指令",["讓程式變慢","刪除檔案","畫圖專用"],"迴圈讓重複工作自動完成。"],
+["「變數」像什麼？","裝資料的盒子",["一把鑰匙","一扇門","一本書"],"變數儲存會改變的資料。"],
+["AI 是什麼的縮寫？","人工智慧",["自動網路","高級電腦","網路遊戲"],"AI = Artificial Intelligence 人工智慧。"],
+["電腦只看得懂什麼？","0 和 1",["中文","圖片","聲音"],"電腦以二進位 0/1 儲存資料。"],
+["「如果下雨就帶傘」是哪種程式概念？","條件判斷",["迴圈","變數","排序"],"if 條件判斷決定要不要執行。"],
+["演算法是什麼？","解決問題的步驟",["一種電腦","網路速度","遊戲名稱"],"演算法是清楚的解題步驟。"],
+["哪個是程式語言？","Python",["HTML 海報","Wi-Fi","USB"],"Python 是常用程式語言。"],
+["除錯（debug）是做什麼？","找並修正程式錯誤",["刪除程式","加快網路","換電腦"],"debug 是找出並修好錯誤。"],
+["AI 回答問題的資料來自？","訓練時學到的大量資料",["它自己亂猜","魔法","即時偷看答案"],"AI 從大量資料中學習規律。"],
+["密碼設定哪個最安全？","長且混合大小寫數字符號",["生日","123456","自己的名字"],"長而複雜的密碼較難被猜。"],
+["排序演算法的目的是？","把資料依序排好",["把資料刪掉","讓資料變大","複製資料"],"排序讓資料由小到大或反之。"],
+["感測器在機器人身上像什麼？","眼睛和耳朵",["輪子","電池","外殼"],"感測器負責感知環境。"]],
+"數學算術":[], "代數與幾何":[],
+"邏輯益智":[
+["小明比小華高，小華比小美高，誰最高？","小明",["小華","小美","一樣高"],"小明＞小華＞小美。"],
+["3 隻貓 3 天抓 3 隻老鼠，1 隻貓 1 天抓幾隻？","1/3 隻（平均）",["1 隻","3 隻","9 隻"],"每隻貓每天平均抓 1/3 隻。"],
+["星期三的後天是星期幾？","星期五",["星期四","星期六","星期一"],"星期三→四→五。"]],
+"派對與休閒":[
+["謎語：什麼東西越洗越髒？","水",["衣服","手","碗"],"水洗了東西自己變髒。"],
+["謎語：什麼門永遠關不上？","球門",["木門","鐵門","車門"],"球門沒有門板。"],
+["謎語：小明總是買東西不付錢，為什麼沒事？","因為他在玩大富翁遊戲",["店員沒發現","他跑很快","他是老闆"],"遊戲裡不用真錢。"]]
+};
+/* 主題題庫：標題關鍵字 → 專屬題目，避免同類別亂抽題 */
+const TOPIC_BANKS=[
+[/成語/,[
+["「畫蛇添足」比喻什麼？","多此一舉、弄巧成拙",["畫畫很好","走路很快","蛇很長"],"蛇沒有腳，添足反而壞事。"],
+["「井底之蛙」形容什麼？","見識狹窄",["很會游泳","住在井邊","聲音很大"],"只看見井口的天空。"],
+["成語接龍：「一心一意」最後一字「意」，下一個成語開頭應該是？","意氣風發",["一帆風順","心花怒放","三心二意"],"接龍要用上一成語的尾字開頭。"]]],
+[/英文單字|翻譯/,[
+["英文「dog」是什麼意思？","狗",["貓","鳥","魚"],"dog 是狗。"],
+["「謝謝」的英文是？","Thank you",["Hello","Goodbye","Sorry"],"Thank you 是謝謝。"],
+["英文「book」是什麼？","書",["筆","桌子","門"],"book 是書。"]]],
+[/英文拼字/,[
+["「貓」的英文拼字是？","cat",["cut","cot","act"],"cat 是貓。"],
+["「太陽」的英文拼字是？","sun",["son","run","fun"],"sun 是太陽。"],
+["「水」的英文拼字是？","water",["waiter","winter","woter"],"water 是水。"]]],
+[/同義詞/,[
+["「高興」的同義詞是？","開心",["難過","生氣","害怕"],"高興和開心意思相近。"],
+["「巨大」的同義詞是？","龐大",["微小","普通","輕巧"],"巨大、龐大都表示很大。"],
+["「迅速」的同義詞是？","快速",["緩慢","安靜","小心"],"迅速就是快速。"]]],
+[/反義詞/,[
+["「熱」的反義詞是？","冷",["暖","燙","溫"],"熱的相反是冷。"],
+["「高」的反義詞是？","低（矮）",["長","大","遠"],"高的相反是低。"],
+["「開始」的反義詞是？","結束",["出發","進行","準備"],"開始的相反是結束。"]]],
+[/部首/,[
+["「河、湖、海」共同的部首是？","水部（氵）",["木部","口部","手部"],"都和水有關，是水部。"],
+["「打、拍、拉」共同的部首是？","手部（扌）",["足部","言部","心部"],"都是手部動作。"],
+["「花、草、菜」共同的部首是？","艸部（艹）",["木部","竹部","禾部"],"植物多是艸部。"]]],
+[/筆順/,[
+["寫「人」字，第一筆是？","撇（丿）",["捺（㇏）","橫","豎"],"人先撇後捺。"],
+["寫「十」字，先寫哪一筆？","橫",["豎","撇","點"],"先橫後豎。"],
+["寫「口」字，最後一筆是？","橫折（封口）",["豎","撇","點"],"口最後封口。"]]],
+[/錯字/,[
+["哪一句有錯字？","我門去上學",["我們去上學","他去學校","她在家裡"],"「我們」的們寫錯成門。"],
+["「再見」的「再」和「在」的差別？","再=又一次，在=位置",["完全一樣","再是位置","在是又一次"],"再見、再來用再；在家用在。"],
+["哪個詞寫法正確？","已經",["以經","己經","已徑"],"已經的已是正確寫法。"]]],
+[/古詩/,[
+["「床前明月光」的下一句是？","疑是地上霜",["舉頭望明月","低頭思故鄉","春眠不覺曉"],"李白《靜夜思》。"],
+["「白日依山盡」的下一句是？","黃河入海流",["欲窮千里目","更上一層樓","春風又綠江南岸"],"王之渙《登鸛雀樓》。"],
+["「春眠不覺曉」是誰的詩？","孟浩然",["李白","杜甫","蘇軾"],"孟浩然《春曉》。"]]],
+[/文法|時態/,[
+["「I ___ a student.」空格填？","am",["is","are","be"],"I 後面用 am。"],
+["「昨天我去學校」的英文時態是？","過去式（went）",["現在式（go）","未來式（will go）","進行式"],"昨天是過去，用 went。"],
+["「She ___ to school every day.」填？","goes",["go","going","gone"],"第三人稱單數加 es。"]]],
+[/片語/,[
+["英文片語「look after」是什麼意思？","照顧",["看後面","尋找","小心"],"look after 是照顧。"],
+["「get up」是什麼意思？","起床",["得到","上去","放棄"],"get up 是起床。"],
+["「thank you very much」是？","非常謝謝你",["對不起","沒關係","再見"],"加強版的謝謝。"]]],
+[/聽力/,[
+["聽到「ㄆㄧㄥˊ ㄍㄨㄛˇ」是哪個詞？","蘋果",["葡萄","西瓜","香蕉"],"蘋果讀ㄆㄧㄥˊ ㄍㄨㄛˇ。"],
+["哪兩個字讀音相同？","清和輕（都是ㄑㄧㄥ）",["山和水","天和地","大和小"],"清、輕同音ㄑㄧㄥ。"],
+["聽到英文「three」是數字幾？","3",["2","5","8"],"three 是三。"]]],
+[/造句|閱讀|對話/,[
+["哪一句最完整？","小明在公園裡踢足球。",["小明踢。","在公園。","足球小明。"],"完整句子要有主詞和動作。"],
+["對話：別人說「謝謝你」，應該回答？","不客氣",["對不起","再見","你好"],"回應謝謝用不客氣。"],
+["閱讀短文時，先看什麼最有幫助？","標題",["最後一字","頁碼","插圖顏色"],"標題先告訴你主題。"]]],
+[/詞性/,[
+["「美麗」是什麼詞性？","形容詞",["名詞","動詞","副詞"],"美麗形容樣子，是形容詞。"],
+["「學校」是什麼詞性？","名詞",["動詞","形容詞","介詞"],"學校是地方名稱，是名詞。"],
+["「慢慢地」是什麼詞性？","副詞",["名詞","動詞","形容詞"],"修飾動作方式，是副詞。"]]],
+[/太陽系|月相|公轉/,[
+["太陽系中最大的行星是？","木星",["地球","火星","土星"],"木星體積最大。"],
+["月相變化是因為？","太陽照亮月球的角度改變",["月亮形狀改變","雲遮住月亮","地球影子天天遮"],"我們看到的亮面比例不同。"],
+["地球自轉一圈大約多久？","一天（24 小時）",["一年","一個月","一小時"],"自轉造成晝夜。"]]],
+[/反射|折射/,[
+["鏡子能照出影像是因為光的？","反射",["折射","吸收","繞射"],"光在鏡面反射。"],
+["筷子放進水裡看起來彎折是因為？","光的折射",["光的反射","水很重","筷子變軟"],"光從水到空氣方向改變。"],
+["彩虹形成和什麼有關？","水滴折射陽光",["月亮反射","風吹雲","閃電"],"水滴把陽光分成七色。"]]],
+[/電路|磁力/,[
+["電路中電池的作用是？","提供電能",["發光","開關","導線"],"電池是電源。"],
+["磁鐵能吸引哪種東西？","鐵釘",["木頭","塑膠","紙"],"磁鐵吸鐵、鈷、鎳。"],
+["燈泡不亮，可能是？","電路斷開了",["電池太新","電線太直","開關太亮"],"迴路不完整就不通電。"]]],
+[/聲波/,[
+["聲音傳播需要什麼？","介質（空氣等）",["真空","光線","磁力"],"真空不能傳聲。"],
+["聲音高低（音調）由什麼決定？","振動頻率",["音量大小","距離","顏色"],"頻率越高音調越高。"],
+["回聲是聲音的什麼現象？","反射",["折射","吸收","繞射"],"聲音撞到牆反射回來。"]]],
+[/重力|拋物線/,[
+["蘋果會往下掉是因為？","地球重力",["風吹","磁力","空氣推"],"重力把物體拉向地心。"],
+["把球斜斜丟出去，球的路徑像？","拋物線（弧線）",["直線","圓圈","方形"],"受重力影響走弧線。"],
+["在月球上跳得比地球高，因為？","月球重力較小",["月球沒空氣","月球比較亮","月球比較小顆看起來"],"月球重力約地球 1/6。"]]],
+[/浮力|密度/,[
+["木頭浮在水上、鐵塊沉下去，主要是因為？","密度不同",["顏色不同","形狀不同","溫度不同"],"密度比水小浮、大沉。"],
+["船是鐵做的卻能浮，因為？","船身空心、平均密度小",["鐵變輕了","水有磁力","船跑得快"],"排水量大、浮力足夠。"],
+["把冰塊放進水裡會？","浮在水面上",["沉到底","馬上消失","變成氣體"],"冰密度比水小。"]]],
+[/熱傳導|水循環/,[
+["金屬湯匙放熱湯裡柄會變熱，是因為？","熱傳導",["熱輻射而已","湯匙自己發熱","水蒸氣"],"熱沿金屬傳遞。"],
+["水循環的順序是？","蒸發→凝結成雲→降雨",["降雨→蒸發→凝結","凝結→降雨→蒸發","蒸發→降雨→凝結"],"太陽加熱水面蒸發成雲再降雨。"],
+["穿深色衣服夏天比較熱，因為？","吸收較多陽光熱量",["深色比較厚","深色不透氣而已","心理作用"],"深色吸熱多。"]]],
+[/元素|酸鹼|分子/,[
+["水的化學式是？","H₂O",["CO₂","O₂","NaCl"],"兩個氫一個氧。"],
+["檸檬汁是酸性還是鹼性？","酸性",["鹼性","中性","沒味道"],"檸檬含檸檬酸。"],
+["氧氣的元素符號是？","O",["H","C","Fe"],"O 是氧。"]]],
+[/食物鏈|生態/,[
+["食物鏈中，草被兔子吃、兔子被狐狸吃，生產者是？","草",["兔子","狐狸","太陽"],"植物行光合作用是生產者。"],
+["蜜蜂消失會影響什麼？","植物授粉與結果",["下雨","地震","月亮"],"蜜蜂幫忙授粉。"],
+["保護生態最好的做法是？","不亂丟垃圾、保護棲地",["抓走所有動物","砍光樹木","把河填平"],"保護棲地生態才平衡。"]]],
+[/器官|人體/,[
+["負責把血液送到全身的器官是？","心臟",["肺","胃","肝"],"心臟是幫浦。"],
+["我們呼吸時交換氣體的器官是？","肺",["心臟","腎","腸"],"肺吸氧排二氧化碳。"],
+["消化食物主要在哪裡進行？","胃和腸",["肺","心臟","骨頭"],"胃腸分解吸收養分。"]]],
+[/ETF|投資組合|再平衡/,[
+["ETF 是什麼？","一籃子股票組成的基金",["一種貨幣","一家銀行","保險商品"],"ETF 分散投資一籃子資產。"],
+["投資組合分散的好處是？","降低單一標的風險",["保證賺錢","不用看盤","利息變高"],"不要把雞蛋放同一籃子。"],
+["資產再平衡是做什麼？","把比例調回原設定",["全部賣掉","借錢加碼","換成現金"],"定期調整維持風險水準。"]]],
+[/股票|期貨|停損|風險管理/,[
+["買股票代表什麼？","成為公司股東之一",["借錢給公司","買下整家公司","存款"],"股東分享公司盈虧。"],
+["停損的意思是？","虧損到設定點就賣出",["一直等它漲","加碼攤平","借錢買更多"],"停損控制最大虧損。"],
+["期貨的風險為什麼高？","槓桿放大盈虧",["完全沒風險","政府保證","只能賺"],"槓桿讓漲跌都放大。"]]],
+[/保險/,[
+["保險的主要功能是？","分攤意外風險",["賺大錢","存錢買房","避稅而已"],"用小保費換大保障。"],
+["買保險前最該看什麼？","保障內容與除外條款",["廣告明星","贈品","業務員長相"],"看懂保什麼、不保什麼。"],
+["健保是什麼？","全民健康保險",["健身房會員","健康食品","醫療器材"],"生病就醫有給付。"]]],
+[/信用卡/,[
+["信用卡帳單到期應該？","全額繳清避免利息",["只繳最低就好","不繳","等下個月一起"],"只繳最低會產生高利息。"],
+["刷卡前應該先想？","我付得起嗎？",["額度還很多","有回饋就刷","先刷再說"],"量入為出。"],
+["信用卡遺失要馬上？","打給銀行掛失",["等它自己回來","繼續用","告訴朋友"],"掛失防止被盜刷。"]]],
+[/台灣縣市/,[
+["台灣最南端的縣是？","屏東縣",["高雄市","台東縣","嘉義縣"],"屏東在台灣最南端。"],
+["日月潭在哪個縣？","南投縣",["台中市","彰化縣","雲林縣"],"日月潭在南投魚池。"],
+["台灣面積最大的縣是？","花蓮縣",["台東縣","南投縣","屏東縣"],"花蓮面積最大。"]]],
+[/國旗/,[
+["日本國旗的圖案是？","白底紅色圓形",["紅底白星","藍白條紋","綠色十字"],"日本是太陽旗。"],
+["美國國旗上的星星代表？","50 個州",["50 個總統","50 條河","50 年歷史"],"一州一顆星。"],
+["台灣國旗左上角是？","青天白日",["紅太陽","黃星星","綠十字"],"青天白日滿地紅。"]]],
+[/首都/,[
+["日本的首都？","東京",["大阪","京都","名古屋"],"東京是日本首都。"],
+["法國的首都？","巴黎",["倫敦","羅馬","柏林"],"巴黎是法國首都。"],
+["韓國的首都？","首爾",["釜山","仁川","大邱"],"首爾是韓國首都。"]]],
+[/地圖定位|經緯度/,[
+["經線是連接哪兩點的線？","南北極",["東西兩端","赤道兩端","任意兩城"],"經線通過南北極。"],
+["緯度 0 度是？","赤道",["北極","南極","本初子午線"],"赤道緯度為 0。"],
+["地圖上北方通常在？","上方",["下方","左邊","右邊"],"上北下南左西右東。"]]],
+[/地形|河流|氣候/,[
+["台灣地形主要特徵是？","多山、平原在西部",["全是沙漠","全是平原","全是高原"],"中央山脈縱貫。"],
+["哪條河是台灣最長的？","濁水溪",["淡水河","大甲溪","高屏溪"],"濁水溪約 187 公里。"],
+["台灣屬於哪種氣候？","副熱帶季風氣候",["寒帶氣候","沙漠氣候","地中海氣候"],"夏季多雨、颱風多。"]]],
+[/時區/,[
+["地球分成幾個時區？","24 個",["12 個","10 個","60 個"],"經度每 15 度一區。"],
+["台灣時間比日本？","慢 1 小時",["快 1 小時","一樣","慢 5 小時"],"日本在東九區、台灣東八區。"],
+["往東跨過換日線，日期要？","減一天",["加一天","不變","加一週"],"換日線調整日期。"]]],
+[/交通路線/,[
+["台灣高鐵最北站是？","南港站",["台北站","板橋站","桃園站"],"高鐵北端南港。"],
+["搭捷運時應該？","先下後上、站穩扶好",["擠在門口","大聲講電話","吃東西"],"捷運禮儀。"],
+["高速公路的速限標誌代表？","最高（或最低）行車速度",["建議速度而已","里程數","收費金額"],"遵守速限保安全。"]]],
+[/年表|古文明|文化遺產|歷史人物|博物館/,[
+["金字塔是哪個文明的建築？","古埃及",["古羅馬","馬雅","印度"],"法老王陵墓。"],
+["孔子是哪個時代的思想家？","春秋時代",["唐朝","明朝","清朝"],"孔子生於春秋。"],
+["故宮博物院最有名的寶物之一是？","翠玉白菜",["蒙娜麗莎","兵馬俑","羅塞塔石碑"],"翠玉白菜是鎮館之寶。"]]],
+[/航線|絲路/,[
+["絲路主要連接哪兩地？","中國與歐洲（中亞）",["日本與美國","台灣與澳洲","非洲與南美"],"古代貿易通道。"],
+["鄭和下西洋是哪個朝代？","明朝",["唐朝","宋朝","清朝"],"明成祖派鄭和。"],
+["海上航行定位古代靠什麼？","星星與羅盤",["GPS","手機","雷達"],"觀星和指南針。"]]],
+[/人口|資源地圖/,[
+["台灣人口最多的城市是？","新北市",["台北市","台中市","高雄市"],"新北人口逾 400 萬。"],
+["哪種是台灣重要水資源？","水庫蓄水",["海水直接喝","冰川","地下岩漿"],"水庫調節供水。"],
+["人口密度高代表？","單位面積住很多人",["土地很大","人很少","房子很矮"],"密度＝人數÷面積。"]]],
+[/交通號誌|行人安全/,[
+["紅燈亮時行人應該？","停下來等綠燈",["快速通過","看沒車就走","邊滑手機邊走"],"紅燈停。"],
+["過馬路要走？","斑馬線（行人穿越道）",["任意地方","車陣中間","分隔島上"],"走穿越道最安全。"],
+["黃燈亮起代表？","即將變紅燈、準備停",["加速衝過去","可以慢慢走","沒意義"],"黃燈警告。"]]],
+[/自行車安全/,[
+["騎自行車要戴？","安全帽",["耳機聽音樂","墨鏡就好","什麼都不用"],"保護頭部。"],
+["騎車轉彎前要？","打手勢並回頭確認",["突然轉","閉眼轉","按喇叭就好"],"讓後方知道方向。"],
+["晚上騎車需要？","前後車燈",["穿黑衣","關掉燈","騎快一點"],"讓別人看見你。"]]],
+[/地震/,[
+["地震時在室內應該？","趴下、掩護、穩住",["搭電梯逃","站在窗邊","跑到書櫃旁"],"躲桌下護頭。"],
+["地震後要小心什麼？","餘震與掉落物",["下雨","停電而已","沒事"],"餘震可能再來。"],
+["家裡防震準備應該？","固定家具、備緊急包",["把東西堆高","不準備","只買零食"],"固定高櫃防倒。"]]],
+[/火災/,[
+["火災逃生要？","低姿勢、沿牆往出口",["搭電梯","躲衣櫃","先拿玩具"],"避煙低身逃生。"],
+["火災報警電話是？","119",["110","104","165"],"消防 119、警察 110。"],
+["身上衣服著火要？","停、躺、滾",["快跑","用手拍","跳進水溝"],"滾動滅火。"]]],
+[/防颱|洪水/,[
+["颱風來前應該？","固定招牌、備食物手電筒",["去海邊看浪","爬山","露營"],"做好防颱準備。"],
+["淹水時應該？","往高處移動、不涉水",["在水裡玩","開車衝過","躲地下室"],"水深危險往高處。"],
+["颱風天停班停課要？","待在家裡最安全",["去溪邊玩","騎車兜風","看海浪"],"避免外出。"]]],
+[/急救/,[
+["有人昏倒沒呼吸，要先？","打 119 並做 CPR",["搖他起來","餵他喝水","不管他"],"叫叫 CAB。"],
+["流鼻血時應該？","頭微前傾、捏住鼻翼",["頭往後仰","用力擤鼻涕","躺平"],"前傾避免血倒流。"],
+["燙傷第一步是？","沖冷水降溫",["塗牙膏","冰敷很久","刺破水泡"],"沖脫泡蓋送。"]]],
+[/食品保存|均衡飲食/,[
+["牛奶開封後要放？","冰箱冷藏",["窗邊曬太陽","書桌上","冷凍到結冰最好"],"冷藏保鮮。"],
+["均衡飲食應該？","六大類食物都吃",["只吃肉","只吃菜","只喝飲料"],"多樣化攝取。"],
+["食物過期了應該？","不要吃、丟棄",["聞起來沒壞就吃","煮熟就沒事","給寵物吃"],"過期有食安風險。"]]],
+[/垃圾分類|節水|節電/,[
+["寶特瓶屬於？","資源回收",["一般垃圾","廚餘","有害垃圾"],"塑膠瓶可回收。"],
+["哪個做法最節水？","洗澡用淋浴、隨手關水",["水龍頭開著刷牙","天天泡澡","洗車用水管沖很久"],"減少浪費。"],
+["離開房間時應該？","隨手關燈",["燈全開","冷氣開最強","電視開著"],"節電好習慣。"]]],
+[/網路安全|密碼強度|反詐騙/,[
+["哪個密碼最強？","長且混合大小寫數字符號",["123456","生日","password"],"長而複雜難破解。"],
+["收到「中獎要先匯手續費」是？","詐騙",["真的中獎","銀行活動","政府通知"],"先匯錢就是詐騙。"],
+["網路上陌生人要你的照片，應該？","拒絕並告訴大人",["馬上傳","傳一半","約見面"],"保護個人資料。"]]],
+[/情緒/,[
+["生氣的時候最好的做法是？","深呼吸、冷靜再說",["摔東西","大吼大叫","打人"],"先冷靜處理情緒。"],
+["朋友難過時可以？","陪他、聽他說",["笑他","不理他","叫他別哭"],"同理陪伴。"],
+["開心、難過、生氣都是？","正常的情緒",["不好的事","要藏起來","只有小孩有"],"情緒沒有對錯。"]]],
+[/時間管理/,[
+["做功課前先做什麼最有效？","列出清單排順序",["先玩手機一小時","發呆","隨便做"],"規劃時間。"],
+["番茄鐘工作法是？","專注 25 分鐘休息 5 分鐘",["吃番茄","工作一整天","邊玩邊做"],"分段專注。"],
+["事情很多時應該先做？","重要又緊急的",["最簡單的","最喜歡的","都不做"],"四象限法則。"]]],
+[/購物清單/,[
+["購物前列清單的好處是？","不亂買、不漏買",["買更多","花更多錢","沒好處"],"照清單買最省。"],
+["看到特價應該先想？","我真的需要嗎？",["馬上買","買兩個","借錢買"],"需要再買。"],
+["比價時要比什麼？","價格和品質（單位價格）",["包裝顏色","廣告大小","店名"],"看 CP 值。"]]],
+[/指令積木|迴圈迷宮/,[
+["程式的迴圈有什麼用？","重複執行指令",["刪除程式","讓電腦變慢","畫圖專用"],"重複工作自動化。"],
+["走迷宮程式中「重複直到到終點」是？","迴圈",["變數","註解","圖片"],"條件迴圈。"],
+["指令積木的好處是？","不用打字也能寫程式",["比較貴","只能玩一次","不能存檔"],"視覺化程式設計。"]]],
+[/條件判斷/,[
+["「如果下雨就帶傘」是哪種概念？","條件判斷（if）",["迴圈","變數","排序"],"條件成立才執行。"],
+["if 條件不成立時會？","跳過或執行 else",["當機","重開機","刪除"],"else 處理另一種情況。"],
+["紅綠燈程式需要？","條件判斷",["隨機","音樂","圖片"],"依燈號決定走停。"]]],
+[/變數/,[
+["變數像什麼？","裝資料的盒子",["鑰匙","門","書"],"儲存會變的資料。"],
+["分數變數 score = score + 10 是？","分數加 10",["分數歸零","分數變 10","錯誤"],"把新值存回去。"],
+["變數名稱最好？","有意義、好懂",["隨便亂打","越長越好","用空格"],"可讀性重要。"]]],
+[/函式/,[
+["函式（function）的好處是？","重複使用同一段程式",["讓程式變長","只能用一次","不能傳參數"],"封裝重複邏輯。"],
+["呼叫函式是什麼意思？","執行那段程式",["打電話給它","刪除它","改名字"],"call function。"],
+["函式的參數是？","傳進去的資料",["回傳值而已","註解","檔名"],"輸入資料。"]]],
+[/遞迴/,[
+["遞迴是什麼？","函式呼叫自己",["迴圈而已","排序","畫圖"],"自己呼叫自己。"],
+["遞迴一定要有？","停止條件",["無限執行","圖片","音樂"],"沒有停止會無限迴圈。"],
+["階乘 4! 是多少？","24",["12","16","4"],"4×3×2×1=24。"]]],
+[/二元搜尋/,[
+["二元搜尋的前提是？","資料已排序",["資料隨機","資料很少","資料是圖片"],"先排序才能對半找。"],
+["二元搜尋每次把範圍？","縮小一半",["加倍","不變","清空"],"對半切效率高。"],
+["在 1–100 猜數字用二分法，先猜？","50",["1","100","隨便"],"從中間開始。"]]],
+[/佇列/,[
+["佇列（queue）的規則是？","先進先出",["後進先出","隨機出","最大先出"],"像排隊買票。"],
+["堆疊（stack）的規則是？","後進先出",["先進先出","隨機","最小先出"],"像疊盤子。"],
+["印表機列印順序像？","佇列",["堆疊","樹","圖"],"先送先印。"]]],
+[/圖論|最短路徑/,[
+["地圖上城市和道路可以用什麼表示？","圖（節點和邊）",["陣列而已","字串","圖片"],"圖論建模。"],
+["最短路徑是找？","總距離最小的路線",["最長的路","最美的路","隨便一條"],"導航常用。"],
+["GPS 導航背後用到？","最短路徑演算法",["排序而已","音樂","繪圖"],"計算最佳路線。"]]],
+[/布林/,[
+["布林值有哪兩種？","true 和 false",["1 和 2","是和否而已","開和關的圖"],"真與假。"],
+["「真 AND 假」的結果是？","假",["真","不一定","錯誤"],"AND 兩個都真才真。"],
+["「真 OR 假」的結果是？","真",["假","不一定","錯誤"],"OR 一個真就真。"]]],
+[/除錯/,[
+["除錯（debug）是？","找並修正程式錯誤",["刪除程式","換電腦","加快網路"],"找出 bug 修好。"],
+["程式出錯時第一步？","看錯誤訊息",["重灌電腦","放棄","亂改"],"錯誤訊息有線索。"],
+["一次改很多地方除錯好嗎？","不好，難找原因",["很好","沒差","比較快"],"一次改一處驗證。"]]],
+[/資料清洗/,[
+["資料清洗是做什麼？","修正確失、錯誤、重複資料",["洗電腦","刪除全部資料","備份而已"],"讓資料可用。"],
+["年齡欄位出現 -5 是？","錯誤資料要處理",["正常","不用管","是密碼"],"不合理值要清洗。"],
+["重複的會員資料應該？","合併或刪除重複",["留著不管","複製更多","改名"],"去重複。"]]],
+[/分類模型|決策樹|神經網路/,[
+["分類模型的工作是？","把資料分到類別",["畫圖","播放音樂","存檔案"],"如分辨貓狗照片。"],
+["決策樹像什麼？","一連串是非問題的樹",["真的樹","地圖","清單"],"依條件分支判斷。"],
+["神經網路靈感來自？","人腦神經元",["電路板","蜘蛛網","河流"],"模仿神經元連結學習。"]]],
+[/提示詞/,[
+["給 AI 的提示詞怎樣最好？","清楚具體、說明需求",["越短越好","只打一個字","用猜的"],"具體指令結果好。"],
+["想要 AI 寫故事，提示詞應包含？","主題、角色、長度",["什麼都不用","只說寫故事","密碼"],"給足資訊。"],
+["AI 回答不滿意時可以？","修改提示詞再問",["放棄","罵它","換電腦"],"迭代調整提示。"]]],
+[/真假話|河內過河/,[
+["農夫帶狼、羊、菜過河，一次只能帶一樣，先帶什麼？","羊",["狼","菜","隨便"],"先帶羊，狼不吃菜。"],
+["甲說：乙在說謊。乙說：甲在說謊。可能嗎？","一人真一人假",["兩人都真","兩人都假","不可能判斷"],"恰有一人說真話。"],
+["三個人排隊，甲在乙前面、乙在丙前面，誰最後？","丙",["甲","乙","一樣"],"甲＞乙＞丙。"]]]
+];
+function topicQuestion(title){
+  for(let i=0;i<TOPIC_BANKS.length;i++){
+    if(TOPIC_BANKS[i][0].test(title)){const item=pick(TOPIC_BANKS[i][1]);
+      return qObj(item[0],item[1],item[2],item[3]);}
+  }
+  return null;
+}
+function bankQuestion(cat,lv){
+  const bank=BANKS[cat]&&BANKS[cat].length?BANKS[cat]:BANKS["自然科學"];
+  const item=pick(bank);return qObj(item[0],item[1],item[2],item[3]);
+}
+function makeQuestion(game,lv){
+  const t=game.title;
+  /* 主題關鍵字優先用計算產生器；知識類即使標題沒關鍵字也用類別計算題混題庫 */
+  const g=genMath(t,lv);if(g)return g;
+  const tq=topicQuestion(t);if(tq)return tq;
+  if(game.cat==="數學算術"||game.cat==="代數與幾何"){
+    const kinds=["加法","減法","乘法","除法","四則運算","分數","百分比","面積","方程式","座標","數列規律","因數"];
+    return genMath(pick(kinds),lv)||bankQuestion(game.cat,lv);
+  }
+  if(game.cat==="金融素養"&&R()<0.5)return genMath(pick(["複利","匯率","折扣","預算","百分比"]),lv);
+  if(game.cat==="程式與AI"&&R()<0.4)return genMath(pick(["二進位","數列規律","排序比大小"]),lv);
+  return bankQuestion(game.cat,lv);
+}
+defEngine("quiz",
+ function(g){return "「"+g.title+"」挑戰：10 題主題問答，答對得分、連對加倍，附解析。";},
+ function(g){return "共 10 題，每題 4 個選項，點選答案（或按鍵盤 1–4）。答對得 100 分，連續答對有連擊加分；每題都有解析，學會再往下一題。答完 10 題結算星等。";},
+ function(ctx){
+  const total=10;let idx=0,correct=0,streak=0;ctx.maxScore=total*130;
+  const qBox=el("div","");ctx.el.appendChild(qBox);
+  function show(){
+    qBox.innerHTML="";ctx.info("第 "+(idx+1)+" / "+total+" 題・連擊 "+streak);
+    const q=makeQuestion(ctx.game,1+Math.floor(idx/4));
+    qBox.appendChild(el("div","msg","❓ "+q.q));
+    const opts=el("div","opts");let answered=false;
+    q.opts.forEach(function(opt,i){
+      const b=btn((i+1)+". "+opt,"opt",function(){
+        if(answered)return;answered=true;
+        const good=opt===q.ans;
+        b.classList.add(good?"good":"bad");
+        Array.prototype.forEach.call(opts.children,function(c){if(c.textContent.slice(3)===q.ans)c.classList.add("good");c.disabled=true;});
+        if(good){correct++;streak++;const gain=100+Math.min(30,(streak-1)*10);ctx.addScore(gain);sfx("good");
+          ctx.msg("✅ 答對了！+"+gain+" 分。"+q.exp);}
+        else{streak=0;sfx("bad");ctx.msg("❌ 正確答案是「"+q.ans+"」。"+q.exp);}
+        const pad=el("div","pad");
+        pad.appendChild(btn(idx+1>=total?"看結算":"下一題 ▶","",function(){idx++;if(idx>=total)ctx.finish(correct>=6,"答對 "+correct+" / "+total+" 題");else show();}));
+        qBox.appendChild(pad);
+      });
+      opts.appendChild(b);
+    });
+    qBox.appendChild(opts);
+    setKeys(function(e){const n=parseInt(e.key,10);if(n>=1&&n<=4&&opts.children[n-1])opts.children[n-1].click();});
+  }
+  show();
+ });
+/* 語文拼字/組詞引擎 */
+const WORDS=[["蘋果","ㄆㄧㄥˊ ㄍㄨㄛˇ","紅紅的水果"],["學校","ㄒㄩㄝˊ ㄒㄧㄠˋ","上課學習的地方"],["朋友","ㄆㄥˊ ㄧㄡˇ","一起玩耍的人"],["太陽","ㄊㄞˋ ㄧㄤˊ","白天發光的星球"],["月亮","ㄩㄝˋ ㄌㄧㄤˋ","晚上天空的光"],["書本","ㄕㄨ ㄅㄣˇ","可以閱讀的東西"],["快樂","ㄎㄨㄞˋ ㄌㄜˋ","開心的心情"],["勇敢","ㄩㄥˇ ㄍㄢˇ","不害怕的態度"],["海洋","ㄏㄞˇ ㄧㄤˊ","很大的水域"],["山峰","ㄕㄢ ㄈㄥ","山最高的地方"],["蝴蝶","ㄏㄨˊ ㄉㄧㄝˊ","有翅膀的美麗昆蟲"],["火車","ㄏㄨㄛˇ ㄔㄜ","在鐵軌上跑的車"]];
+defEngine("word",
+ function(g){return "「"+g.title+"」：看提示選出正確詞語，10 題挑戰。";},
+ function(){return "看注音與意思提示，從 4 個詞語選出正確的一個（鍵盤 1–4 也可以）。共 10 題，答對得分並有解析。";},
+ function(ctx){
+  const total=10;let idx=0,correct=0;ctx.maxScore=total*100;
+  const box=el("div","");ctx.el.appendChild(box);
+  function show(){
+    box.innerHTML="";ctx.info("第 "+(idx+1)+" / "+total+" 題");
+    const item=pick(WORDS);const wrongs=shuffle(WORDS.filter(function(w){return w!==item;})).slice(0,3).map(function(w){return w[0];});
+    const q=qObj("注音「"+item[1]+"」，意思是「"+item[2]+"」，是哪個詞？",item[0],wrongs,"「"+item[0]+"」讀作 "+item[1]+"。");
+    box.appendChild(el("div","msg","📝 "+q.q));
+    const opts=el("div","opts");let done=false;
+    q.opts.forEach(function(opt,i){
+      const b=btn((i+1)+". "+opt,"opt",function(){
+        if(done)return;done=true;const good=opt===q.ans;b.classList.add(good?"good":"bad");
+        if(good){correct++;ctx.addScore(100);sfx("good");ctx.msg("✅ 答對！"+q.exp);}else{sfx("bad");ctx.msg("❌ 答案是「"+q.ans+"」。"+q.exp);}
+        const pad=el("div","pad");pad.appendChild(btn(idx+1>=total?"看結算":"下一題 ▶","",function(){idx++;if(idx>=total)ctx.finish(correct>=6,"答對 "+correct+" / "+total+" 題");else show();}));
+        box.appendChild(pad);
+      });opts.appendChild(b);
+    });
+    box.appendChild(opts);
+    setKeys(function(e){const n=parseInt(e.key,10);if(n>=1&&n<=4&&opts.children[n-1])opts.children[n-1].click();});
+  }
+  show();
+ });
+/* ============ 邏輯益智引擎 ============ */
+const ICONS=["🍎","🚀","🐱","🌟","🎈","🐶","🍓","⚽","🎸","🦋","🍕","🚗","🌈","🐢","🍦","🎲"];
+function gridBoard(cols,cell){const b=el("div","board");b.style.gridTemplateColumns="repeat("+cols+","+cell+"px)";return b;}
+defEngine("memory",
+ function(g){return "「"+g.title+"」記憶翻牌：翻開兩張找相同圖案，全部配對完成。";},
+ function(){return "點一張牌翻開，再點第二張；相同就配對成功，不同會蓋回去。用越少步數完成，分數越高。鍵盤可用方向鍵移動、Enter 翻牌。";},
+ function(ctx){
+  const pairs=8;let deck=shuffle(ICONS.slice(0,pairs).concat(ICONS.slice(0,pairs)));
+  let open=[],matched=0,moves=0,lock=false;ctx.maxScore=1000;
+  const board=gridBoard(4,72);ctx.el.appendChild(board);
+  const cells=deck.map(function(icon,i){
+    const c=el("div","cell");c.style.width="72px";c.style.height="72px";c.style.fontSize="34px";
+    const b=btn("❓","",function(){flip(i);});c.appendChild(b);board.appendChild(c);return b;
+  });
+  ctx.info("配對 0 / "+pairs+"・步數 0");
+  function flip(i){
+    if(lock||open.indexOf(i)>=0||cells[i].disabled)return;
+    cells[i].textContent=deck[i];sfx("hit");open.push(i);
+    if(open.length===2){moves++;const a=open[0],bb=open[1];
+      if(deck[a]===deck[bb]){cells[a].disabled=true;cells[bb].disabled=true;matched++;open=[];sfx("good");
+        ctx.setScore(Math.max(0,1000-moves*20));
+        if(matched===pairs)ctx.finish(true,"用 "+moves+" 步完成全部配對！");}
+      else{lock=true;ctx.after(700,function(){cells[a].textContent="❓";cells[bb].textContent="❓";open=[];lock=false;});}
+      ctx.info("配對 "+matched+" / "+pairs+"・步數 "+moves);}
+  }
+  let cur=0;setKeys(function(e){
+    if(e.key==="ArrowRight")cur=Math.min(15,cur+1);else if(e.key==="ArrowLeft")cur=Math.max(0,cur-1);
+    else if(e.key==="ArrowDown")cur=Math.min(15,cur+4);else if(e.key==="ArrowUp")cur=Math.max(0,cur-4);
+    else if(e.key==="Enter"||e.key===" "){flip(cur);e.preventDefault();}
+    cells.forEach(function(c,i){c.style.outline=i===cur?"3px solid #f5b301":"";});
+  });
+ });
+defEngine("sudoku",
+ function(g){return "「"+g.title+"」6×6 數獨：每行、每列、每宮 1–6 不重複。";},
+ function(){return "先點一個空格，再點下方數字填入；填錯會扣分並標紅。把所有空格填對就過關。可用「提示」看一格答案（扣分）。";},
+ function(ctx){
+  /* 產生完整解再挖洞 */
+  const base=[[1,2,3,4,5,6],[4,5,6,1,2,3],[2,3,1,5,6,4],[5,6,4,2,3,1],[3,1,2,6,4,5],[6,4,5,3,1,2]];
+  const perm=shuffle([1,2,3,4,5,6]);
+  const sol=base.map(function(r){return r.map(function(v){return perm[v-1];});});
+  const given=sol.map(function(r){return r.slice();});
+  let holes=0;const pos=shuffle(Array.from({length:36},function(_,i){return i;}));
+  for(let k=0;k<18;k++){const i=pos[k];given[Math.floor(i/6)][i%6]=0;holes++;}
+  const state=given.map(function(r){return r.slice();});
+  let sel=null,mistakes=0,filled=0;ctx.maxScore=900;
+  const board=gridBoard(6,52);ctx.el.appendChild(board);
+  const cells=[];
+  for(let r=0;r<6;r++)for(let c=0;c<6;c++){
+    const cell=el("div","cell");cell.style.width="52px";cell.style.height="52px";cell.style.fontSize="24px";
+    if(Math.floor(r/2)%2===Math.floor(c/3)%2)cell.style.background="#e3f2f5";
+    const b=btn(given[r][c]?String(given[r][c]):"","",function(){sel=[r,c];draw();});
+    if(given[r][c]){b.disabled=true;b.style.color="#14586b";}
+    cell.appendChild(b);board.appendChild(cell);cells.push(b);
+  }
+  const pad=el("div","pad");ctx.el.appendChild(pad);
+  [1,2,3,4,5,6].forEach(function(n){pad.appendChild(btn(String(n),"",function(){place(n);}));});
+  pad.appendChild(btn("💡 提示","alt",function(){
+    const empties=[];for(let r=0;r<6;r++)for(let c=0;c<6;c++)if(state[r][c]!==sol[r][c])empties.push([r,c]);
+    if(!empties.length)return;const p=pick(empties);sel=p;mistakes+=1;place(sol[p[0]][p[1]],true);
+  }));
+  function draw(){cells.forEach(function(b,i){const r=Math.floor(i/6),c=i%6;
+    b.textContent=state[r][c]?String(state[r][c]):"";
+    b.style.outline=(sel&&sel[0]===r&&sel[1]===c)?"3px solid #f5b301":"";
+    if(state[r][c]&&state[r][c]!==sol[r][c])b.style.color="#e23b3b";else if(!given[r][c])b.style.color="#12333a";});
+    ctx.info("已填對 "+filled+" / "+holes+"・錯誤 "+mistakes);}
+  function place(n,isHint){
+    if(!sel){ctx.msg("先點一個空格，再選數字。");return;}
+    const r=sel[0],c=sel[1];if(given[r][c])return;
+    const was=state[r][c]===sol[r][c];state[r][c]=n;
+    if(n===sol[r][c]){if(!was)filled++;sfx("good");ctx.msg(isHint?"提示填好了（扣分）。":"✅ 填對了！");}
+    else{if(was)filled--;mistakes++;sfx("bad");ctx.msg("❌ 這格不是 "+n+"，再想想行、列、宮裡缺什麼。");}
+    ctx.setScore(Math.max(0,filled*50-mistakes*30));draw();
+    if(filled===holes)ctx.finish(true,"數獨完成！錯誤 "+mistakes+" 次。");
+  }
+  setKeys(function(e){const n=parseInt(e.key,10);if(n>=1&&n<=6)place(n);});
+  draw();
+ });
+defEngine("mines",
+ function(g){return "「"+g.title+"」掃雷：數字提示周圍地雷數，翻開所有安全格。";},
+ function(){return "點格子翻開：數字代表周圍 8 格有幾顆雷。長按或切換「插旗模式」標記地雷。踩到雷就結束；翻開全部安全格獲勝。";},
+ function(ctx){
+  const N=8,MINES=10;let mines=new Set(),revealed=new Set(),flags=new Set(),flagMode=false,started=false;
+  ctx.maxScore=800;
+  const bar=el("div","pad");ctx.el.appendChild(bar);
+  const modeBtn=btn("🚩 插旗模式：關","alt",function(){flagMode=!flagMode;modeBtn.textContent="🚩 插旗模式："+(flagMode?"開":"關");});
+  bar.appendChild(modeBtn);
+  const board=gridBoard(N,42);ctx.el.appendChild(board);
+  const cells=[];
+  for(let i=0;i<N*N;i++){const c=el("div","cell");c.style.width="42px";c.style.height="42px";c.style.fontSize="19px";
+    const b=btn("","",function(){click(i);});c.appendChild(b);board.appendChild(c);cells.push(b);}
+  function neigh(i){const r=Math.floor(i/N),c=i%N,out=[];for(let dr=-1;dr<=1;dr++)for(let dc=-1;dc<=1;dc++){
+    if(!dr&&!dc)continue;const rr=r+dr,cc=c+dc;if(rr>=0&&rr<N&&cc>=0&&cc<N)out.push(rr*N+cc);}return out;}
+  function plant(safe){const cand=shuffle(Array.from({length:N*N},function(_,i){return i;}).filter(function(i){return i!==safe&&neigh(safe).indexOf(i)<0;}));
+    mines=new Set(cand.slice(0,MINES));}
+  function draw(){cells.forEach(function(b,i){
+      if(revealed.has(i)){const n=neigh(i).filter(function(x){return mines.has(x);}).length;
+        b.textContent=n?String(n):"";b.style.background="#e8f4f6";b.disabled=true;}
+      else b.textContent=flags.has(i)?"🚩":"";});
+    ctx.info("已翻開 "+revealed.size+" / "+(N*N-MINES)+"・旗子 "+flags.size+"/"+MINES);}
+  function reveal(i){if(revealed.has(i)||flags.has(i))return;revealed.add(i);
+    const n=neigh(i).filter(function(x){return mines.has(x);}).length;
+    if(n===0)neigh(i).forEach(reveal);}
+  function click(i){
+    if(!started){plant(i);started=true;}
+    if(flagMode){flags.has(i)?flags.delete(i):flags.add(i);sfx("hit");draw();return;}
+    if(flags.has(i))return;
+    if(mines.has(i)){cells[i].textContent="💣";sfx("bad");
+      mines.forEach(function(m){cells[m].textContent="💣";});
+      ctx.setScore(revealed.size*10);ctx.finish(false,"踩到地雷了！翻開了 "+revealed.size+" 格。");return;}
+    reveal(i);sfx("hit");ctx.setScore(revealed.size*10+flags.size*5);draw();
+    if(revealed.size===N*N-MINES)ctx.finish(true,"全部安全格都翻開了，掃雷成功！");
+  }
+  draw();
+ });
+defEngine("g2048",
+ function(g){return "「"+g.title+"」2048：滑動合併相同數字，衝向 2048。";},
+ function(){return "用方向鍵（或下方按鈕、手機滑動）移動全部方塊；相同數字相撞會合併加倍。做出 512 以上算挑戰成功，棋盤滿了無法移動就結束。";},
+ function(ctx){
+  let grid=Array.from({length:16},function(){return 0;});let score=0,over=false;ctx.maxScore=4000;
+  const board=gridBoard(4,72);ctx.el.appendChild(board);
+  const cells=[];for(let i=0;i<16;i++){const c=el("div","cell");c.style.width="72px";c.style.height="72px";c.style.fontSize="26px";board.appendChild(c);cells.push(c);}
+  const pad=el("div","pad");ctx.el.appendChild(pad);
+  [["←","left"],["↑","up"],["↓","down"],["→","right"]].forEach(function(p){pad.appendChild(btn(p[0],"",function(){move(p[1]);}));});
+  function spawn(){const empty=grid.map(function(v,i){return v?null:i;}).filter(function(v){return v!==null;});
+    if(empty.length)grid[pick(empty)]=R()<0.9?2:4;}
+  function draw(){const colors={0:"#eef4f5",2:"#ffe9a8",4:"#ffd166",8:"#f4a261",16:"#e76f51",32:"#d62828",64:"#9d0208",128:"#6a4c93",256:"#4361ee",512:"#2a9d8f",1024:"#14586b",2048:"#f5b301"};
+    cells.forEach(function(c,i){c.textContent=grid[i]?String(grid[i]):"";c.style.background=colors[grid[i]]||"#12333a";c.style.color=grid[i]>=8?"#fff":"#12333a";});
+    ctx.setScore(score);ctx.info("最高方塊 "+Math.max.apply(null,grid));}
+  function slide(line){const nums=line.filter(function(v){return v;});const out=[];
+    for(let i=0;i<nums.length;i++){if(nums[i]===nums[i+1]){out.push(nums[i]*2);score+=nums[i]*2;i++;}else out.push(nums[i]);}
+    while(out.length<4)out.push(0);return out;}
+  function move(dir){
+    if(over)return;const before=grid.join(",");
+    for(let k=0;k<4;k++){let idx=[];
+      for(let j=0;j<4;j++){if(dir==="left")idx.push(k*4+j);else if(dir==="right")idx.push(k*4+3-j);
+        else if(dir==="up")idx.push(j*4+k);else idx.push((3-j)*4+k);}
+      const line=slide(idx.map(function(i){return grid[i];}));
+      idx.forEach(function(i,j){grid[i]=line[j];});}
+    if(grid.join(",")!==before){spawn();sfx("hit");draw();
+      if(Math.max.apply(null,grid)>=2048){over=true;ctx.finish(true,"你做出了 2048！");}
+      else if(!canMove()){over=true;const best=Math.max.apply(null,grid);
+        ctx.finish(best>=512,"棋盤滿了，最高方塊 "+best+"。");}}
+  }
+  function canMove(){if(grid.indexOf(0)>=0)return true;
+    for(let i=0;i<16;i++){const r=Math.floor(i/4),c=i%4;
+      if(c<3&&grid[i]===grid[i+1])return true;if(r<3&&grid[i]===grid[i+4])return true;}return false;}
+  setKeys(function(e){const map={ArrowLeft:"left",ArrowRight:"right",ArrowUp:"up",ArrowDown:"down"};
+    if(map[e.key]){move(map[e.key]);e.preventDefault();}});
+  let tx=0,ty=0;board.addEventListener("touchstart",function(e){tx=e.touches[0].clientX;ty=e.touches[0].clientY;});
+  board.addEventListener("touchend",function(e){const dx=e.changedTouches[0].clientX-tx,dy=e.changedTouches[0].clientY-ty;
+    if(Math.max(Math.abs(dx),Math.abs(dy))<24)return;
+    move(Math.abs(dx)>Math.abs(dy)?(dx>0?"right":"left"):(dy>0?"down":"up"));});
+  spawn();spawn();draw();
+ });
+defEngine("sliding",
+ function(g){return "「"+g.title+"」滑塊拼圖：把數字排回 1–8 的順序。";},
+ function(){return "點空白格旁邊的數字滑動它，把 1–8 依序排好、空白在右下角就過關。步數越少分數越高。";},
+ function(ctx){
+  let tiles=[1,2,3,4,5,6,7,8,0],moves=0;ctx.maxScore=800;
+  for(let s=0;s<80;s++){const z=tiles.indexOf(0);const opts=[];
+    [[-1,0],[1,0],[0,-1],[0,1]].forEach(function(d){const r=Math.floor(z/3)+d[0],c=z%3+d[1];
+      if(r>=0&&r<3&&c>=0&&c<3)opts.push(r*3+c);});
+    const t=pick(opts);const tmp=tiles[z];tiles[z]=tiles[t];tiles[t]=tmp;}
+  const board=gridBoard(3,80);ctx.el.appendChild(board);
+  const cells=[];for(let i=0;i<9;i++){const c=el("div","cell");c.style.width="80px";c.style.height="80px";c.style.fontSize="34px";
+    const b=btn("","",function(){click(i);});c.appendChild(b);board.appendChild(c);cells.push(b);}
+  function draw(){cells.forEach(function(b,i){b.textContent=tiles[i]?String(tiles[i]):"";
+      b.style.background=tiles[i]?"#ffe9a8":"#eef4f5";});
+    ctx.info("步數 "+moves);ctx.setScore(Math.max(0,800-moves*10));}
+  function click(i){const z=tiles.indexOf(0);
+    if(Math.abs(Math.floor(i/3)-Math.floor(z/3))+Math.abs(i%3-z%3)!==1)return;
+    const tmp=tiles[z];tiles[z]=tiles[i];tiles[i]=tmp;moves++;sfx("hit");draw();
+    if(tiles.join(",")==="1,2,3,4,5,6,7,8,0")ctx.finish(true,"用 "+moves+" 步排好了！");}
+  draw();
+ });
+defEngine("hanoi",
+ function(g){return "「"+g.title+"」漢諾塔：把 4 層塔移到最右邊柱子。";},
+ function(){return "點一根柱子拿起最上面的圓盤，再點另一根柱子放下；大圓盤不能壓在小圓盤上。把 4 層全部移到最右邊就過關（最少 15 步）。";},
+ function(ctx){
+  const pegs=[[4,3,2,1],[],[]];let held=null,moves=0;ctx.maxScore=800;
+  const board=gridBoard(3,110);ctx.el.appendChild(board);
+  const cols=[];
+  for(let p=0;p<3;p++){const c=el("div","cell");c.style.width="110px";c.style.height="190px";c.style.alignItems="flex-end";
+    const b=btn("","",function(){click(p);});b.style.display="flex";b.style.flexDirection="column-reverse";b.style.alignItems="center";b.style.gap="4px";b.style.padding="8px 0";
+    c.appendChild(b);board.appendChild(c);cols.push(b);}
+  const colors=["#e23b3b","#f4a261","#f5b301","#2a9d8f"];
+  function draw(){cols.forEach(function(b,p){b.innerHTML="";
+      pegs[p].forEach(function(d){const disc=el("div","",String(d));
+        disc.style.width=(34+d*16)+"px";disc.style.height="30px";disc.style.borderRadius="8px";
+        disc.style.background=colors[d-1];disc.style.color="#fff";disc.style.display="flex";
+        disc.style.alignItems="center";disc.style.justifyContent="center";disc.style.fontWeight="800";
+        b.appendChild(disc);});
+      if(!pegs[p].length)b.appendChild(el("div","","柱子 "+(p+1)));});
+    ctx.info("步數 "+moves+(held?"・拿著圓盤 "+held:""));ctx.setScore(Math.max(0,800-moves*15));}
+  function click(p){
+    if(held===null){if(!pegs[p].length){ctx.msg("這根柱子是空的。");return;}
+      held=pegs[p].pop();sfx("hit");}
+    else{const top=pegs[p][pegs[p].length-1];
+      if(top&&top<held){ctx.msg("❌ 大圓盤不能壓在小圓盤上！");sfx("bad");return;}
+      pegs[p].push(held);held=null;moves++;sfx("good");
+      if(pegs[2].length===4){draw();ctx.finish(true,"用 "+moves+" 步完成漢諾塔！");return;}}
+    draw();
+  }
+  draw();
+ });
+defEngine("sokoban",
+ function(g){return "「"+g.title+"」推箱子：把箱子推到目標點。";},
+ function(){return "用方向鍵或下方按鈕移動主角 🧑，把所有箱子 📦 推到 ⭐ 目標上。箱子靠牆角推不動時，按重新開始。";},
+ function(ctx){
+  const map=["########","#      #","#  $   #","#  ## .#","# $  . #","#   @  #","########"];
+  let walls=new Set(),boxes=new Set(),goals=new Set(),player=0,moves=0;
+  const H=map.length,W=map[0].length;ctx.maxScore=800;
+  map.forEach(function(row,r){row.split("").forEach(function(ch,c){const i=r*W+c;
+    if(ch==="#")walls.add(i);if(ch==="$")boxes.add(i);if(ch===".")goals.add(i);if(ch==="@")player=i;});});
+  const board=gridBoard(W,46);ctx.el.appendChild(board);
+  const cells=[];for(let i=0;i<W*H;i++){const c=el("div","cell");c.style.width="46px";c.style.height="46px";c.style.fontSize="26px";board.appendChild(c);cells.push(c);}
+  const pad=el("div","pad");ctx.el.appendChild(pad);
+  [["←",-1],["↑",-W],["↓",W],["→",1]].forEach(function(p){pad.appendChild(btn(p[0],"",function(){move(p[1]);}));});
+  function draw(){cells.forEach(function(c,i){
+      c.textContent=walls.has(i)?"🧱":i===player?"🧑":boxes.has(i)?(goals.has(i)?"🎁":"📦"):goals.has(i)?"⭐":"";
+      c.style.background=walls.has(i)?"#8d6e63":goals.has(i)?"#fff3c4":"#f4fbfc";});
+    const done=Array.from(boxes).filter(function(b){return goals.has(b);}).length;
+    ctx.info("箱子到位 "+done+" / "+boxes.size+"・步數 "+moves);
+    ctx.setScore(Math.max(0,done*300+200-moves*2));}
+  function move(d){const next=player+d;
+    if(walls.has(next))return;
+    if(boxes.has(next)){const beyond=next+d;
+      if(walls.has(beyond)||boxes.has(beyond)){sfx("bad");return;}
+      boxes.delete(next);boxes.add(beyond);}
+    player=next;moves++;sfx("hit");draw();
+    if(Array.from(boxes).every(function(b){return goals.has(b);}))
+      ctx.finish(true,"全部箱子都推到目標了，用了 "+moves+" 步！");}
+  setKeys(function(e){const map2={ArrowLeft:-1,ArrowRight:1,ArrowUp:-W,ArrowDown:W};
+    if(map2[e.key]){move(map2[e.key]);e.preventDefault();}});
+  draw();
+ });
+defEngine("connect",
+ function(g){return "「"+g.title+"」連連看：點兩個相同圖案消除。";},
+ function(){return "點兩個相同的圖案就能消除一對；全部消完過關。找不到時按「提示」會亮出一對（扣分），也可以「洗牌」。";},
+ function(ctx){
+  const icons=ICONS.slice(0,12);let deck=shuffle(icons.concat(icons));
+  let sel=null,left=24,moves=0;ctx.maxScore=1000;
+  const board=gridBoard(6,58);ctx.el.appendChild(board);
+  const cells=deck.map(function(icon,i){const c=el("div","cell");c.style.width="58px";c.style.height="58px";c.style.fontSize="30px";
+    const b=btn(icon,"",function(){click(i);});c.appendChild(b);board.appendChild(c);return b;});
+  const pad=el("div","pad");ctx.el.appendChild(pad);
+  pad.appendChild(btn("💡 提示","alt",function(){
+    for(let i=0;i<24;i++)if(!cells[i].disabled)for(let j=i+1;j<24;j++)
+      if(!cells[j].disabled&&deck[i]===deck[j]){cells[i].style.outline="4px solid #f5b301";cells[j].style.outline="4px solid #f5b301";
+        ctx.addScore(-30);return;}}));
+  pad.appendChild(btn("🔀 洗牌","",function(){
+    const alive=cells.map(function(b,i){return b.disabled?null:i;}).filter(function(v){return v!==null;});
+    const vals=shuffle(alive.map(function(i){return deck[i];}));
+    alive.forEach(function(i,k){deck[i]=vals[k];cells[i].textContent=vals[k];cells[i].style.outline="";});sel=null;}));
+  function click(i){
+    if(cells[i].disabled)return;
+    if(sel===null){sel=i;cells[i].style.outline="4px solid #14586b";sfx("hit");return;}
+    if(sel===i){cells[i].style.outline="";sel=null;return;}
+    moves++;
+    if(deck[sel]===deck[i]){cells[sel].disabled=true;cells[i].disabled=true;
+      cells[sel].textContent="";cells[i].textContent="";left-=2;sfx("good");ctx.addScore(80);}
+    else{cells[sel].style.outline="";sfx("bad");ctx.msg("這兩個不一樣，再找找。");}
+    sel=null;ctx.info("剩下 "+left+" 張・嘗試 "+moves+" 次");
+    if(left===0)ctx.finish(true,"全部消除！嘗試 "+moves+" 次。");
+  }
+  ctx.info("剩下 24 張");
+ });
+defEngine("codelock",
+ function(g){return "「"+g.title+"」密碼破譯：用提示猜出 4 位密碼。";},
+ function(){return "系統藏了一組 4 位數字密碼（0–9，可重複）。輸入猜測後會告訴你「幾位數字和位置都對、幾位數字對但位置錯」。8 次內猜中過關。";},
+ function(ctx){
+  const secret=Array.from({length:4},function(){return ri(0,9);});
+  let tries=0;ctx.maxScore=800;
+  const row=el("div","pad");ctx.el.appendChild(row);
+  const input=el("input","num");input.type="text";input.maxLength=4;input.placeholder="輸入4位數字";input.inputMode="numeric";
+  row.appendChild(input);
+  const log=el("div","");ctx.el.appendChild(log);
+  function guess(){
+    const v=input.value.trim();
+    if(!/^\d{4}$/.test(v)){ctx.msg("請輸入 4 位數字。");return;}
+    tries++;const g=v.split("").map(Number);
+    let exact=0;const sLeft=[],gLeft=[];
+    g.forEach(function(d,i){if(d===secret[i])exact++;else{sLeft.push(secret[i]);gLeft.push(d);}});
+    let misplaced=0;gLeft.forEach(function(d){const k=sLeft.indexOf(d);if(k>=0){misplaced++;sLeft.splice(k,1);}});
+    log.appendChild(el("div","msg","第 "+tries+" 次："+v+" → 位置全對 "+exact+" 位、數字對位置錯 "+misplaced+" 位"));
+    input.value="";ctx.info("已猜 "+tries+" / 8 次");ctx.setScore(Math.max(0,800-tries*80));
+    if(exact===4){sfx("win");ctx.finish(true,"猜中密碼 "+secret.join("")+"，用了 "+tries+" 次！");}
+    else if(tries>=8)ctx.finish(false,"密碼是 "+secret.join("")+"，下次再挑戰！");
+    else sfx("hit");
+  }
+  row.appendChild(btn("猜！","",guess));
+  input.addEventListener("keydown",function(e){if(e.key==="Enter")guess();});
+  ctx.info("已猜 0 / 8 次");
+ });
+defEngine("sequence",
+ function(g){return "「"+g.title+"」邏輯推理：找規律、推理下一項。";},
+ function(){return "共 8 題邏輯題：數列規律、圖形推理、排序推理。選出正確答案並看解析，答對得分。";},
+ function(ctx){
+  const total=8;let idx=0,correct=0;ctx.maxScore=total*100;
+  const box=el("div","");ctx.el.appendChild(box);
+  function makeQ(){
+    const kind=ri(0,4);let a,b;
+    if(kind===0)return genMath("數列規律",2);
+    if(kind===1){a=ri(2,5);const seq=[a,a*2,a*4,a*8];return qObj("數列 "+seq.join(", ")+", ? 下一個是？",a*16,numWrongs(a*16,a*2),"每次乘以 2，下一個是 "+(a*16)+"。");}
+    if(kind===2){const shapes=["🔴","🔵","🔴","🔵","🔴"];return qObj("圖形序列 "+shapes.join(" ")+" ? 下一個是？","🔵",["🔴","🟢","🟡"],"紅、藍交替出現，下一個是藍色。");}
+    if(kind===3){return qObj("小明比小華高，小華比小美高，誰最矮？","小美",["小明","小華","一樣高"],"小明＞小華＞小美，最矮是小美。");}
+    a=ri(3,9);b=a*a;return qObj(a+" 的平方（"+a+"×"+a+"）是多少？",b,numWrongs(b,a),a+"×"+a+"＝"+b+"。");
+  }
+  function show(){
+    box.innerHTML="";ctx.info("第 "+(idx+1)+" / "+total+" 題");
+    const q=makeQ();box.appendChild(el("div","msg","🧠 "+q.q));
+    const opts=el("div","opts");let done=false;
+    q.opts.forEach(function(opt){
+      const bb=btn(opt,"opt",function(){if(done)return;done=true;
+        const good=opt===q.ans;bb.classList.add(good?"good":"bad");
+        if(good){correct++;ctx.addScore(100);sfx("good");ctx.msg("✅ 答對！"+q.exp);}
+        else{sfx("bad");ctx.msg("❌ 答案是「"+q.ans+"」。"+q.exp);}
+        const pad=el("div","pad");pad.appendChild(btn(idx+1>=total?"看結算":"下一題 ▶","",function(){
+          idx++;if(idx>=total)ctx.finish(correct>=5,"答對 "+correct+" / "+total+" 題");else show();}));
+        box.appendChild(pad);});
+      opts.appendChild(bb);});
+    box.appendChild(opts);
+  }
+  show();
+ });
+defEngine("sortgame",
+ function(g){return "「"+g.title+"」排序挑戰：把卡片由小到大排好。";},
+ function(){return "點一張卡片，再點另一張交換位置，把 8 張數字卡由小到大排好。交換次數越少分數越高；排好會自動結算。";},
+ function(ctx){
+  let arr=shuffle([12,25,38,47,59,63,78,91]);let sel=null,swaps=0;ctx.maxScore=800;
+  const row=el("div","pad");ctx.el.appendChild(row);
+  const cells=arr.map(function(v,i){const b=btn(String(v),"alt",function(){click(i);});
+    b.style.fontSize="24px";b.style.minWidth="70px";row.appendChild(b);return b;});
+  function draw(){cells.forEach(function(b,i){b.textContent=String(arr[i]);
+      b.style.outline=sel===i?"4px solid #e23b3b":"";});
+    ctx.info("交換 "+swaps+" 次");ctx.setScore(Math.max(0,800-swaps*40));}
+  function click(i){
+    if(sel===null){sel=i;sfx("hit");}
+    else if(sel===i)sel=null;
+    else{const t=arr[sel];arr[sel]=arr[i];arr[i]=t;sel=null;swaps++;sfx("good");
+      if(arr.every(function(v,k){return k===0||arr[k-1]<v;})){draw();ctx.finish(true,"排好了！交換 "+swaps+" 次。");return;}}
+    draw();
+  }
+  draw();
+ });
+/* ============ 動作引擎 ============ */
+function makeCanvas(ctx,w,h){const cv=el("canvas","game");cv.width=w;cv.height=h;ctx.el.appendChild(cv);
+  return {cv:cv,g:cv.getContext("2d"),w:w,h:h};}
+function themeOf(game){const t=game.title;
+  const themes=[[/太空|星際|火箭|宇宙/,["🚀","⭐","🪐","#10243e"]],[/海洋|海底|魚|鯊/,["🐠","🫧","🐙","#0b4f6c"]],
+   [/森林|樹|動物|貓|狗/,["🐱","🍎","🦋","#2d6a4f"]],[/糖果|甜點|蛋糕|餅乾/,["🍬","🍓","🧁","#7b2d5b"]],
+   [/賽車|跑車|賽道/,["🏎️","🏁","⭐","#333333"]],[/忍者|武士|劍/,["🥷","⭐","🍥","#22223b"]],
+   [/恐龍/,["🦖","🥚","🌿","#386641"]],[/機器人|機甲|AI/,["🤖","🔩","💡","#1d3557"]],
+   [/魔法|巫師|精靈/,["🧙","✨","🔮","#3a0ca3"]],[/海盜|寶藏/,["🏴‍☠️","💰","🦜","#5e503f"]]];
+  for(let i=0;i<themes.length;i++)if(themes[i][0].test(t))return themes[i][1];
+  const defaults=[["🦸","⭐","💎","#14586b"],["🐰","🥕","🌸","#588157"],["🦊","🍇","🍂","#9c6644"],["🐼","🎋","⭐","#386641"]];
+  return defaults[seedOf(game.id)%defaults.length];}
+defEngine("snake",
+ function(g){return "「"+g.title+"」貪食蛇：吃食物變長，別撞牆或自己。";},
+ function(){return "方向鍵或滑動控制蛇的方向，吃到食物得分並變長；撞牆或撞到自己結束。吃到 15 個食物挑戰成功！";},
+ function(ctx){
+  const th=themeOf(ctx.game);const {cv,g}=makeCanvas(ctx,400,400);
+  const N=20,S=20;let snake=[[10,10],[9,10],[8,10]],dir=[1,0],nextDir=[1,0],food=[15,10],eaten=0,dead=false;
+  ctx.maxScore=1500;
+  function placeFood(){do{food=[ri(0,N-1),ri(0,N-1)];}while(snake.some(function(p){return p[0]===food[0]&&p[1]===food[1];}));}
+  function draw(){g.fillStyle=th[3];g.fillRect(0,0,400,400);
+    g.font="18px sans-serif";g.fillText(th[1],food[0]*S+1,food[1]*S+17);
+    snake.forEach(function(p,i){g.fillStyle=i===0?"#f5b301":"#7bd88f";
+      g.fillRect(p[0]*S+1,p[1]*S+1,S-2,S-2);});
+    ctx.info("吃到 "+eaten+" / 15・長度 "+snake.length);}
+  function step(){
+    if(dead)return;dir=nextDir;
+    const head=[snake[0][0]+dir[0],snake[0][1]+dir[1]];
+    if(head[0]<0||head[1]<0||head[0]>=N||head[1]>=N||snake.some(function(p){return p[0]===head[0]&&p[1]===head[1];})){
+      dead=true;ctx.finish(eaten>=15,"吃到 "+eaten+" 個食物，長度 "+snake.length+"。");return;}
+    snake.unshift(head);
+    if(head[0]===food[0]&&head[1]===food[1]){eaten++;ctx.addScore(100);sfx("good");placeFood();
+      if(eaten>=15){dead=true;draw();ctx.finish(true,"吃滿 15 個食物，挑戰成功！");return;}}
+    else snake.pop();
+    draw();
+  }
+  ctx.every(160,step);
+  setKeys(function(e){const m={ArrowLeft:[-1,0],ArrowRight:[1,0],ArrowUp:[0,-1],ArrowDown:[0,1]};
+    if(m[e.key]){const d=m[e.key];if(d[0]!==-dir[0]||d[1]!==0&&d[1]!==-dir[1])nextDir=d;e.preventDefault();}});
+  let tx=0,ty=0;cv.addEventListener("touchstart",function(e){tx=e.touches[0].clientX;ty=e.touches[0].clientY;});
+  cv.addEventListener("touchend",function(e){const dx=e.changedTouches[0].clientX-tx,dy=e.changedTouches[0].clientY-ty;
+    if(Math.max(Math.abs(dx),Math.abs(dy))<20)return;
+    nextDir=Math.abs(dx)>Math.abs(dy)?[dx>0?1:-1,0]:[0,dy>0?1:-1];});
+  const pad=el("div","pad");ctx.el.appendChild(pad);
+  [["←",[-1,0]],["↑",[0,-1]],["↓",[0,1]],["→",[1,0]]].forEach(function(p){
+    pad.appendChild(btn(p[0],"",function(){nextDir=p[1];}));});
+  draw();
+ });
+defEngine("breakout",
+ function(g){return "「"+g.title+"」打磚塊：移動擋板反彈球，打掉全部磚塊。";},
+ function(){return "滑鼠移動或手指拖動控制擋板（鍵盤 ← → 也可以），球打掉磚塊得分；球掉下去扣一條命，3 條命用完結束，打光磚塊獲勝。";},
+ function(ctx){
+  const {cv,g}=makeCanvas(ctx,480,420);
+  let paddle=200,ball={x:240,y:300,vx:3,vy:-4},lives=3,dead=false;
+  let bricks=[];const colors=["#e23b3b","#f4a261","#f5b301","#2a9d8f","#4361ee"];
+  for(let r=0;r<5;r++)for(let c=0;c<8;c++)bricks.push({x:12+c*58,y:40+r*26,alive:true,color:colors[r]});
+  ctx.maxScore=bricks.length*50;
+  function draw(){g.fillStyle="#10243e";g.fillRect(0,0,480,420);
+    bricks.forEach(function(b){if(b.alive){g.fillStyle=b.color;g.fillRect(b.x,b.y,52,20);}});
+    g.fillStyle="#fff";g.fillRect(paddle,392,90,12);
+    g.beginPath();g.arc(ball.x,ball.y,9,0,7);g.fillStyle="#ffe9a8";g.fill();
+    ctx.info("磚塊剩 "+bricks.filter(function(b){return b.alive;}).length+"・生命 "+"❤️".repeat(lives));}
+  function step(){
+    if(dead)return;
+    ball.x+=ball.vx;ball.y+=ball.vy;
+    if(ball.x<9||ball.x>471)ball.vx*=-1;
+    if(ball.y<9)ball.vy=Math.abs(ball.vy);
+    if(ball.y>383&&ball.y<404&&ball.x>paddle&&ball.x<paddle+90){ball.vy=-Math.abs(ball.vy);
+      ball.vx=clamp((ball.x-(paddle+45))/12,-5,5);sfx("hit");}
+    bricks.forEach(function(b){if(b.alive&&ball.x>b.x&&ball.x<b.x+52&&ball.y>b.y&&ball.y<b.y+20){
+      b.alive=false;ball.vy*=-1;ctx.addScore(50);sfx("good");}});
+    if(ball.y>430){lives--;sfx("bad");
+      if(lives<=0){dead=true;ctx.finish(false,"球掉下去了，打掉 "+(40-bricks.filter(function(b){return b.alive;}).length)+" 塊磚。");return;}
+      ball={x:240,y:300,vx:3,vy:-4};}
+    draw();
+    if(bricks.every(function(b){return !b.alive;})){dead=true;ctx.finish(true,"全部磚塊打光了！");}
+  }
+  ctx.every(16,step);
+  function moveTo(clientX){const r=cv.getBoundingClientRect();
+    paddle=clamp((clientX-r.left)*(480/Math.max(1,r.width))-45,0,390);}
+  cv.addEventListener("mousemove",function(e){moveTo(e.clientX);});
+  cv.addEventListener("touchmove",function(e){moveTo(e.touches[0].clientX);e.preventDefault();});
+  setKeys(function(e){if(e.key==="ArrowLeft")paddle=clamp(paddle-28,0,390);
+    if(e.key==="ArrowRight")paddle=clamp(paddle+28,0,390);});
+  draw();
+ });
+defEngine("whack",
+ function(g){return "「"+g.title+"」打地鼠：30 秒內打中越多越好。";},
+ function(){return "地鼠（或主題角色）會從洞裡冒出來，快速點它得分；點到炸彈扣分。30 秒結算，鍵盤 1–9 也能打對應格子。";},
+ function(ctx){
+  const th=themeOf(ctx.game);let time=30,score=0,active=-1,isBomb=false;ctx.maxScore=900;
+  const board=gridBoard(3,104);ctx.el.appendChild(board);
+  const cells=[];for(let i=0;i<9;i++){const c=el("div","cell");c.style.width="104px";c.style.height="104px";c.style.fontSize="52px";
+    c.style.background="#c9a876";const b=btn("🕳️","",function(){hit(i);});c.appendChild(b);board.appendChild(c);cells.push(b);}
+  function pop(){cells.forEach(function(b){b.textContent="🕳️";});
+    active=ri(0,8);isBomb=R()<0.18;cells[active].textContent=isBomb?"💣":th[0];}
+  function hit(i){
+    if(i!==active)return;
+    if(isBomb){score=Math.max(0,score-50);sfx("bad");ctx.msg("💥 打到炸彈，扣 50 分！");}
+    else{score+=50;sfx("good");ctx.msg("打中了！+50");}
+    ctx.setScore(score);pop();
+  }
+  ctx.every(750,pop);pop();
+  ctx.every(1000,function(){time--;ctx.info("剩 "+time+" 秒");
+    if(time<=0)ctx.finish(score>=500,"30 秒打到 "+score+" 分！");});
+  ctx.info("剩 30 秒");
+  setKeys(function(e){const n=parseInt(e.key,10);if(n>=1&&n<=9)hit(n-1);});
+ });
+defEngine("catch",
+ function(g){return "「"+g.title+"」接接樂：移動籃子接住掉落的寶物。";},
+ function(){return "滑鼠/手指拖動或 ← → 移動籃子，接住掉下來的寶物得分，接到炸彈扣命。45 秒內接滿 20 個挑戰成功。";},
+ function(ctx){
+  const th=themeOf(ctx.game);const {cv,g}=makeCanvas(ctx,480,420);
+  let basket=210,items=[],caught=0,lives=3,time=45,dead=false;ctx.maxScore=2000;
+  ctx.every(650,function(){items.push({x:ri(20,450),y:-20,vy:ri(3,6),bomb:R()<0.15});});
+  ctx.every(1000,function(){time--;if(time<=0&&!dead){dead=true;ctx.finish(caught>=20,"接住 "+caught+" 個寶物。");}});
+  function step(){
+    if(dead)return;
+    g.fillStyle=th[3];g.fillRect(0,0,480,420);
+    g.font="34px sans-serif";
+    items=items.filter(function(it){it.y+=it.vy;
+      g.fillText(it.bomb?"💣":th[1],it.x,it.y);
+      if(it.y>372&&it.y<410&&it.x>basket-10&&it.x<basket+80){
+        if(it.bomb){lives--;sfx("bad");ctx.msg("💥 接到炸彈！剩 "+lives+" 條命");
+          if(lives<=0){dead=true;ctx.finish(caught>=20,"接住 "+caught+" 個寶物。");}}
+        else{caught++;ctx.addScore(100);sfx("good");}
+        return false;}
+      return it.y<440;});
+    g.font="44px sans-serif";g.fillText("🧺",basket,410);
+    ctx.info("接住 "+caught+" / 20・生命 "+"❤️".repeat(Math.max(0,lives))+"・剩 "+time+" 秒");
+    if(caught>=20&&!dead){dead=true;ctx.finish(true,"接滿 20 個寶物！");}
+  }
+  ctx.every(20,step);
+  function moveTo(clientX){const r=cv.getBoundingClientRect();
+    basket=clamp((clientX-r.left)*(480/Math.max(1,r.width))-30,0,420);}
+  cv.addEventListener("mousemove",function(e){moveTo(e.clientX);});
+  cv.addEventListener("touchmove",function(e){moveTo(e.touches[0].clientX);e.preventDefault();});
+  setKeys(function(e){if(e.key==="ArrowLeft")basket=clamp(basket-32,0,420);
+    if(e.key==="ArrowRight")basket=clamp(basket+32,0,420);});
+ });
+defEngine("runner",
+ function(g){return "「"+g.title+"」跑酷冒險：跳過障礙、收集寶物到終點。";},
+ function(){return "按空白鍵、↑ 或點畫面跳躍（可二段跳），躲開障礙、收集寶物。跑完 600 公尺到終點獲勝；撞到障礙扣命，3 條命用完結束。";},
+ function(ctx){
+  const th=themeOf(ctx.game);const {cv,g}=makeCanvas(ctx,560,320);
+  let y=240,vy=0,jumps=0,dist=0,lives=3,dead=false,invuln=0,gemScore=0;
+  let obstacles=[],gems=[];ctx.maxScore=1600;
+  ctx.every(1100,function(){if(R()<0.75)obstacles.push({x:580});});
+  ctx.every(800,function(){gems.push({x:580,y:pick([150,200,240])});});
+  function jump(){if(jumps<2){vy=-13;jumps++;sfx("hit");}}
+  function step(){
+    if(dead)return;dist+=0.35;
+    vy+=0.7;y+=vy;if(y>=240){y=240;vy=0;jumps=0;}
+    g.fillStyle=th[3];g.fillRect(0,0,560,320);
+    g.fillStyle="#588157";g.fillRect(0,282,560,38);
+    g.font="42px sans-serif";g.fillText(th[0],70,y+40);
+    obstacles=obstacles.filter(function(o){o.x-=6;g.font="36px sans-serif";g.fillText("🌵",o.x,282);
+      if(invuln<=0&&o.x>70&&o.x<115&&y>205){lives--;invuln=70;sfx("bad");ctx.msg("💥 撞到障礙！剩 "+lives+" 條命");
+        if(lives<=0){dead=true;ctx.finish(false,"跑了 "+Math.floor(dist)+" 公尺。");}return false;}
+      return o.x>-50;});
+    gems=gems.filter(function(gm){gm.x-=6;g.font="30px sans-serif";g.fillText(th[2],gm.x,gm.y);
+      if(gm.x>65&&gm.x<120&&Math.abs(gm.y-(y+25))<48){gemScore+=100;sfx("good");return false;}
+      return gm.x>-50;});
+    if(invuln>0)invuln--;
+    ctx.info("距離 "+Math.floor(dist)+" / 600 公尺・生命 "+"❤️".repeat(Math.max(0,lives)));
+    ctx.setScore(Math.floor(dist)+gemScore);
+    if(dist>=600&&!dead){dead=true;ctx.setScore(Math.floor(dist)+gemScore+500);ctx.finish(true,"跑到終點了！");}
+  }
+  ctx.every(20,step);
+  cv.addEventListener("pointerdown",jump);
+  const pad=el("div","pad");ctx.el.appendChild(pad);pad.appendChild(btn("⬆ 跳！","alt",jump));
+  setKeys(function(e){if(e.key===" "||e.key==="ArrowUp"){jump();e.preventDefault();}});
+ });
+defEngine("match3",
+ function(g){return "「"+g.title+"」三消：交換相鄰圖案湊滿三個消除。";},
+ function(){return "點一個圖案，再點相鄰的圖案交換；橫或直湊滿 3 個相同就消除得分並補新圖案。20 步內達到 1500 分挑戰成功。";},
+ function(ctx){
+  const icons=["🍎","🍋","🍇","🍓","🫐","🍊"];const N=6;
+  let board=Array.from({length:N*N},function(){return ri(0,5);});
+  let sel=null,moves=20;ctx.maxScore=2500;
+  function matches(b){const hit=new Set();
+    for(let r=0;r<N;r++)for(let c=0;c<N-2;c++){const i=r*N+c;
+      if(b[i]===b[i+1]&&b[i]===b[i+2]){hit.add(i);hit.add(i+1);hit.add(i+2);}}
+    for(let c=0;c<N;c++)for(let r=0;r<N-2;r++){const i=r*N+c;
+      if(b[i]===b[i+N]&&b[i]===b[i+2*N]){hit.add(i);hit.add(i+N);hit.add(i+2*N);}}
+    return hit;}
+  while(matches(board).size)board=board.map(function(){return ri(0,5);});
+  const grid=gridBoard(N,58);ctx.el.appendChild(grid);
+  const cells=board.map(function(v,i){const c=el("div","cell");c.style.width="58px";c.style.height="58px";c.style.fontSize="32px";
+    const b=btn(icons[v],"",function(){click(i);});c.appendChild(b);grid.appendChild(c);return b;});
+  function draw(){cells.forEach(function(b,i){b.textContent=icons[board[i]];
+      b.style.outline=sel===i?"4px solid #e23b3b":"";});
+    ctx.info("剩 "+moves+" 步・目標 1500 分");}
+  function resolve(){
+    let hit=matches(board),chain=0;
+    while(hit.size){chain++;ctx.addScore(hit.size*40*chain);sfx("good");
+      hit.forEach(function(i){board[i]=ri(0,5);});hit=matches(board);}
+    if(chain)ctx.msg("消除成功！"+(chain>1?"連鎖 "+chain+" 次！":""));
+  }
+  function click(i){
+    if(sel===null){sel=i;sfx("hit");draw();return;}
+    if(sel===i){sel=null;draw();return;}
+    const adjacent=Math.abs(Math.floor(i/N)-Math.floor(sel/N))+Math.abs(i%N-sel%N)===1;
+    if(!adjacent){sel=i;draw();return;}
+    const prev=sel;const t=board[prev];board[prev]=board[i];board[i]=t;sel=null;moves--;
+    if(matches(board).size)resolve();
+    else{const t2=board[prev];board[prev]=board[i];board[i]=t2;
+      ctx.msg("這樣湊不到三個，換回來了。");sfx("bad");moves++;}
+    draw();
+    if(ctx.score>=1500)ctx.finish(true,"達到 "+ctx.score+" 分，挑戰成功！");
+    else if(moves<=0)ctx.finish(false,"20 步用完了，得到 "+ctx.score+" 分。");
+  }
+  draw();
+ });
+defEngine("bubbles",
+ function(g){return "「"+g.title+"」泡泡消除：點同色相連泡泡一次爆破。";},
+ function(){return "點一顆泡泡，和它相連的同色泡泡（2 顆以上）會一起消除，顆數越多分數越高。30 步內消完或拿到 1500 分挑戰成功。";},
+ function(ctx){
+  const colors=["#e23b3b","#4361ee","#2a9d8f","#f5b301"];const N=7;
+  let board=Array.from({length:N*N},function(){return ri(0,3);});
+  let moves=30;ctx.maxScore=2500;
+  const grid=gridBoard(N,50);ctx.el.appendChild(grid);
+  const cells=board.map(function(v,i){const c=el("div","cell");c.style.width="50px";c.style.height="50px";c.style.borderRadius="50%";
+    const b=btn("🫧","",function(){click(i);});b.style.borderRadius="50%";c.appendChild(b);grid.appendChild(c);return b;});
+  function draw(){cells.forEach(function(b,i){b.style.background=board[i]<0?"#eef4f5":colors[board[i]];
+      b.textContent=board[i]<0?"":"🫧";});
+    ctx.info("剩 "+moves+" 步・目標 1500 分");}
+  function group(start){const color=board[start];if(color<0)return[];
+    const seen=new Set([start]),stack=[start];
+    while(stack.length){const i=stack.pop();const r=Math.floor(i/N),c=i%N;
+      [[1,0],[-1,0],[0,1],[0,-1]].forEach(function(d){const rr=r+d[0],cc=c+d[1];
+        if(rr<0||rr>=N||cc<0||cc>=N)return;const j=rr*N+cc;
+        if(!seen.has(j)&&board[j]===color){seen.add(j);stack.push(j);}});}
+    return Array.from(seen);}
+  function click(i){
+    const grp=group(i);
+    if(grp.length<2){ctx.msg("這顆泡泡孤單一個，找相連同色的點。");sfx("bad");return;}
+    moves--;ctx.addScore(grp.length*grp.length*10);sfx("good");
+    grp.forEach(function(j){board[j]=-1;});
+    /* 重力下落＋補新 */
+    for(let c=0;c<N;c++){const col=[];
+      for(let r=N-1;r>=0;r--)if(board[r*N+c]>=0)col.push(board[r*N+c]);
+      for(let r=N-1;r>=0;r--)board[r*N+c]=col.length?col.shift():ri(0,3);}
+    draw();
+    if(ctx.score>=1500)ctx.finish(true,"爆破大成功，"+ctx.score+" 分！");
+    else if(moves<=0)ctx.finish(false,"30 步用完，得到 "+ctx.score+" 分。");
+  }
+  draw();
+ });
+defEngine("aim",
+ function(g){return "「"+g.title+"」瞄準挑戰：靶心越準分數越高。";},
+ function(){return "目標會隨機出現在畫面上，快速點中它；越接近中心分數越高。30 秒內打中 15 個挑戰成功，點空不扣分但浪費時間。";},
+ function(ctx){
+  const th=themeOf(ctx.game);const {cv,g}=makeCanvas(ctx,520,380);
+  let target={x:260,y:190,r:44},hits=0,time=30,dead=false;ctx.maxScore=1500;
+  function newTarget(){target={x:ri(60,460),y:ri(60,320),r:ri(34,50)};draw();}
+  function draw(){g.fillStyle=th[3];g.fillRect(0,0,520,380);
+    [["#fff",1],["#e23b3b",0.66],["#fff",0.36],["#e23b3b",0.16]].forEach(function(ring){
+      g.beginPath();g.arc(target.x,target.y,target.r*ring[1],0,7);g.fillStyle=ring[0];g.fill();});
+    g.font="26px sans-serif";g.fillText(th[0],target.x-13,target.y+9);
+    ctx.info("打中 "+hits+" / 15・剩 "+time+" 秒");}
+  cv.addEventListener("pointerdown",function(e){
+    if(dead)return;const r=cv.getBoundingClientRect();
+    const x=(e.clientX-r.left)*(520/Math.max(1,r.width)),y=(e.clientY-r.top)*(380/Math.max(1,r.height));
+    const d=Math.hypot(x-target.x,y-target.y);
+    if(d<=target.r){hits++;const gain=d<target.r*0.2?100:d<target.r*0.5?70:40;
+      ctx.addScore(gain);sfx("good");ctx.msg("🎯 打中！+"+gain+" 分");
+      if(hits>=15){dead=true;ctx.finish(true,"30 秒內打中 15 個目標！");return;}
+      newTarget();}
+    else{sfx("bad");ctx.msg("沒打中，再瞄準一點！");}
+  });
+  ctx.every(1000,function(){time--;draw();
+    if(time<=0&&!dead){dead=true;ctx.finish(hits>=15,"打中 "+hits+" 個目標。");}});
+  newTarget();
+ });
+defEngine("racing",
+ function(g){return "「"+g.title+"」競速閃避：換車道躲車、衝向終點。";},
+ function(){return "← → 或點畫面左右換車道，躲開來車、吃星星加速得分。跑完 1000 公尺到終點；撞車扣命，3 條命用完結束。";},
+ function(ctx){
+  const th=themeOf(ctx.game);const {cv,g}=makeCanvas(ctx,420,460);
+  let lane=1,dist=0,lives=3,dead=false,invuln=0,items=[];ctx.maxScore=1800;
+  ctx.every(700,function(){items.push({lane:ri(0,2),y:-50,star:R()<0.3});});
+  function step(){
+    if(dead)return;dist+=1.6;
+    g.fillStyle="#2b2d42";g.fillRect(0,0,420,460);
+    g.fillStyle="#3d405b";g.fillRect(60,0,300,460);
+    g.strokeStyle="#fff";g.setLineDash([24,24]);g.lineWidth=5;
+    [160,260].forEach(function(x){g.beginPath();g.moveTo(x,(dist*4)%48-48);g.lineTo(x,460);g.stroke();});
+    g.setLineDash([]);
+    items=items.filter(function(it){it.y+=7;
+      g.font="42px sans-serif";g.fillText(it.star?"⭐":"🚙",78+it.lane*100,it.y);
+      if(it.lane===lane&&it.y>372&&it.y<440){
+        if(it.star){ctx.addScore(100);sfx("good");}
+        else if(invuln<=0){lives--;invuln=60;sfx("bad");ctx.msg("💥 撞車了！剩 "+lives+" 條命");
+          if(lives<=0){dead=true;ctx.finish(false,"跑了 "+Math.floor(dist)+" 公尺。");}}
+        return false;}
+      return it.y<500;});
+    g.font="52px sans-serif";g.fillText(th[0]==="🏎️"?"🏎️":"🚗",72+lane*100,438);
+    if(invuln>0)invuln--;
+    ctx.info("距離 "+Math.floor(dist)+" / 1000 公尺・生命 "+"❤️".repeat(Math.max(0,lives)));
+    if(dist>=1000&&!dead){dead=true;ctx.addScore(500);ctx.finish(true,"衝過終點線！");}
+  }
+  ctx.every(20,step);
+  setKeys(function(e){if(e.key==="ArrowLeft")lane=clamp(lane-1,0,2);
+    if(e.key==="ArrowRight")lane=clamp(lane+1,0,2);});
+  cv.addEventListener("pointerdown",function(e){const r=cv.getBoundingClientRect();
+    lane=clamp(Math.floor((e.clientX-r.left)/Math.max(1,r.width)*3),0,2);});
+  const pad=el("div","pad");ctx.el.appendChild(pad);
+  pad.appendChild(btn("← 左","",function(){lane=clamp(lane-1,0,2);}));
+  pad.appendChild(btn("右 →","",function(){lane=clamp(lane+1,0,2);}));
+ });
+defEngine("stack",
+ function(g){return "「"+g.title+"」疊高挑戰：抓準時機放下積木。";},
+ function(){return "積木會左右移動，按空白鍵或點畫面放下；沒對齊的部分會被切掉，積木越來越窄。疊到 12 層挑戰成功，完全沒對上就結束。";},
+ function(ctx){
+  const {cv,g}=makeCanvas(ctx,440,460);
+  let layers=[{x:120,w:200}],cur={x:0,w:200,dir:1},dead=false;ctx.maxScore=1200;
+  const colors=["#e23b3b","#f4a261","#f5b301","#2a9d8f","#4361ee","#6a4c93"];
+  function draw(){g.fillStyle="#10243e";g.fillRect(0,0,440,460);
+    layers.forEach(function(l,i){g.fillStyle=colors[i%colors.length];
+      g.fillRect(l.x,420-i*32,l.w,30);});
+    if(!dead){g.fillStyle=colors[layers.length%colors.length];
+      g.fillRect(cur.x,420-layers.length*32,cur.w,30);}
+    ctx.info("已疊 "+(layers.length-1)+" / 12 層");}
+  function step(){if(dead)return;cur.x+=cur.dir*4;
+    if(cur.x<0||cur.x+cur.w>440)cur.dir*=-1;draw();}
+  ctx.every(20,step);
+  function drop(){
+    if(dead)return;const top=layers[layers.length-1];
+    const left=Math.max(cur.x,top.x),right=Math.min(cur.x+cur.w,top.x+top.w);
+    if(right<=left){dead=true;draw();ctx.finish(layers.length-1>=12,"疊了 "+(layers.length-1)+" 層。");return;}
+    layers.push({x:left,w:right-left});ctx.addScore(100);sfx("good");
+    if(layers.length-1>=12){dead=true;draw();ctx.finish(true,"疊滿 12 層，太穩了！");return;}
+    cur={x:0,w:right-left,dir:1};draw();
+  }
+  cv.addEventListener("pointerdown",drop);
+  const pad=el("div","pad");ctx.el.appendChild(pad);pad.appendChild(btn("⬇ 放下！","alt",drop));
+  setKeys(function(e){if(e.key===" "){drop();e.preventDefault();}});
+  draw();
+ });
+/* ============ 策略／經營／卡牌／角色扮演 ============ */
+defEngine("tower",
+ function(g){return "「"+g.title+"」塔防：蓋塔擋住一波波敵人，守護基地。";},
+ function(){return "點空地蓋防禦塔（花 50 金幣），敵人沿路走向基地，塔會自動攻擊。撐過 5 波敵人獲勝；基地生命歸零失敗。打倒敵人賺金幣再蓋更多塔。";},
+ function(ctx){
+  const th=themeOf(ctx.game);const {cv,g}=makeCanvas(ctx,560,400);
+  const pathY=200;let gold=150,lives=10,wave=0,enemies=[],towers=[],shots=[],dead=false,spawning=0;
+  ctx.maxScore=2000;
+  const pad=el("div","pad");ctx.el.appendChild(pad);
+  pad.appendChild(btn("▶ 開始下一波","alt",function(){
+    if(spawning>0||enemies.length||dead)return;wave++;spawning=6+wave*3;
+    ctx.msg("第 "+wave+" 波敵人來了！");}));
+  cv.addEventListener("pointerdown",function(e){
+    const r=cv.getBoundingClientRect();
+    const x=(e.clientX-r.left)*(560/Math.max(1,r.width)),y=(e.clientY-r.top)*(400/Math.max(1,r.height));
+    if(Math.abs(y-pathY)<34){ctx.msg("路面上不能蓋塔，選路旁邊的空地。");return;}
+    if(gold<50){ctx.msg("金幣不足（需要 50），打倒敵人賺金幣。");sfx("bad");return;}
+    if(towers.some(function(t){return Math.hypot(t.x-x,t.y-y)<44;})){ctx.msg("這裡已經有塔了。");return;}
+    gold-=50;towers.push({x:x,y:y,cd:0});sfx("good");ctx.msg("蓋好一座塔！剩 "+gold+" 金幣。");
+  });
+  ctx.every(900,function(){
+    if(spawning>0){spawning--;enemies.push({x:-20,hp:30+wave*18,speed:1.1+wave*0.12});}});
+  function step(){
+    if(dead)return;
+    g.fillStyle="#2d6a4f";g.fillRect(0,0,560,400);
+    g.fillStyle="#c9a876";g.fillRect(0,pathY-26,560,52);
+    g.font="40px sans-serif";g.fillText("🏰",508,pathY+14);
+    towers.forEach(function(t){g.font="36px sans-serif";g.fillText("🗼",t.x-18,t.y+12);
+      g.strokeStyle="rgba(255,255,255,.25)";g.beginPath();g.arc(t.x,t.y,110,0,7);g.stroke();
+      if(t.cd>0)t.cd--;
+      const target=enemies.find(function(en){return Math.hypot(en.x-t.x,pathY-t.y)<110;});
+      if(target&&t.cd===0){t.cd=28;shots.push({x:t.x,y:t.y-14,target:target});}});
+    shots=shots.filter(function(s){
+      if(enemies.indexOf(s.target)<0)return false;
+      const dx=s.target.x-s.x,dy=pathY-s.y,d=Math.hypot(dx,dy);
+      if(d<14){s.target.hp-=16;sfx("hit");return false;}
+      s.x+=dx/d*7;s.y+=dy/d*7;
+      g.fillStyle="#ffe9a8";g.beginPath();g.arc(s.x,s.y,5,0,7);g.fill();return true;});
+    enemies=enemies.filter(function(en){en.x+=en.speed;
+      g.font="34px sans-serif";g.fillText("👾",en.x-17,pathY+12);
+      g.fillStyle="#e23b3b";g.fillRect(en.x-18,pathY-34,36,6);
+      g.fillStyle="#7bd88f";g.fillRect(en.x-18,pathY-34,36*clamp(en.hp/(30+wave*18),0,1),6);
+      if(en.hp<=0){gold+=18;ctx.addScore(80);sfx("good");return false;}
+      if(en.x>520){lives--;sfx("bad");ctx.msg("敵人攻進基地！剩 "+lives+" 生命");
+        if(lives<=0){dead=true;ctx.finish(false,"撐到第 "+wave+" 波。");}return false;}
+      return true;});
+    ctx.info("金幣 "+gold+"・基地生命 "+lives+"・波次 "+wave+" / 5・塔 "+towers.length+" 座");
+    if(wave>=5&&spawning===0&&enemies.length===0&&!dead){dead=true;ctx.addScore(500);
+      ctx.finish(true,"守住全部 5 波，基地安全！");}
+  }
+  ctx.every(20,step);
+  ctx.msg("先點路旁空地蓋 2–3 座塔，再按「開始下一波」。");
+ });
+defEngine("gridwar",
+ function(g){return "「"+g.title+"」棋盤策略：派兵佔領格子，擊敗對手。";},
+ function(){return "點你的單位 🔵 再點相鄰格移動或攻擊；佔領 ⭐ 據點每回合得資源。消滅全部敵人 🔴 或佔領全部據點獲勝，單位被消滅光就失敗。";},
+ function(ctx){
+  const N=6;let units=[],sel=null,turn=1;ctx.maxScore=1500;
+  const goals=new Set([7,16,28]);
+  for(let i=0;i<4;i++)units.push({pos:30+i,hp:30,side:"me"});
+  for(let i=0;i<4;i++)units.push({pos:1+i,hp:30,side:"foe"});
+  const board=gridBoard(N,62);ctx.el.appendChild(board);
+  const cells=[];for(let i=0;i<N*N;i++){const c=el("div","cell");c.style.width="62px";c.style.height="62px";c.style.fontSize="15px";
+    const b=btn("","",function(){click(i);});c.appendChild(b);board.appendChild(c);cells.push(b);}
+  function unitAt(i){return units.find(function(u){return u.pos===i&&u.hp>0;});}
+  function draw(){cells.forEach(function(b,i){const u=unitAt(i);
+      b.textContent=u?(u.side==="me"?"🔵":"🔴")+"\n"+u.hp:(goals.has(i)?"⭐":"");
+      b.style.whiteSpace="pre-line";
+      b.style.outline=sel&&sel.pos===i?"4px solid #f5b301":"";
+      b.style.background=goals.has(i)?"#fff3c4":"transparent";});
+    const mine=units.filter(function(u){return u.side==="me"&&u.hp>0;}).length;
+    const foes=units.filter(function(u){return u.side==="foe"&&u.hp>0;}).length;
+    ctx.info("第 "+turn+" 回合・我方 "+mine+"・敵方 "+foes);}
+  function adjacent(a,b){return Math.abs(Math.floor(a/N)-Math.floor(b/N))+Math.abs(a%N-b%N)===1;}
+  function endCheck(){
+    const foes=units.filter(function(u){return u.side==="foe"&&u.hp>0;});
+    const mine=units.filter(function(u){return u.side==="me"&&u.hp>0;});
+    if(!foes.length){ctx.addScore(600);ctx.finish(true,"消滅全部敵人，策略大勝！");return true;}
+    if(!mine.length){ctx.finish(false,"我方單位全滅，第 "+turn+" 回合。");return true;}
+    return false;}
+  function foeTurn(){
+    units.filter(function(u){return u.side==="foe"&&u.hp>0;}).forEach(function(u){
+      const targets=units.filter(function(m){return m.side==="me"&&m.hp>0;});
+      if(!targets.length)return;
+      const near=targets.find(function(m){return adjacent(u.pos,m.pos);});
+      if(near){near.hp-=ri(8,14);ctx.msg("敵人攻擊我方單位！");}
+      else{const t=targets[0];const opts=[u.pos-1,u.pos+1,u.pos-N,u.pos+N].filter(function(p){
+          return p>=0&&p<N*N&&adjacent(u.pos,p)&&!unitAt(p);});
+        opts.sort(function(a,b){return (Math.abs(Math.floor(a/N)-Math.floor(t.pos/N))+Math.abs(a%N-t.pos%N))-
+          (Math.abs(Math.floor(b/N)-Math.floor(t.pos/N))+Math.abs(b%N-t.pos%N));});
+        if(opts.length)u.pos=opts[0];}});
+    turn++;draw();endCheck();
+  }
+  function click(i){
+    const u=unitAt(i);
+    if(!sel){if(u&&u.side==="me"){sel=u;sfx("hit");draw();}else ctx.msg("先點你的 🔵 單位。");return;}
+    if(u===sel){sel=null;draw();return;}
+    if(!adjacent(sel.pos,i)){ctx.msg("只能移動或攻擊相鄰格。");return;}
+    if(u&&u.side==="foe"){u.hp-=ri(10,16);sfx("good");ctx.addScore(60);
+      ctx.msg(u.hp<=0?"擊倒一個敵人！":"攻擊命中，敵人剩 "+u.hp+" HP");}
+    else if(u){ctx.msg("那格有自己人。");return;}
+    else{sel.pos=i;sfx("hit");if(goals.has(i)){ctx.addScore(100);ctx.msg("佔領據點 ⭐ +100 分");}}
+    sel=null;draw();
+    if(!endCheck())ctx.after(450,foeTurn);
+  }
+  draw();
+ });
+defEngine("sim",
+ function(g){return "「"+g.title+"」經營模擬：訂價格、進貨、宣傳，賺到目標金額。";},
+ function(){return "經營 10 天：每天調整售價、進貨量與宣傳，客人數量會受價格與宣傳影響。10 天後總資產達到目標獲勝；小心庫存過期與成本。";},
+ function(ctx){
+  const biz=ctx.game.title.replace(/經營|模擬|大亨|老闆|商店|小店/g,"")||"小店";
+  let day=1,cash=1000,stock=30;const goal=2600;ctx.maxScore=goal;
+  const box=el("div","");ctx.el.appendChild(box);
+  function show(){
+    box.innerHTML="";
+    ctx.info("第 "+day+" / 10 天・現金 "+cash+" 元・庫存 "+stock+"・目標 "+goal+" 元");
+    ctx.setScore(cash);
+    box.appendChild(el("div","msg","🏪 「"+biz+"」第 "+day+" 天：今天怎麼經營？"));
+    const priceSel=el("select","");[40,60,80,100,130].forEach(function(p){
+      const o=el("option","","售價 "+p+" 元");o.value=p;priceSel.appendChild(o);});
+    priceSel.value="80";priceSel.style.fontSize="17px";priceSel.style.padding="10px";
+    const stockSel=el("select","");[0,20,40,60].forEach(function(p){
+      const o=el("option","","進貨 "+p+" 件（每件 30 元）");o.value=p;stockSel.appendChild(o);});
+    stockSel.value="20";stockSel.style.fontSize="17px";stockSel.style.padding="10px";
+    const adSel=el("select","");[[0,"不宣傳"],[100,"宣傳 100 元"],[250,"大宣傳 250 元"]].forEach(function(p){
+      const o=el("option","",p[1]);o.value=p[0];adSel.appendChild(o);});
+    adSel.style.fontSize="17px";adSel.style.padding="10px";
+    const row=el("div","pad");row.appendChild(priceSel);row.appendChild(stockSel);row.appendChild(adSel);
+    box.appendChild(row);
+    const pad=el("div","pad");box.appendChild(pad);
+    pad.appendChild(btn("▶ 開店營業","alt",function(){
+      const price=Number(priceSel.value),buy=Number(stockSel.value),ad=Number(adSel.value);
+      const cost=buy*30+ad;
+      if(cost>cash){ctx.msg("現金不足支付進貨與宣傳，調整一下。");sfx("bad");return;}
+      cash-=cost;stock+=buy;
+      const demand=Math.max(0,Math.round((130-price)/2+ad/12+ri(-6,10)));
+      const sold=Math.min(stock,demand);stock-=sold;
+      const revenue=sold*price;cash+=revenue;
+      const spoiled=Math.floor(stock*0.2);stock-=spoiled;
+      sfx(sold>0?"good":"bad");
+      ctx.msg("今天來了約 "+demand+" 位客人，賣出 "+sold+" 件，收入 "+revenue+" 元"+
+        (spoiled?"；庫存過期 "+spoiled+" 件":"")+"。現金 "+cash+" 元。");
+      day++;
+      if(day>10){const total=cash+stock*15;ctx.setScore(total);
+        ctx.finish(total>=goal,"10 天結束，總資產約 "+total+" 元（現金 "+cash+"＋庫存估值）。");}
+      else show();
+    }));
+  }
+  show();
+ });
+function cardText(v){return ["A","2","3","4","5","6","7","8","9","10","J","Q","K"][v-1];}
+defEngine("tictactoe",
+ function(g){return "「"+g.title+"」井字棋：和電腦對弈，連成三個獲勝。";},
+ function(){return "你用 ⭕、電腦用 ❌，輪流下棋。先連成直、橫或斜線三個獲勝；贏 2 局挑戰成功（共打 3 局）。";},
+ function(ctx){
+  let board,round=1,wins=0;ctx.maxScore=900;
+  const grid=gridBoard(3,92);ctx.el.appendChild(grid);
+  const cells=[];for(let i=0;i<9;i++){const c=el("div","cell");c.style.width="92px";c.style.height="92px";c.style.fontSize="46px";
+    const b=btn("","",function(){play(i);});c.appendChild(b);grid.appendChild(c);cells.push(b);}
+  const lines=[[0,1,2],[3,4,5],[6,7,8],[0,3,6],[1,4,7],[2,5,8],[0,4,8],[2,4,6]];
+  function winner(b){for(let i=0;i<lines.length;i++){const l=lines[i];
+    if(b[l[0]]&&b[l[0]]===b[l[1]]&&b[l[1]]===b[l[2]])return b[l[0]];}return null;}
+  function draw(){cells.forEach(function(b,i){b.textContent=board[i]==="O"?"⭕":board[i]==="X"?"❌":"";});
+    ctx.info("第 "+round+" / 3 局・已贏 "+wins+" 局");}
+  function reset(){board=Array(9).fill("");draw();}
+  function endRound(result){
+    if(result==="O"){wins++;ctx.addScore(300);sfx("win");ctx.msg("🎉 你贏了這一局！");}
+    else if(result==="X"){sfx("bad");ctx.msg("電腦贏了這一局，再接再厲。");}
+    else{ctx.addScore(100);ctx.msg("平手！");}
+    round++;
+    if(round>3)ctx.finish(wins>=2,"3 局贏了 "+wins+" 局。");
+    else ctx.after(900,reset);
+  }
+  function play(i){
+    if(board[i])return;board[i]="O";sfx("hit");draw();
+    let w=winner(board);if(w)return endRound(w);
+    if(board.every(Boolean))return endRound("draw");
+    /* 電腦：先擋或取勝，否則隨機（偶爾失誤讓玩家有機會） */
+    let move=-1;
+    ["X","O"].forEach(function(side){if(move>=0)return;
+      for(let j=0;j<9;j++)if(!board[j]){board[j]=side;
+        if(winner(board)===side)move=j;board[j]="";if(move>=0)break;}});
+    if(move<0||R()<0.25){const empty=board.map(function(v,j){return v?null:j;}).filter(function(v){return v!==null;});
+      move=pick(empty);}
+    board[move]="X";draw();
+    w=winner(board);if(w)return endRound(w);
+    if(board.every(Boolean))return endRound("draw");
+  }
+  reset();
+ });
+defEngine("gomoku",
+ function(g){return "「"+g.title+"」五子棋：先連成五子獲勝（9×9 棋盤）。";},
+ function(){return "你用 ⚫、電腦用 ⚪，輪流在交叉點下棋，先連成橫、直或斜五子獲勝。";},
+ function(ctx){
+  const N=9;let board=Array(N*N).fill(""),over=false;ctx.maxScore=1000;
+  const grid=gridBoard(N,44);ctx.el.appendChild(grid);
+  const cells=[];for(let i=0;i<N*N;i++){const c=el("div","cell");c.style.width="44px";c.style.height="44px";c.style.fontSize="26px";
+    c.style.background="#e8c98a";const b=btn("","",function(){play(i);});c.appendChild(b);grid.appendChild(c);cells.push(b);}
+  function winAt(b,pos,side){const r=Math.floor(pos/N),c=pos%N;
+    const dirs=[[0,1],[1,0],[1,1],[1,-1]];
+    return dirs.some(function(d){let count=1;
+      [1,-1].forEach(function(s){let rr=r+d[0]*s,cc=c+d[1]*s;
+        while(rr>=0&&rr<N&&cc>=0&&cc<N&&b[rr*N+cc]===side){count++;rr+=d[0]*s;cc+=d[1]*s;}});
+      return count>=5;});}
+  function draw(){cells.forEach(function(b,i){b.textContent=board[i]==="B"?"⚫":board[i]==="W"?"⚪":"";});
+    ctx.info("已下 "+board.filter(Boolean).length+" 子");}
+  function play(i){
+    if(over||board[i])return;board[i]="B";ctx.addScore(20);sfx("hit");draw();
+    if(winAt(board,i,"B")){over=true;ctx.addScore(600);ctx.finish(true,"五子連線，你贏了！");return;}
+    /* 電腦：擋四、攻四，否則靠近玩家棋子 */
+    let move=-1;
+    ["W","B"].forEach(function(side){if(move>=0)return;
+      for(let j=0;j<N*N;j++)if(!board[j]){board[j]=side;
+        if(winAt(board,j,side))move=j;board[j]="";if(move>=0)break;}});
+    if(move<0){const near=[];
+      board.forEach(function(v,j){if(v){const r=Math.floor(j/N),c=j%N;
+        [[0,1],[1,0],[0,-1],[-1,0],[1,1],[-1,-1]].forEach(function(d){
+          const rr=r+d[0],cc=c+d[1];
+          if(rr>=0&&rr<N&&cc>=0&&cc<N&&!board[rr*N+cc])near.push(rr*N+cc);});}});
+      move=near.length?pick(near):40;}
+    board[move]="W";draw();
+    if(winAt(board,move,"W")){over=true;ctx.finish(false,"電腦先連成五子。");}
+    else if(board.every(Boolean)){over=true;ctx.finish(false,"棋盤下滿，平手。");}
+  }
+  draw();
+ });
+defEngine("blackjack",
+ function(g){return "「"+g.title+"」二十一點練習：接近 21 點但不要爆掉。";},
+ function(){return "你和莊家各拿牌，點數接近 21 但不超過獲勝；A 算 1 或 11。按「要牌」加牌、「停牌」結算。打 5 局，贏 3 局挑戰成功（練習版，不用真錢）。";},
+ function(ctx){
+  let round=1,wins=0,player=[],dealer=[],over=false;ctx.maxScore=1000;
+  const box=el("div","");ctx.el.appendChild(box);
+  function drawCard(){return ri(1,13);}
+  function value(hand){let sum=0,aces=0;
+    hand.forEach(function(v){if(v===1){aces++;sum+=11;}else sum+=Math.min(10,v);});
+    while(sum>21&&aces){sum-=10;aces--;}return sum;}
+  function show(hideDealer){
+    box.innerHTML="";
+    box.appendChild(el("div","msg","莊家："+dealer.map(function(v,i){return hideDealer&&i===1?"🂠":cardText(v);}).join(" ")+
+      (hideDealer?"":"（"+value(dealer)+" 點）")));
+    box.appendChild(el("div","msg","你："+player.map(cardText).join(" ")+"（"+value(player)+" 點）"));
+    ctx.info("第 "+round+" / 5 局・已贏 "+wins+" 局");
+    if(!over){const pad=el("div","pad");box.appendChild(pad);
+      pad.appendChild(btn("🃏 要牌","alt",function(){
+        player.push(drawCard());sfx("hit");
+        if(value(player)>21){over=true;show(false);endRound(false,"爆掉了（"+value(player)+" 點）！");}
+        else show(true);}));
+      pad.appendChild(btn("✋ 停牌","",function(){
+        over=true;while(value(dealer)<17)dealer.push(drawCard());
+        show(false);
+        const p=value(player),d=value(dealer);
+        if(d>21)endRound(true,"莊家爆掉，你贏了！");
+        else if(p>d)endRound(true,p+" 點贏過莊家 "+d+" 點！");
+        else if(p===d)endRound(null,"平手，都是 "+p+" 點。");
+        else endRound(false,"莊家 "+d+" 點贏過你 "+p+" 點。");}));}
+  }
+  function endRound(won,text){
+    if(won){wins++;ctx.addScore(200);sfx("win");}else if(won===null)ctx.addScore(80);else sfx("bad");
+    ctx.msg(text);round++;
+    if(round>5)ctx.finish(wins>=3,"5 局贏了 "+wins+" 局。");
+    else ctx.after(1400,startRound);
+  }
+  function startRound(){player=[drawCard(),drawCard()];dealer=[drawCard(),drawCard()];over=false;show(true);
+    ctx.msg("要牌還是停牌？");}
+  startRound();
+ });
+defEngine("dice",
+ function(g){return "「"+g.title+"」骰子策略：擲骰湊點數，見好就收。";},
+ function(){return "每回合擲 2 顆骰子，點數和加入總分；擲出雙 1 會失去本回合累積。隨時按「收分」入袋。先累積到 100 分挑戰成功（最多 12 回合）。";},
+ function(ctx){
+  let bank=0,roundScore=0,round=1;ctx.maxScore=1000;
+  const box=el("div","");ctx.el.appendChild(box);
+  const diceEl=el("div","msg");diceEl.style.fontSize="64px";diceEl.textContent="🎲 🎲";box.appendChild(diceEl);
+  const pad=el("div","pad");box.appendChild(pad);
+  function info(){ctx.info("第 "+round+" / 12 回合・已入袋 "+bank+"・本回合 "+roundScore);
+    ctx.setScore(bank*10+roundScore*5);}
+  pad.appendChild(btn("🎲 擲骰子","alt",function(){
+    const a=ri(1,6),b=ri(1,6);
+    diceEl.textContent=["⚀","⚁","⚂","⚃","⚄","⚅"][a-1]+" "+["⚀","⚁","⚂","⚃","⚄","⚅"][b-1];
+    if(a===1&&b===1){roundScore=0;round++;sfx("bad");ctx.msg("💥 雙 1！本回合分數歸零，換下一回合。");
+      if(round>12){ctx.setScore(bank*10);ctx.finish(bank>=100,"入袋 "+bank+" 分。");}}
+    else{roundScore+=a+b;sfx("good");ctx.msg("擲出 "+a+"＋"+b+"，本回合累積 "+roundScore+"。繼續還是收分？");}
+    info();}));
+  pad.appendChild(btn("💰 收分入袋","",function(){
+    if(roundScore===0){ctx.msg("本回合還沒有分數，先擲骰子。");return;}
+    bank+=roundScore;roundScore=0;round++;sfx("win");
+    ctx.msg("入袋成功！累積 "+bank+" 分。");info();
+    if(bank>=100){ctx.setScore(1000);ctx.finish(true,"累積 "+bank+" 分，挑戰成功！");}
+    else if(round>12){ctx.setScore(bank*10);ctx.finish(false,"12 回合結束，入袋 "+bank+" 分。");}}));
+  info();
+ });
+defEngine("colorcard",
+ function(g){return "「"+g.title+"」配色出牌：出同色或同數字牌，先出完獲勝。";},
+ function(){return "桌上有上一張牌，你手上有 7 張牌。點一張同顏色或同數字的牌打出；沒牌可出就抽一張。先把手牌出完獲勝，電腦也會出牌。";},
+ function(ctx){
+  const colors=["🔴","🔵","🟢","🟡"];
+  function newCard(){return {c:ri(0,3),n:ri(0,9)};}
+  let hand=Array.from({length:7},newCard),foe=7,top=newCard(),turns=0;ctx.maxScore=1000;
+  const box=el("div","");ctx.el.appendChild(box);
+  function show(){
+    box.innerHTML="";
+    box.appendChild(el("div","msg","桌上："+colors[top.c]+" "+top.n+"　・　電腦剩 "+foe+" 張"));
+    box.appendChild(el("div","","你的手牌（點一張打出）："));
+    const row=el("div","pad");box.appendChild(row);
+    hand.forEach(function(card,i){
+      const b=btn(colors[card.c]+" "+card.n,"alt",function(){play(i);});
+      b.style.fontSize="22px";row.appendChild(b);});
+    const pad=el("div","pad");box.appendChild(pad);
+    pad.appendChild(btn("🃏 抽一張","",function(){
+      hand.push(newCard());turns++;sfx("hit");ctx.msg("抽了一張牌，換電腦。");
+      foeTurn();}));
+    ctx.info("手牌 "+hand.length+" 張・回合 "+turns);
+    ctx.setScore(Math.max(0,700-hand.length*60+turns*5));
+  }
+  function foeTurn(){
+    if(R()<0.72){foe--;if(foe<=0){show();ctx.finish(false,"電腦先出完牌了。");return;}
+      top=newCard();}
+    else foe++;
+    show();
+  }
+  function play(i){
+    const card=hand[i];
+    if(card.c!==top.c&&card.n!==top.n){ctx.msg("❌ 要同顏色或同數字才能出。");sfx("bad");return;}
+    hand.splice(i,1);top=card;turns++;sfx("good");ctx.addScore(60);
+    if(hand.length===0){ctx.addScore(500);show();ctx.finish(true,"手牌全部出完，你贏了！");return;}
+    if(hand.length===1)ctx.msg("只剩一張牌了！");
+    foeTurn();
+  }
+  show();
+ });
+defEngine("domino",
+ function(g){return "「"+g.title+"」骨牌接龍：接上相同點數的牌。";},
+ function(){return "桌上骨牌兩端有點數，點你手上點數相同的骨牌接上去得分；沒牌可接就抽一張。接滿 10 張挑戰成功。";},
+ function(ctx){
+  let ends=[ri(0,6),ri(0,6)],hand=[],placed=0,turns=0;ctx.maxScore=1000;
+  for(let i=0;i<5;i++)hand.push([ri(0,6),ri(0,6)]);
+  const box=el("div","");ctx.el.appendChild(box);
+  function show(){
+    box.innerHTML="";
+    box.appendChild(el("div","msg","桌上兩端：【"+ends[0]+"】 …… 【"+ends[1]+"】"));
+    const row=el("div","pad");box.appendChild(row);
+    hand.forEach(function(d,i){
+      const b=btn("["+d[0]+"|"+d[1]+"]","alt",function(){play(i);});
+      b.style.fontSize="22px";row.appendChild(b);});
+    const pad=el("div","pad");box.appendChild(pad);
+    pad.appendChild(btn("🃏 抽一張","",function(){
+      hand.push([ri(0,6),ri(0,6)]);turns++;sfx("hit");show();
+      if(turns>25)ctx.finish(placed>=10,"接上了 "+placed+" 張骨牌。");}));
+    ctx.info("已接 "+placed+" / 10 張・手牌 "+hand.length);
+  }
+  function play(i){
+    const d=hand[i];
+    if(d[0]===ends[0])ends[0]=d[1];
+    else if(d[1]===ends[0])ends[0]=d[0];
+    else if(d[0]===ends[1])ends[1]=d[1];
+    else if(d[1]===ends[1])ends[1]=d[0];
+    else{ctx.msg("❌ 這張接不上兩端（"+ends[0]+" 或 "+ends[1]+"）。");sfx("bad");return;}
+    hand.splice(i,1);placed++;turns++;ctx.addScore(100);sfx("good");
+    if(hand.length<3)hand.push([ri(0,6),ri(0,6)]);
+    show();
+    if(placed>=10)ctx.finish(true,"接滿 10 張骨牌！");
+    else if(turns>25)ctx.finish(false,"接上了 "+placed+" 張骨牌。");
+  }
+  show();
+ });
+defEngine("solitaire",
+ function(g){return "「"+g.title+"」接龍練習：把牌依序疊到 A 堆。";},
+ function(){return "桌上有 4 堆牌，點一張牌：如果它比 A 堆頂大 1（同花色）就能疊上去得分。疊滿 13 張（A 到 K）挑戰成功；卡住可按「發新牌」。";},
+ function(ctx){
+  const suits=["♠️","♥️","♦️","♣️"];
+  let piles=[[],[],[],[]],foundation=[0,0,0,0],moves=0;
+  const deck=shuffle(Array.from({length:52},function(_,i){return i;}));
+  deck.slice(0,28).forEach(function(card,i){piles[i%4].push(card);});
+  let stock=deck.slice(28);ctx.maxScore=1300;
+  const box=el("div","");ctx.el.appendChild(box);
+  function label(card){return suits[Math.floor(card/13)]+cardText(card%13+1);}
+  function show(){
+    box.innerHTML="";
+    box.appendChild(el("div","msg","A 堆進度："+foundation.map(function(v,i){
+      return suits[i]+(v?cardText(v):"—");}).join("　")));
+    const row=el("div","pad");box.appendChild(row);
+    piles.forEach(function(pile,pi){
+      const top=pile[pile.length-1];
+      const b=btn(pile.length?label(top)+"（"+pile.length+"）":"空","alt",function(){play(pi);});
+      b.style.fontSize="20px";row.appendChild(b);});
+    const pad=el("div","pad");box.appendChild(pad);
+    pad.appendChild(btn("🃏 發新牌（剩 "+stock.length+"）","",function(){
+      if(!stock.length){ctx.msg("牌發完了！");return;}
+      piles.forEach(function(pile){if(stock.length)pile.push(stock.pop());});
+      moves++;sfx("hit");show();}));
+    const done=foundation.reduce(function(a,b){return a+b;},0);
+    ctx.info("已疊 "+done+" / 52 張・步數 "+moves);
+    ctx.setScore(done*25);
+  }
+  function play(pi){
+    const pile=piles[pi];if(!pile.length)return;
+    const card=pile[pile.length-1],suit=Math.floor(card/13),rank=card%13+1;
+    if(rank===foundation[suit]+1){pile.pop();foundation[suit]=rank;moves++;
+      sfx("good");ctx.msg("疊上 "+label(card)+"！");show();
+      if(foundation.every(function(v){return v===13;}))ctx.finish(true,"全部 52 張疊完，接龍成功！");}
+    else{ctx.msg("❌ "+label(card)+" 現在還不能疊（需要 "+suits[suit]+cardText(foundation[suit]+1)+"）。");sfx("bad");}
+  }
+  show();
+ });
+defEngine("rpg",
+ function(g){return "「"+g.title+"」冒險戰鬥：打怪升級，挑戰魔王。";},
+ function(){return "選擇攻擊、技能（耗 MP）、補血（藥水有限）或防禦，和敵人輪流戰鬥。打倒 4 隻怪後挑戰魔王，獲勝過關；HP 歸零失敗。";},
+ function(ctx){
+  const th=themeOf(ctx.game);
+  const foes=[["史萊姆","🟢",40,8],["哥布林","👺",55,11],["骷髏兵","💀",70,13],["黑暗騎士","♞",90,16],["魔王","👹",140,20]];
+  let hp=100,maxHp=100,mp=30,potions=3,level=1,stage=0,foeHp=foes[0][2],defending=false;
+  ctx.maxScore=1500;
+  const box=el("div","");ctx.el.appendChild(box);
+  function show(){
+    box.innerHTML="";
+    const foe=foes[stage];
+    box.appendChild(el("div","msg",foe[1]+" "+foe[0]+"　HP "+Math.max(0,foeHp)+" / "+foe[2]));
+    box.appendChild(el("div","msg",th[0]+" 你（Lv."+level+"）　HP "+Math.max(0,hp)+" / "+maxHp+"　MP "+mp+"　🧪×"+potions));
+    ctx.info("第 "+(stage+1)+" / 5 場戰鬥");
+    const pad=el("div","pad");box.appendChild(pad);
+    pad.appendChild(btn("⚔️ 攻擊","",function(){attack(ri(12,20)+level*2,"普通攻擊");}));
+    pad.appendChild(btn("✨ 技能（MP10）","alt",function(){
+      if(mp<10){ctx.msg("MP 不足！");sfx("bad");return;}mp-=10;
+      attack(ri(24,36)+level*3,"強力技能");}));
+    pad.appendChild(btn("🧪 補血","",function(){
+      if(potions<=0){ctx.msg("藥水用完了！");sfx("bad");return;}
+      potions--;hp=Math.min(maxHp,hp+45);sfx("good");ctx.msg("回復 45 HP。");foeTurn();}));
+    pad.appendChild(btn("🛡️ 防禦","",function(){defending=true;mp=Math.min(40,mp+8);
+      ctx.msg("防禦姿勢，MP 回復。");foeTurn();}));
+  }
+  function attack(dmg,name){
+    foeHp-=dmg;sfx("good");ctx.msg(name+"造成 "+dmg+" 傷害！");
+    if(foeHp<=0){ctx.addScore(200+stage*50);stage++;level++;maxHp+=15;hp=Math.min(maxHp,hp+30);mp=40;
+      if(stage>=foes.length){show();ctx.finish(true,"打倒魔王，冒險大成功！");return;}
+      foeHp=foes[stage][2];ctx.msg("打倒了！升級到 Lv."+level+"，下一隻是 "+foes[stage][0]+"。");
+      show();return;}
+    foeTurn();
+  }
+  function foeTurn(){
+    const foe=foes[stage];let dmg=ri(foe[3]-3,foe[3]+4);
+    if(defending){dmg=Math.floor(dmg/3);defending=false;}
+    hp-=dmg;sfx("bad");
+    ctx.msg(foe[0]+" 反擊，造成 "+dmg+" 傷害！");
+    if(hp<=0){show();ctx.finish(false,"在第 "+(stage+1)+" 場戰鬥倒下了。");return;}
+    show();
+  }
+  show();
+ });
+/* ============ 音樂／美術 ============ */
+const NOTES=[["Do",523],["Re",587],["Mi",659],["Fa",698],["Sol",784],["La",880],["Si",988],["Do'",1046]];
+defEngine("rhythm",
+ function(g){return "「"+g.title+"」節奏挑戰：音符到線時準確敲擊。";},
+ function(){return "音符會往下掉，落到判定線時按對應的鍵（D F J K）或點下方按鈕。準確度越高分數越高，漏掉扣分。打完 24 個音符結算。";},
+ function(ctx){
+  const {cv,g}=makeCanvas(ctx,440,420);
+  let notes=[],spawned=0,hitCount=0,dead=false;ctx.maxScore=2400;
+  const keys=["D","F","J","K"];
+  ctx.every(620,function(){if(spawned<24){notes.push({lane:ri(0,3),y:-30});spawned++;}});
+  function draw(){
+    g.fillStyle="#1d1b3a";g.fillRect(0,0,440,420);
+    for(let i=0;i<4;i++){g.fillStyle=i%2?"#26224d":"#201d42";g.fillRect(i*110,0,110,420);
+      g.fillStyle="#fff";g.font="bold 22px sans-serif";g.fillText(keys[i],i*110+46,408);}
+    g.strokeStyle="#f5b301";g.lineWidth=4;g.beginPath();g.moveTo(0,360);g.lineTo(440,360);g.stroke();
+    notes.forEach(function(n){g.fillStyle="#ff5d8f";g.beginPath();
+      g.arc(n.lane*110+55,n.y,26,0,7);g.fill();
+      g.fillStyle="#fff";g.font="24px sans-serif";g.fillText("♪",n.lane*110+45,n.y+8);});
+    ctx.info("音符 "+spawned+" / 24・打中 "+hitCount);
+  }
+  function step(){
+    if(dead)return;
+    notes.forEach(function(n){n.y+=4.2;});
+    const missed=notes.filter(function(n){return n.y>400;});
+    if(missed.length){notes=notes.filter(function(n){return n.y<=400;});
+      ctx.addScore(-30*missed.length);ctx.msg("漏掉音符了！");}
+    draw();
+    if(spawned>=24&&notes.length===0){dead=true;
+      ctx.finish(hitCount>=16,"打中 "+hitCount+" / 24 個音符。");}
+  }
+  ctx.every(20,step);
+  function tap(lane){
+    const cand=notes.filter(function(n){return n.lane===lane&&Math.abs(n.y-360)<70;})
+      .sort(function(a,b){return Math.abs(a.y-360)-Math.abs(b.y-360);})[0];
+    if(!cand){sfx("bad");return;}
+    const d=Math.abs(cand.y-360);
+    const gain=d<18?100:d<40?70:40;
+    notes.splice(notes.indexOf(cand),1);hitCount++;ctx.addScore(gain);
+    beep(NOTES[lane*2][1],0.18);ctx.msg(gain===100?"🌟 Perfect！":gain===70?"👍 Good":"OK");
+    draw();
+  }
+  const pad=el("div","pad");ctx.el.appendChild(pad);
+  keys.forEach(function(k,i){pad.appendChild(btn(k,"alt",function(){tap(i);}));});
+  setKeys(function(e){const i=keys.indexOf(e.key.toUpperCase());if(i>=0)tap(i);});
+  draw();
+ });
+defEngine("piano",
+ function(g){return "「"+g.title+"」鋼琴演奏：照譜彈出旋律。";},
+ function(){return "先聽示範旋律，再依序點琴鍵（或鍵盤 A S D F G H J K）彈出來。彈對得分、彈錯重來這一音。完成 3 首短旋律挑戰成功，也可以自由彈奏。";},
+ function(ctx){
+  const songs=[[0,0,4,4,5,5,4],[4,2,2,4,3,3,2],[0,2,4,5,4,2,0]];
+  const names=["小星星開頭","小蜜蜂開頭","音階練習"];
+  let songIdx=0,pos=0;ctx.maxScore=1500;
+  const box=el("div","");ctx.el.appendChild(box);
+  const info=el("div","msg");box.appendChild(info);
+  const keysRow=el("div","pad");box.appendChild(keysRow);
+  const keyBtns=NOTES.map(function(note,i){
+    const b=btn(note[0],"",function(){press(i);});
+    b.style.minWidth="62px";b.style.height="120px";b.style.background="#fff";b.style.color="#12333a";
+    b.style.border="2px solid #12333a";keysRow.appendChild(b);return b;});
+  const pad=el("div","pad");box.appendChild(pad);
+  pad.appendChild(btn("🔊 聽示範","alt",function(){
+    songs[songIdx].forEach(function(n,i){ctx.after(i*420,function(){
+      beep(NOTES[n][1],0.35);flash(n);});});}));
+  function flash(i){keyBtns[i].style.background="#ffe9a8";
+    ctx.after(300,function(){keyBtns[i].style.background="#fff";});}
+  function show(){info.textContent="🎹 第 "+(songIdx+1)+" 首「"+names[songIdx]+"」："+
+      songs[songIdx].map(function(n,i){return (i<pos?"✓":"")+NOTES[n][0];}).join(" → ");
+    ctx.info("進度 "+pos+" / "+songs[songIdx].length);}
+  function press(i){
+    beep(NOTES[i][1],0.35);flash(i);
+    if(i===songs[songIdx][pos]){pos++;ctx.addScore(60);sfx("good");
+      if(pos>=songs[songIdx].length){songIdx++;pos=0;ctx.addScore(200);
+        if(songIdx>=songs.length){ctx.finish(true,"3 首旋律全部彈完！");return;}
+        ctx.msg("🎉 完成一首！下一首「"+names[songIdx]+"」，先聽示範。");}}
+    else{sfx("bad");ctx.msg("這個音不對，看譜上的下一個音是 "+NOTES[songs[songIdx][pos]][0]+"。");}
+    show();
+  }
+  setKeys(function(e){const map={a:0,s:1,d:2,f:3,g:4,h:5,j:6,k:7};
+    const i=map[e.key.toLowerCase()];if(i!=null)press(i);});
+  show();ctx.msg("先按「聽示範」，再照譜彈。");
+ });
+defEngine("melody",
+ function(g){return "「"+g.title+"」旋律記憶：聽完音序再複誦。";},
+ function(){return "系統會播放一段音序（按鈕會亮起），聽完後依序點出相同的音。答對進入下一關（音序變長），完成 6 關挑戰成功。";},
+ function(ctx){
+  let level=1,seq=[],input=[],playing=false;ctx.maxScore=1200;
+  const box=el("div","");ctx.el.appendChild(box);
+  const row=el("div","pad");box.appendChild(row);
+  const btns=NOTES.slice(0,6).map(function(note,i){
+    const b=btn(note[0],"alt",function(){press(i);});
+    b.style.minWidth="74px";b.style.height="84px";row.appendChild(b);return b;});
+  const pad=el("div","pad");box.appendChild(pad);
+  pad.appendChild(btn("▶ 播放音序","",function(){playSeq();}));
+  function flash(i){btns[i].style.background="#e23b3b";btns[i].style.color="#fff";
+    ctx.after(320,function(){btns[i].style.background="";btns[i].style.color="";});}
+  function newLevel(){seq=Array.from({length:level+2},function(){return ri(0,5);});
+    input=[];ctx.info("第 "+level+" / 6 關・音序長度 "+seq.length);
+    ctx.msg("按「播放音序」仔細聽。");}
+  function playSeq(){if(playing)return;playing=true;input=[];
+    seq.forEach(function(n,i){ctx.after(i*520,function(){
+      beep(NOTES[n][1],0.4);flash(n);
+      if(i===seq.length-1){playing=false;ctx.msg("換你了，依序點出來！");}});});}
+  function press(i){
+    if(playing||!seq.length)return;
+    beep(NOTES[i][1],0.35);flash(i);input.push(i);
+    if(input[input.length-1]!==seq[input.length-1]){
+      sfx("bad");ctx.msg("❌ 順序錯了，再聽一次音序。");input=[];return;}
+    if(input.length===seq.length){ctx.addScore(200);sfx("win");level++;
+      if(level>6){ctx.finish(true,"6 關旋律全部記住，耳朵超靈！");return;}
+      ctx.msg("🎉 答對！進入第 "+level+" 關。");newLevel();}
+  }
+  newLevel();
+ });
+const PALETTE=["#e23b3b","#f4a261","#f5b301","#2a9d8f","#4361ee","#6a4c93","#ff5d8f","#12333a","#ffffff"];
+function paletteBar(ctx,onPick){
+  const bar=el("div","pad");let current=PALETTE[0];
+  PALETTE.forEach(function(color){
+    const b=btn("","",function(){current=color;onPick(color);
+      Array.prototype.forEach.call(bar.children,function(c){c.style.outline="";});
+      b.style.outline="4px solid #12333a";});
+    b.style.background=color;b.style.width="46px";b.style.height="46px";b.style.borderRadius="50%";
+    b.style.border="2px solid #9fc6cd";bar.appendChild(b);});
+  ctx.el.appendChild(bar);return function(){return current;};
+}
+defEngine("draw",
+ function(g){return "「"+g.title+"」自由繪畫：畫出主題作品並評分。";},
+ function(g){return "用滑鼠或手指在畫布上畫「"+g.title+"」，可換顏色和筆刷大小。畫完按「完成作品」，依用色豐富度與覆蓋率評分，還能下載成圖片。";},
+ function(ctx){
+  const {cv,g}=makeCanvas(ctx,560,400);g.fillStyle="#ffffff";g.fillRect(0,0,560,400);
+  let drawing=false,last=null,usedColors=new Set(),strokes=0;let brush=6;
+  const getColor=paletteBar(ctx,function(){});
+  const pad=el("div","pad");ctx.el.appendChild(pad);
+  [3,6,12,20].forEach(function(s){pad.appendChild(btn("筆刷 "+s,"",function(){brush=s;}));});
+  pad.appendChild(btn("🧹 清空","red",function(){g.fillStyle="#fff";g.fillRect(0,0,560,400);
+    usedColors.clear();strokes=0;}));
+  pad.appendChild(btn("⬇ 下載作品","",function(){
+    try{const a=document.createElement("a");a.href=cv.toDataURL("image/png");
+      a.download=ctx.game.title+".png";a.click();}catch(e){ctx.msg("這個環境不能下載，但作品還在畫布上。");}}));
+  pad.appendChild(btn("✅ 完成作品","alt",function(){
+    const score=clamp(usedColors.size*90+Math.min(400,strokes*4),0,1000);
+    ctx.maxScore=1000;ctx.setScore(score);
+    ctx.finish(score>=400,"用了 "+usedColors.size+" 種顏色、畫了 "+strokes+" 筆。");}));
+  function pos(e){const r=cv.getBoundingClientRect();
+    return {x:(e.clientX-r.left)*(560/Math.max(1,r.width)),y:(e.clientY-r.top)*(400/Math.max(1,r.height))};}
+  cv.addEventListener("pointerdown",function(e){drawing=true;last=pos(e);strokes++;
+    usedColors.add(getColor());});
+  cv.addEventListener("pointermove",function(e){if(!drawing)return;const p=pos(e);
+    g.strokeStyle=getColor();g.lineWidth=brush;g.lineCap="round";
+    g.beginPath();g.moveTo(last.x,last.y);g.lineTo(p.x,p.y);g.stroke();last=p;});
+  cv.addEventListener("pointerup",function(){drawing=false;});
+  cv.addEventListener("pointerleave",function(){drawing=false;});
+  ctx.info("主題："+ctx.game.title);
+ });
+defEngine("pixel",
+ function(g){return "「"+g.title+"」像素藝術：在格子上點出圖案。";},
+ function(){return "選顏色後點格子填色，做出你的像素作品。填滿至少 40 格並用 3 種以上顏色，按「完成」評分。";},
+ function(ctx){
+  const N=14;let filled=0;const used=new Set();ctx.maxScore=1000;
+  const getColor=paletteBar(ctx,function(){});
+  const board=gridBoard(N,34);ctx.el.appendChild(board);
+  const cells=[];for(let i=0;i<N*N;i++){const c=el("div","cell");
+    c.style.width="34px";c.style.height="34px";c.style.borderRadius="3px";
+    const b=btn("","",function(){
+      const was=b.style.background;b.style.background=getColor();used.add(getColor());
+      if(!was||was==="rgb(255, 255, 255)")filled++;
+      ctx.info("已填 "+filled+" 格・用色 "+used.size+" 種");sfx("hit");});
+    b.style.background="#ffffff";c.appendChild(b);board.appendChild(c);cells.push(b);}
+  const pad=el("div","pad");ctx.el.appendChild(pad);
+  pad.appendChild(btn("✅ 完成作品","alt",function(){
+    const score=clamp(filled*8+used.size*80,0,1000);ctx.setScore(score);
+    ctx.finish(filled>=40&&used.size>=3,"填了 "+filled+" 格、用了 "+used.size+" 種顏色。");}));
+  ctx.info("已填 0 格");
+ });
+defEngine("symmetry",
+ function(g){return "「"+g.title+"」對稱繪圖：畫一邊，另一邊自動鏡射。";},
+ function(){return "在左半邊畫圖，右半邊會自動鏡射成對稱圖案。畫出豐富的對稱作品後按「完成」評分。";},
+ function(ctx){
+  const {cv,g}=makeCanvas(ctx,560,400);g.fillStyle="#ffffff";g.fillRect(0,0,560,400);
+  g.strokeStyle="#9fc6cd";g.setLineDash([6,6]);g.beginPath();g.moveTo(280,0);g.lineTo(280,400);g.stroke();g.setLineDash([]);
+  let drawing=false,last=null,strokes=0;const used=new Set();
+  const getColor=paletteBar(ctx,function(){});
+  const pad=el("div","pad");ctx.el.appendChild(pad);
+  pad.appendChild(btn("✅ 完成作品","alt",function(){
+    const score=clamp(used.size*100+Math.min(500,strokes*10),0,1000);
+    ctx.maxScore=1000;ctx.setScore(score);
+    ctx.finish(strokes>=15,"畫了 "+strokes+" 筆、用了 "+used.size+" 種顏色，對稱圖案完成！");}));
+  function pos(e){const r=cv.getBoundingClientRect();
+    return {x:(e.clientX-r.left)*(560/Math.max(1,r.width)),y:(e.clientY-r.top)*(400/Math.max(1,r.height))};}
+  cv.addEventListener("pointerdown",function(e){drawing=true;last=pos(e);strokes++;used.add(getColor());});
+  cv.addEventListener("pointermove",function(e){if(!drawing)return;const p=pos(e);
+    g.strokeStyle=getColor();g.lineWidth=6;g.lineCap="round";
+    g.beginPath();g.moveTo(last.x,last.y);g.lineTo(p.x,p.y);g.stroke();
+    g.beginPath();g.moveTo(560-last.x,last.y);g.lineTo(560-p.x,p.y);g.stroke();last=p;});
+  cv.addEventListener("pointerup",function(){drawing=false;});
+ });
+defEngine("colormix",
+ function(g){return "「"+g.title+"」調色挑戰：調出目標顏色。";},
+ function(){return "用紅、綠、藍三個滑桿調色，盡量接近目標顏色。按「確認」依接近程度得分，共 5 回合。";},
+ function(ctx){
+  let round=1,target=null;ctx.maxScore=1000;
+  const box=el("div","");ctx.el.appendChild(box);
+  const targetBox=el("div","");targetBox.style.height="90px";targetBox.style.borderRadius="14px";
+  targetBox.style.display="flex";targetBox.style.alignItems="center";targetBox.style.justifyContent="center";
+  targetBox.style.fontWeight="800";targetBox.style.color="#fff";box.appendChild(targetBox);
+  const mineBox=el("div","");mineBox.style.height="90px";mineBox.style.borderRadius="14px";
+  mineBox.style.marginTop="10px";box.appendChild(mineBox);
+  const sliders=["紅","綠","藍"].map(function(name){
+    const row=el("div","pad");row.appendChild(el("span","",name));
+    const s=el("input","");s.type="range";s.min="0";s.max="255";s.value="128";s.style.flex="1";
+    s.addEventListener("input",update);row.appendChild(s);box.appendChild(row);return s;});
+  function rgb(v){return "rgb("+v[0]+","+v[1]+","+v[2]+")";}
+  function update(){mineBox.style.background=rgb(sliders.map(function(s){return Number(s.value);}));}
+  function newRound(){target=[ri(0,255),ri(0,255),ri(0,255)];
+    targetBox.style.background=rgb(target);targetBox.textContent="🎯 目標顏色（第 "+round+" / 5 回合）";
+    ctx.info("第 "+round+" / 5 回合");update();}
+  const pad=el("div","pad");box.appendChild(pad);
+  pad.appendChild(btn("✅ 確認顏色","alt",function(){
+    const mine=sliders.map(function(s){return Number(s.value);});
+    const dist=Math.sqrt(mine.reduce(function(sum,v,i){return sum+(v-target[i])*(v-target[i]);},0));
+    const gain=Math.max(0,Math.round(200-dist*0.6));
+    ctx.addScore(gain);sfx(gain>120?"good":"hit");
+    ctx.msg("接近程度得分 +"+gain+"（距離 "+Math.round(dist)+"，越小越準）");
+    round++;
+    if(round>5)ctx.finish(ctx.score>=600,"5 回合調色總分 "+ctx.score+"。");
+    else newRound();}));
+  newRound();
+ });
+defEngine("mosaic",
+ function(g){return "「"+g.title+"」馬賽克拼貼：照範例拼出圖案。";},
+ function(){return "左邊是範例圖案，在右邊格子選顏色填色，拼出一樣的圖案。按「檢查」看答對幾格，全部正確過關。";},
+ function(ctx){
+  const N=6;const pattern=Array.from({length:N*N},function(){return ri(0,3);});
+  const mine=Array(N*N).fill(-1);ctx.maxScore=1000;
+  const wrap=el("div","pad");wrap.style.alignItems="flex-start";ctx.el.appendChild(wrap);
+  const sample=gridBoard(N,36);wrap.appendChild(sample);
+  pattern.forEach(function(v){const c=el("div","cell");c.style.width="36px";c.style.height="36px";
+    c.style.background=PALETTE[v];sample.appendChild(c);});
+  const board=gridBoard(N,36);wrap.appendChild(board);
+  let current=0;
+  const cells=mine.map(function(_,i){const c=el("div","cell");c.style.width="36px";c.style.height="36px";
+    const b=btn("","",function(){mine[i]=current;b.style.background=PALETTE[current];sfx("hit");});
+    b.style.background="#eef4f5";c.appendChild(b);board.appendChild(c);return b;});
+  const bar=el("div","pad");ctx.el.appendChild(bar);
+  PALETTE.slice(0,4).forEach(function(color,i){
+    const b=btn("","",function(){current=i;});b.style.background=color;
+    b.style.width="48px";b.style.height="48px";b.style.borderRadius="10px";bar.appendChild(b);});
+  bar.appendChild(btn("✅ 檢查","alt",function(){
+    const correct=mine.filter(function(v,i){return v===pattern[i];}).length;
+    ctx.setScore(Math.round(correct/(N*N)*1000));
+    if(correct===N*N)ctx.finish(true,"馬賽克拼貼完全正確！");
+    else ctx.msg("答對 "+correct+" / "+(N*N)+" 格，繼續調整！");}));
+  ctx.info("照左邊範例拼右邊");
+ });
+defEngine("mandala",
+ function(g){return "「"+g.title+"」曼陀羅：畫一筆，旋轉出完整圖騰。";},
+ function(){return "在畫布上畫圖，筆觸會以中心旋轉複製 8 次，形成曼陀羅圖騰。畫出豐富作品後按「完成」評分。";},
+ function(ctx){
+  const {cv,g}=makeCanvas(ctx,440,440);g.fillStyle="#1d1b3a";g.fillRect(0,0,440,440);
+  let drawing=false,last=null,strokes=0;const used=new Set();
+  const getColor=paletteBar(ctx,function(){});
+  const pad=el("div","pad");ctx.el.appendChild(pad);
+  pad.appendChild(btn("✅ 完成作品","alt",function(){
+    const score=clamp(used.size*110+Math.min(450,strokes*12),0,1000);
+    ctx.maxScore=1000;ctx.setScore(score);
+    ctx.finish(strokes>=12,"畫了 "+strokes+" 筆，曼陀羅圖騰完成！");}));
+  function pos(e){const r=cv.getBoundingClientRect();
+    return {x:(e.clientX-r.left)*(440/Math.max(1,r.width))-220,
+            y:(e.clientY-r.top)*(440/Math.max(1,r.height))-220};}
+  cv.addEventListener("pointerdown",function(e){drawing=true;last=pos(e);strokes++;used.add(getColor());});
+  cv.addEventListener("pointermove",function(e){if(!drawing)return;const p=pos(e);
+    g.strokeStyle=getColor();g.lineWidth=4;g.lineCap="round";
+    for(let k=0;k<8;k++){const a=k*Math.PI/4,cos=Math.cos(a),sin=Math.sin(a);
+      g.beginPath();
+      g.moveTo(220+last.x*cos-last.y*sin,220+last.x*sin+last.y*cos);
+      g.lineTo(220+p.x*cos-p.y*sin,220+p.x*sin+p.y*cos);g.stroke();}
+    last=p;});
+  cv.addEventListener("pointerup",function(){drawing=false;});
+ });
+defEngine("stamp",
+ function(g){return "「"+g.title+"」蓋章創作：用印章拼出作品。";},
+ function(){return "選一個印章圖案，點畫布蓋上去；可以換圖案和大小。蓋滿 20 個印章後按「完成」評分。";},
+ function(ctx){
+  const {cv,g}=makeCanvas(ctx,560,400);g.fillStyle="#fdf6e3";g.fillRect(0,0,560,400);
+  const stamps=["⭐","🌸","🦋","🍎","🐱","🌈","❤️","🎈"];
+  let current=stamps[0],count=0;const used=new Set();ctx.maxScore=1000;
+  const bar=el("div","pad");ctx.el.appendChild(bar);
+  stamps.forEach(function(s){const b=btn(s,"alt",function(){current=s;});
+    b.style.fontSize="28px";bar.appendChild(b);});
+  const pad=el("div","pad");ctx.el.appendChild(pad);
+  pad.appendChild(btn("✅ 完成作品","alt",function(){
+    const score=clamp(count*30+used.size*60,0,1000);ctx.setScore(score);
+    ctx.finish(count>=20,"蓋了 "+count+" 個印章、用了 "+used.size+" 種圖案。");}));
+  cv.addEventListener("pointerdown",function(e){
+    const r=cv.getBoundingClientRect();
+    const x=(e.clientX-r.left)*(560/Math.max(1,r.width)),y=(e.clientY-r.top)*(400/Math.max(1,r.height));
+    g.font=ri(34,64)+"px sans-serif";g.fillText(current,x-20,y+20);
+    count++;used.add(current);sfx("hit");ctx.info("已蓋 "+count+" 個印章");});
+  ctx.info("已蓋 0 個印章");
+ });
+defEngine("collage",
+ function(g){return "「"+g.title+"」拼貼創作：把素材貼成一幅畫。";},
+ function(){return "點素材按鈕把它貼到畫布隨機位置，可以連續貼很多個組成拼貼畫。貼滿 15 個素材後按「完成」評分。";},
+ function(ctx){
+  const {cv,g}=makeCanvas(ctx,560,400);
+  const grad=g.createLinearGradient(0,0,0,400);
+  grad.addColorStop(0,"#bfe8f2");grad.addColorStop(1,"#fdf6e3");
+  g.fillStyle=grad;g.fillRect(0,0,560,400);
+  const items=["🌳","🏠","☀️","☁️","🌸","🦋","🐶","🚗","🎈","🌈","⭐","🍎"];
+  let count=0;const used=new Set();ctx.maxScore=1000;
+  const bar=el("div","pad");ctx.el.appendChild(bar);
+  items.forEach(function(item){
+    const b=btn(item,"alt",function(){
+      g.font=ri(40,84)+"px sans-serif";
+      g.fillText(item,ri(10,480),ri(70,380));
+      count++;used.add(item);sfx("good");ctx.info("已貼 "+count+" 個素材");});
+    b.style.fontSize="28px";bar.appendChild(b);});
+  const pad=el("div","pad");ctx.el.appendChild(pad);
+  pad.appendChild(btn("✅ 完成作品","alt",function(){
+    const score=clamp(count*40+used.size*50,0,1000);ctx.setScore(score);
+    ctx.finish(count>=15,"貼了 "+count+" 個素材、用了 "+used.size+" 種，拼貼畫完成！");}));
+  ctx.info("已貼 0 個素材");
+ });
+/* ============ 精選範本與座標尋寶 ============ */
+defEngine("temple",
+ function(g){return g.id==="p002"?"英雄冒險・數學戰力：答對數學題才能攻擊，吸收敵人戰力挑戰 Boss。":"神殿數字戰力：吸收比你弱的敵人變強，挑戰 Boss。";},
+ function(g){return g.id==="p002"
+   ?"用方向鍵或點相鄰格移動英雄（藍色數字是你的戰力）。碰到敵人（紅色）前要先答一題數學，答對才能攻擊；只能打戰力比你低的敵人，打贏吸收他的戰力。拿武器🗡️和寶箱🎁加戰力，最後打倒 Boss 👹！"
+   :"用方向鍵或點相鄰格移動（藍色數字是你的戰力）。只能攻擊戰力比你低的敵人（紅色），打贏吸收他的戰力變強。拿武器🗡️和寶箱🎁加戰力，逐步挑戰更強敵人與 Boss 👹！";},
+ function(ctx){
+  const N=7;let power=10,pos=0,moves=0;
+  const cellsData=Array(N*N).fill(null);
+  const rand=rng(seedOf(ctx.game.id));
+  const spots=[];for(let i=1;i<N*N;i++)spots.push(i);
+  for(let i=spots.length-1;i>0;i--){const j=Math.floor(rand()*(i+1));const t=spots[i];spots[i]=spots[j];spots[j]=t;}
+  const enemyPowers=[4,6,8,12,16,22,30,42];
+  enemyPowers.forEach(function(p,i){cellsData[spots[i]]={type:"enemy",power:p};});
+  cellsData[spots[8]]={type:"weapon",power:6};
+  cellsData[spots[9]]={type:"chest",power:10};
+  cellsData[spots[10]]={type:"weapon",power:8};
+  cellsData[N*N-1]={type:"boss",power:70};
+  ctx.maxScore=1500;
+  const board=gridBoard(N,58);ctx.el.appendChild(board);
+  const cells=[];for(let i=0;i<N*N;i++){const c=el("div","cell");c.style.width="58px";c.style.height="58px";c.style.fontSize="17px";
+    const b=btn("","",function(){tryMove(i);});c.appendChild(b);board.appendChild(c);cells.push(b);}
+  const quizBox=el("div","");ctx.el.appendChild(quizBox);
+  function draw(){
+    cells.forEach(function(b,i){
+      if(i===pos){b.textContent="🦸"+power;b.style.background="#bfe3ff";b.style.color="#0b3d91";}
+      else if(!cellsData[i]){b.textContent="";b.style.background="#f7ead0";}
+      else{const d=cellsData[i];
+        b.textContent=d.type==="enemy"?"👾"+d.power:d.type==="boss"?"👹"+d.power:
+          d.type==="weapon"?"🗡️+"+d.power:"🎁+"+d.power;
+        b.style.background=d.type==="boss"?"#ffd3d3":"#fff";
+        b.style.color=(d.type==="enemy"||d.type==="boss")?"#c0392b":"#12333a";}
+      b.style.fontWeight="800";});
+    ctx.info("戰力 "+power+"・步數 "+moves);
+    ctx.setScore(power*10+moves);
+  }
+  function adjacent(a,b){return Math.abs(Math.floor(a/N)-Math.floor(b/N))+Math.abs(a%N-b%N)===1;}
+  function doMove(i){
+    const d=cellsData[i];moves++;
+    if(d&&(d.type==="enemy"||d.type==="boss")){
+      if(power>d.power){power+=d.power;cellsData[i]=null;pos=i;sfx("win");
+        if(d.type==="boss"){draw();ctx.addScore(500);ctx.finish(true,"打倒 Boss！最終戰力 "+power+"。");return;}
+        ctx.msg("吸收敵人戰力！現在戰力 "+power+"。");}
+      else{sfx("bad");ctx.msg("⚠️ 對方戰力 "+d.power+" 比你強，先去打弱的敵人或拿寶箱變強！");draw();return;}
+    }else if(d){power+=d.power;cellsData[i]=null;pos=i;sfx("good");
+      ctx.msg((d.type==="weapon"?"拿到武器":"打開寶箱")+"，戰力 +"+d.power+"，現在 "+power+"。");}
+    else pos=i;
+    draw();
+  }
+  function tryMove(i){
+    if(!adjacent(pos,i)){ctx.msg("只能移動到相鄰的格子。");return;}
+    const d=cellsData[i];
+    if(ctx.game.id==="p002"&&d&&(d.type==="enemy"||d.type==="boss")&&power>d.power){
+      const q=genMath(pick(["加法","減法","乘法"]),2);
+      quizBox.innerHTML="";
+      quizBox.appendChild(el("div","msg","⚔️ 攻擊前先答題："+q.q));
+      const opts=el("div","opts");quizBox.appendChild(opts);
+      q.opts.forEach(function(opt){
+        opts.appendChild(btn(opt,"opt",function(){
+          quizBox.innerHTML="";
+          if(opt===q.ans){ctx.msg("✅ 答對，發動攻擊！");doMove(i);}
+          else{sfx("bad");ctx.msg("❌ 答錯了，攻擊失敗。"+q.exp);draw();}
+        }));});
+      return;
+    }
+    doMove(i);
+  }
+  setKeys(function(e){const map={ArrowLeft:-1,ArrowRight:1,ArrowUp:-N,ArrowDown:N};
+    if(map[e.key]!=null){const target=pos+map[e.key];
+      if(target>=0&&target<N*N&&adjacent(pos,target))tryMove(target);e.preventDefault();}});
+  draw();ctx.msg("從弱的敵人開始吸收，變強後挑戰右下角的 Boss！");
+ });
+defEngine("coord",
+ function(){return "座標尋寶：依座標提示在棋盤上找到寶藏。";},
+ function(){return "看提示的座標（x, y），點棋盤上對應的格子挖寶。x 是橫排、y 是直排（由下往上數）。共 8 個寶藏，挖錯扣分。";},
+ function(ctx){
+  const N=8;let found=0,misses=0,target=null;ctx.maxScore=800;
+  const board=gridBoard(N,52);ctx.el.appendChild(board);
+  const cells=[];
+  for(let r=N-1;r>=0;r--)for(let c=0;c<N;c++){
+    const cell=el("div","cell");cell.style.width="52px";cell.style.height="52px";cell.style.fontSize="24px";
+    const b=btn(c===0||r===0?(c+","+(r+1)):"","",function(){dig(c,r,b);});
+    b.style.fontSize="13px";cell.appendChild(b);board.appendChild(cell);cells.push(b);}
+  function newTarget(){target=[ri(1,N),ri(1,N)];
+    ctx.info("寶藏 "+(found+1)+" / 8・挖錯 "+misses+" 次");
+    ctx.msg("🗺️ 藏寶圖：寶藏在座標 ("+target[0]+", "+target[1]+")，點那一格！");}
+  function dig(c,r,b){
+    if(c+1===target[0]&&r+1===target[1]){b.textContent="💎";b.style.fontSize="28px";
+      found++;ctx.addScore(100);sfx("win");
+      if(found>=8)ctx.finish(true,"8 個寶藏全部找到，挖錯 "+misses+" 次。");
+      else newTarget();}
+    else{misses++;b.textContent="✖";sfx("bad");ctx.addScore(-20);
+      ctx.msg("這裡只有沙子…記住 x 橫排、y 直排由下往上。");}
+  }
+  newTarget();
+ });
+/* ============ 啟動 ============ */
+if(document.querySelectorAll)document.querySelectorAll("[data-open]").forEach(function(b){b.addEventListener("click",function(){openGame(b.getAttribute("data-open"));});});
+if(document.querySelectorAll)document.querySelectorAll("[data-cat]").forEach(function(b){b.addEventListener("click",function(){var sel=document.getElementById("catFilter");sel.value=b.getAttribute("data-cat");renderLibrary();var ct=document.getElementById("countText");if(ct.scrollIntoView)ct.scrollIntoView({behavior:"smooth"});});});
+renderLibrary();
+window.__APP={GAMES:GAMES,openGame:openGame,backToLibrary:backToLibrary,
+  engineNameFor:engineNameFor,ENGINES:ENGINES,makeQuestion:makeQuestion,genMath:genMath};
+</script>
+</body>
+</html>
